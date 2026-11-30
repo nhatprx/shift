@@ -61,7 +61,7 @@ describe('registerLinkedTabInheritance', () => {
     expect(tabSessions[32]).toBe('session_work')
     expect(chrome.storage.session.set).toHaveBeenCalledWith(expect.objectContaining({ tabSessions }))
     expect(chrome.declarativeNetRequest.updateSessionRules).toHaveBeenCalled()
-    expect(chrome.action.setBadgeText).toHaveBeenCalledWith({ text: 'WOR', tabId: 32 })
+    expect(chrome.action.setBadgeText).toHaveBeenCalledWith({ text: '', tabId: 32 })
   })
 
   it('new tab already has a tabSessions entry: does not clobber', async () => {

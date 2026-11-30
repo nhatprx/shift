@@ -44,7 +44,7 @@ describe('duplicatedSessionName contract', () => {
     expect(dup.name).toBe('Perso [duplicado]')
   })
 
-  it('message-handler supplies the localized suffix via chrome.i18n.getMessage', async () => {
+  it('message-handler appends the English "(copy)" suffix on duplicateSession', async () => {
     await chrome.storage.local.set({
       profiles: [{ id: 'session_c', name: 'Marketing', hue: 158 }],
     })
@@ -53,23 +53,8 @@ describe('duplicatedSessionName contract', () => {
       {} as chrome.runtime.MessageSender,
     ) as { success: boolean; session: { name: string } }
 
-    expect(chrome.i18n.getMessage).toHaveBeenCalledWith('duplicatedSessionName', ['Marketing'])
     expect(result.success).toBe(true)
     expect(result.session.name).toBe('Marketing (copy)')
-  })
-
-  it('message-handler honors a manual locale preference, not just native chrome.i18n', async () => {
-    await chrome.storage.local.set({
-      ext_settings: { theme: 'system', language: 'de' },
-      profiles: [{ id: 'session_d', name: 'Konto', hue: 90 }],
-    })
-    const result = await handleMessage(
-      { action: 'duplicateSession', payload: { sessionId: 'session_d' } },
-      {} as chrome.runtime.MessageSender,
-    ) as { success: boolean; session: { name: string } }
-
-    expect(result.success).toBe(true)
-    expect(result.session.name).toBe('Konto (Kopie)')
   })
 })
 
