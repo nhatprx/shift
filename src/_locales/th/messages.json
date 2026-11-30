@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "สลับระหว่างหลายบัญชีบนเว็บไซต์ใดก็ได้ — แต่ละแท็บมีเซสชันแยกของตัวเอง"
+  },
+  "commandExecuteActionDescription": {
+    "message": "เปิดป๊อปอัป Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "สลับไปยังเซสชันถัดไปสำหรับแท็บนี้"
+  },
+  "commandSessionPrevDescription": {
+    "message": "สลับไปยังเซสชันก่อนหน้าสำหรับแท็บนี้"
+  },
+  "popupBrandSub": {
+    "message": "ตัวจัดการหลายบัญชี"
+  },
+  "themeToggleLabel": {
+    "message": "ธีม: $theme$ (คลิกเพื่อเปลี่ยน)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "สว่าง"
+  },
+  "themeNameDark": {
+    "message": "มืด"
+  },
+  "themeNameSystem": {
+    "message": "ระบบ"
+  },
+  "openOptionsLabel": {
+    "message": "เปิดตัวเลือก"
+  },
+  "heroActiveLabel": {
+    "message": "ใช้งานอยู่บนแท็บนี้"
+  },
+  "heroDefaultName": {
+    "message": "ค่าเริ่มต้น"
+  },
+  "heroNoSessionMeta": {
+    "message": "ไม่ได้กำหนดเซสชัน"
+  },
+  "searchPlaceholder": {
+    "message": "ค้นหาโปรไฟล์…"
+  },
+  "searchAriaLabel": {
+    "message": "ค้นหาโปรไฟล์"
+  },
+  "createPlaceholder": {
+    "message": "ตั้งชื่อโปรไฟล์ใหม่…"
+  },
+  "createButton": {
+    "message": "สร้าง"
+  },
+  "listHeadProfiles": {
+    "message": "โปรไฟล์"
+  },
+  "resetToDefault": {
+    "message": "รีเซ็ตเป็นค่าเริ่มต้น"
+  },
+  "switchToDefaultConfirm": {
+    "message": "สลับไปยังค่าเริ่มต้นหรือไม่?"
+  },
+  "cancelButton": {
+    "message": "ยกเลิก"
+  },
+  "resetButton": {
+    "message": "รีเซ็ต"
+  },
+  "cannotIsolatePage": {
+    "message": "ไม่สามารถแยกหน้านี้ได้"
+  },
+  "generatedSessionName": {
+    "message": "เซสชัน $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (สำเนา)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "ยังไม่มีโปรไฟล์"
+  },
+  "emptyNoProfilesSub": {
+    "message": "สร้างโปรไฟล์ด้านบนเพื่อเริ่มแยกบัญชี"
+  },
+  "emptyNoMatchesTitle": {
+    "message": "ไม่พบรายการที่ตรงกัน"
+  },
+  "emptyNoMatchesSub": {
+    "message": "ลองค้นหาด้วยคำอื่น"
+  },
+  "duplicateProfileTitle": {
+    "message": "ทำสำเนาโปรไฟล์"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "ทำสำเนาโปรไฟล์ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "เปลี่ยนชื่อ"
+  },
+  "renameAriaLabel": {
+    "message": "เปลี่ยนชื่อโปรไฟล์ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "ลบ"
+  },
+  "deleteAriaLabel": {
+    "message": "ลบโปรไฟล์ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "ยกเลิกการลบ"
+  },
+  "confirmDeleteTitle": {
+    "message": "ยืนยันการลบ"
+  },
+  "activeStatusPill": {
+    "message": "ใช้งานอยู่"
+  },
+  "heroLiveLabel": {
+    "message": "สด"
+  },
+  "openInNewTab": {
+    "message": "เปิดในแท็บใหม่"
+  },
+  "changeColorTitle": {
+    "message": "เปลี่ยนสี"
+  },
+  "changeColorAriaLabel": {
+    "message": "เปลี่ยนสีเซสชัน"
+  },
+  "pickColorAriaLabel": {
+    "message": "เลือกสีเซสชัน"
+  },
+  "sessionColorLabel": {
+    "message": "สีเซสชัน"
+  },
+  "hueSwatchTitle": {
+    "message": "เฉดสี $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "เฉดสีกำหนดเอง"
+  },
+  "customHueAriaLabel": {
+    "message": "เฉดสีกำหนดเอง"
+  },
+  "customLabel": {
+    "message": "กำหนดเอง"
+  },
+  "customHueValueAriaLabel": {
+    "message": "ค่าเฉดสีกำหนดเอง"
+  },
+  "optionsSubtitle": {
+    "message": "การแยกเซสชันต่อแท็บสำหรับ Chrome"
+  },
+  "extensionVersionAriaLabel": {
+    "message": "เวอร์ชันส่วนขยาย"
+  },
+  "tabSettings": {
+    "message": "การตั้งค่า"
+  },
+  "tabAbout": {
+    "message": "เกี่ยวกับ"
+  },
+  "appearanceSectionTitle": {
+    "message": "ลักษณะที่ปรากฏ"
+  },
+  "themeSettingLabel": {
+    "message": "ธีม"
+  },
+  "themeSettingDesc": {
+    "message": "แทนที่การตั้งค่าธีมสีของระบบปฏิบัติการ"
+  },
+  "themeGroupAriaLabel": {
+    "message": "ธีม"
+  },
+  "autoInheritLabel": {
+    "message": "เปิดแท็บที่เชื่อมโยงในโปรไฟล์เดียวกันโดยอัตโนมัติ"
+  },
+  "autoInheritDesc": {
+    "message": "เมื่อเปิดใช้งาน แท็บที่เปิดจากลิงก์ (ลิงก์แท็บใหม่ Ctrl-คลิก คลิกกลาง) บนโปรไฟล์ที่แยกไว้จะอยู่ในโปรไฟล์นั้นแทนการใช้คุกกี้เริ่มต้นของ Chrome"
+  },
+  "groupTabsByProfileLabel": {
+    "message": "จัดกลุ่มแท็บตามโปรไฟล์ในแถบแท็บ"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "จัดแท็บของแต่ละโปรไฟล์ไว้ในกลุ่มแท็บที่มีสี Chrome จะขออนุญาตจัดการกลุ่มแท็บ การดำเนินการนี้จะจัดเรียงแท็บของคุณใหม่ และสีของกลุ่มจำกัดอยู่ที่ 9 สีที่ตั้งไว้ล่วงหน้าของ Chrome ดังนั้นสีโปรไฟล์สองสีอาจดูเหมือนกัน"
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "การอนุญาตถูกปฏิเสธ การจัดกลุ่มแท็บจะยังคงปิดอยู่"
+  },
+  "aboutTagline": {
+    "message": "ส่วนขยาย Chrome แบบโอเพนซอร์สฟรีสำหรับแยกเซสชันต่อแท็บ ล็อกอินหลายบัญชีบนเว็บไซต์เดียวกันพร้อมกันได้"
+  },
+  "supportSectionTitle": {
+    "message": "สนับสนุนโครงการ"
+  },
+  "supportDesc": {
+    "message": "Shift เป็นซอฟต์แวร์ฟรีและโอเพนซอร์ส หากช่วยประหยัดเวลาของคุณ ลองพิจารณามอบทิปเล็กน้อย — ช่วยให้โครงการดำเนินต่อไปได้และไม่มีโฆษณา"
+  },
+  "supportCta": {
+    "message": "สนับสนุนผ่าน Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "ลิงก์"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "เปิดในเซสชัน"
+  },
+  "languageSettingLabel": {
+    "message": "ภาษา"
+  },
+  "languageSettingDesc": {
+    "message": "มีผลกับป๊อปอัปนี้ ตัวเลือก และเมนูบริบท คีย์ลัดของ Chrome ชื่อส่วนขยาย และคำอธิบายจะเป็นไปตามภาษาของเบราว์เซอร์เสมอ"
+  },
+  "languageOptionSystem": {
+    "message": "ระบบ (ตามเบราว์เซอร์)"
+  },
+  "favoritesSectionTitle": {
+    "message": "รายการโปรด"
+  },
+  "saveFavoriteTitle": {
+    "message": "บันทึกเป็นรายการโปรด"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "บันทึกเป็นรายการโปรด"
+  },
+  "savedFavoriteTitle": {
+    "message": "บันทึกแล้ว — คลิกเพื่อนำออก"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "สลับแท็บนี้ไปยังโปรไฟล์ก่อน จึงจะบันทึกเป็นรายการโปรดได้"
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "ไม่สามารถบันทึกหน้านี้เป็นรายการโปรดได้"
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "เปิดรายการโปรด $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "นำรายการโปรดออก"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "นำรายการโปรด $name$ ออก",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "ไม่มีโปรไฟล์นี้แล้ว"
+  },
+  "favoritesLimitReached": {
+    "message": "ถึงขีดจำกัดรายการโปรดแล้ว — นำออกหนึ่งรายการเพื่อบันทึกรายการใหม่"
+  },
+  "tabFavorites": {
+    "message": "รายการโปรด"
+  },
+  "favoritesSectionDesc": {
+    "message": "หน้าที่บันทึกไว้ซึ่งจะเปิดในโปรไฟล์ที่เลือก บันทึกด้วยดาวในหน้าต่างป๊อปอัป แล้วเปลี่ยนชื่อ ที่อยู่ หรือลำดับได้ที่นี่"
+  },
+  "favoriteLabelColumn": {
+    "message": "ป้ายกำกับ"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "โปรไฟล์"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "ย้าย $name$ ขึ้น",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "ย้าย $name$ ลง",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "ลบ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "ยังไม่มีรายการโปรด"
+  },
+  "favoritesEmptySub": {
+    "message": "เปิดหน้าเว็บในโปรไฟล์ แล้วคลิกดาวในป๊อปอัป Shift เพื่อบันทึกไว้ที่นี่"
+  },
+  "favoriteInvalidUrl": {
+    "message": "ป้อนที่อยู่ http:// หรือ https:// ที่ถูกต้อง"
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "เปลี่ยนลำดับรายการโปรดแล้ว"
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "นำ $name$ ออกแล้ว",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "แป้นพิมพ์ลัด"
+  },
+  "shortcutsSectionDesc": {
+    "message": "การสลับโปรไฟล์จะย้ายแท็บปัจจุบันไปยังโปรไฟล์ถัดไปหรือก่อนหน้าแล้วโหลดใหม่ ค่าเริ่มต้นปิดไว้เพื่อให้ Ctrl/⌘+Shift+ลูกศร ยังเลือกข้อความได้ กำหนดปุ่มใดก็ได้ในการตั้งค่าแป้นพิมพ์ลัดของ Chrome"
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "เปิดป๊อปอัป Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "ย้ายแท็บไปยังโปรไฟล์ถัดไป"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "ย้ายแท็บไปยังโปรไฟล์ก่อนหน้า"
+  },
+  "shortcutNotSet": {
+    "message": "ไม่ได้ตั้งค่า"
+  },
+  "shortcutsChangeButton": {
+    "message": "เปลี่ยนแป้นพิมพ์ลัด"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

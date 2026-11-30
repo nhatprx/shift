@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Пребацујте се између више налога на било ком сајту — свака картица добија своју изоловану сесију."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Отвори Shift искачући прозор"
+  },
+  "commandSessionNextDescription": {
+    "message": "Пребаци на следећу сесију за ову картицу"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Пребаци на претходну сесију за ову картицу"
+  },
+  "popupBrandSub": {
+    "message": "Менаџер више налога"
+  },
+  "themeToggleLabel": {
+    "message": "Тема: $theme$ (кликните за промену)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "светла"
+  },
+  "themeNameDark": {
+    "message": "тамна"
+  },
+  "themeNameSystem": {
+    "message": "системска"
+  },
+  "openOptionsLabel": {
+    "message": "Отвори опције"
+  },
+  "heroActiveLabel": {
+    "message": "Активно на овој картици"
+  },
+  "heroDefaultName": {
+    "message": "Подразумевано"
+  },
+  "heroNoSessionMeta": {
+    "message": "Није додељена сесија"
+  },
+  "searchPlaceholder": {
+    "message": "Претражи профиле…"
+  },
+  "searchAriaLabel": {
+    "message": "Претражи профиле"
+  },
+  "createPlaceholder": {
+    "message": "Именуј нови профил…"
+  },
+  "createButton": {
+    "message": "Направи"
+  },
+  "listHeadProfiles": {
+    "message": "Профили"
+  },
+  "resetToDefault": {
+    "message": "Врати на подразумевано"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Пребацити на подразумевано?"
+  },
+  "cancelButton": {
+    "message": "Откажи"
+  },
+  "resetButton": {
+    "message": "Ресетуј"
+  },
+  "cannotIsolatePage": {
+    "message": "Ову страницу није могуће изоловати."
+  },
+  "generatedSessionName": {
+    "message": "Сесија $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (копија)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Још нема профила"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Направите један изнад да бисте изоловали налоге."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Нема подударања"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Покушајте другу претрагу."
+  },
+  "duplicateProfileTitle": {
+    "message": "Дуплирај профил"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Дуплирај профил $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Преименуј"
+  },
+  "renameAriaLabel": {
+    "message": "Преименуј профил $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Обриши"
+  },
+  "deleteAriaLabel": {
+    "message": "Обриши профил $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Откажи брисање"
+  },
+  "confirmDeleteTitle": {
+    "message": "Потврди брисање"
+  },
+  "activeStatusPill": {
+    "message": "активно"
+  },
+  "heroLiveLabel": {
+    "message": "уживо"
+  },
+  "openInNewTab": {
+    "message": "Отвори у новој картици"
+  },
+  "changeColorTitle": {
+    "message": "Промени боју"
+  },
+  "changeColorAriaLabel": {
+    "message": "Промени боју сесије"
+  },
+  "pickColorAriaLabel": {
+    "message": "Изабери боју сесије"
+  },
+  "sessionColorLabel": {
+    "message": "Боја сесије"
+  },
+  "hueSwatchTitle": {
+    "message": "Нијанса $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Прилагођена нијанса"
+  },
+  "customHueAriaLabel": {
+    "message": "Прилагођена нијанса"
+  },
+  "customLabel": {
+    "message": "Прилагођено"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Вредност прилагођене нијансе"
+  },
+  "optionsSubtitle": {
+    "message": "Изолација сесије по картици за Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Верзија екстензије"
+  },
+  "tabSettings": {
+    "message": "Подешавања"
+  },
+  "tabAbout": {
+    "message": "О апликацији"
+  },
+  "appearanceSectionTitle": {
+    "message": "Изглед"
+  },
+  "themeSettingLabel": {
+    "message": "Тема"
+  },
+  "themeSettingDesc": {
+    "message": "Замењује подешавање шеме боја оперативног система"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Тема"
+  },
+  "autoInheritLabel": {
+    "message": "Аутоматски отварај повезане картице у истом профилу"
+  },
+  "autoInheritDesc": {
+    "message": "Када је омогућено, картице отворене преко везе (везе нове картице, Ctrl-клик, средњи клик) на изолованом профилу остају у том профилу уместо да користе подразумеване Chrome колачиће."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Групиши картице по профилу на траци картица"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Поставља картице сваког профила у обојену групу картица. Chrome ће затражити дозволу за управљање групама картица. Ово ће преуредити ваше картице, а боје група су ограничене на 9 унапред подешених боја Chrome-а, па се две боје профила могу чинити истим."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Дозвола одбијена. Груписање картица остаје искључено."
+  },
+  "aboutTagline": {
+    "message": "Бесплатна екстензија отвореног кода за Chrome за изолацију сесије по картици. Останите пријављени на више налога на истом сајту истовремено."
+  },
+  "supportSectionTitle": {
+    "message": "Подржите пројекат"
+  },
+  "supportDesc": {
+    "message": "Shift је бесплатан и отвореног кода. Ако вам штеди време, размислите о малом бакшишу — то одржава пројекат живим и без реклама."
+  },
+  "supportCta": {
+    "message": "Подржите на Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Везе"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Отвори у сесији"
+  },
+  "languageSettingLabel": {
+    "message": "Језик"
+  },
+  "languageSettingDesc": {
+    "message": "Односи се на овај искачући прозор, опције и контекстне меније. Сопствене пречице на тастатури, назив екстензије и опис у Chrome-у увек прате језик вашег прегледача."
+  },
+  "languageOptionSystem": {
+    "message": "Системски (према прегледачу)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Омиљено"
+  },
+  "saveFavoriteTitle": {
+    "message": "Сачувај у омиљено"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Сачувај у омиљено"
+  },
+  "savedFavoriteTitle": {
+    "message": "Сачувано — кликните да уклоните"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Прво пребаците ову картицу на профил да бисте је сачували у омиљено."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Ова страница не може да се сачува у омиљено."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Отвори омиљену ставку $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Уклони из омиљених"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Уклони омиљену ставку $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Профил више не постоји"
+  },
+  "favoritesLimitReached": {
+    "message": "Достигнуто је ограничење омиљених — уклоните једну да бисте сачували нову."
+  },
+  "tabFavorites": {
+    "message": "Омиљено"
+  },
+  "favoritesSectionDesc": {
+    "message": "Сачуване странице које се отварају у изабраном профилу. Сачувајте их звездицом у искачућем прозору; овде их преименујте, промените адресу или редослед."
+  },
+  "favoriteLabelColumn": {
+    "message": "Назив"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Профил"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Помери $name$ нагоре",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Помери $name$ надоле",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Обриши $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Још нема омиљених"
+  },
+  "favoritesEmptySub": {
+    "message": "Отворите страницу у профилу, па кликните звездицу у искачућем прозору Shift да бисте је сачували овде."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Унесите исправну http:// или https:// адресу."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Редослед омиљених је промењен."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ уклоњено.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Тастерске пречице"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Промена профила премешта тренутну картицу у следећи или претходни профил и поново је учитава. Подразумевано је искључена да би Ctrl/⌘+Shift+стрелица и даље бирали текст. Доделите тастере у подешавањима пречица у Chrome-у."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Отвори искачући прозор Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Премести картицу у следећи профил"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Премести картицу у претходни профил"
+  },
+  "shortcutNotSet": {
+    "message": "Није подешено"
+  },
+  "shortcutsChangeButton": {
+    "message": "Промени пречице"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

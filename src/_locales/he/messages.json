@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "עברו בין כמה חשבונות בכל אתר — לכל כרטיסייה יש הפעלה מבודדת משלה."
+  },
+  "commandExecuteActionDescription": {
+    "message": "פתיחת חלונית Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "מעבר להפעלה הבאה עבור כרטיסייה זו"
+  },
+  "commandSessionPrevDescription": {
+    "message": "מעבר להפעלה הקודמת עבור כרטיסייה זו"
+  },
+  "popupBrandSub": {
+    "message": "ניהול ריבוי חשבונות"
+  },
+  "themeToggleLabel": {
+    "message": "ערכת נושא: $theme$ (לחצו לשינוי)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "בהיר"
+  },
+  "themeNameDark": {
+    "message": "כהה"
+  },
+  "themeNameSystem": {
+    "message": "מערכת"
+  },
+  "openOptionsLabel": {
+    "message": "פתיחת הגדרות"
+  },
+  "heroActiveLabel": {
+    "message": "פעיל בכרטיסייה זו"
+  },
+  "heroDefaultName": {
+    "message": "ברירת מחדל"
+  },
+  "heroNoSessionMeta": {
+    "message": "לא הוקצתה הפעלה"
+  },
+  "searchPlaceholder": {
+    "message": "חיפוש פרופילים…"
+  },
+  "searchAriaLabel": {
+    "message": "חיפוש פרופילים"
+  },
+  "createPlaceholder": {
+    "message": "שם לפרופיל חדש…"
+  },
+  "createButton": {
+    "message": "יצירה"
+  },
+  "listHeadProfiles": {
+    "message": "פרופילים"
+  },
+  "resetToDefault": {
+    "message": "איפוס לברירת המחדל"
+  },
+  "switchToDefaultConfirm": {
+    "message": "לעבור לברירת המחדל?"
+  },
+  "cancelButton": {
+    "message": "ביטול"
+  },
+  "resetButton": {
+    "message": "איפוס"
+  },
+  "cannotIsolatePage": {
+    "message": "לא ניתן לבודד דף זה."
+  },
+  "generatedSessionName": {
+    "message": "הפעלה $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (עותק)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "אין עדיין פרופילים"
+  },
+  "emptyNoProfilesSub": {
+    "message": "צרו אחד למעלה כדי להתחיל לבודד חשבונות."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "אין התאמות"
+  },
+  "emptyNoMatchesSub": {
+    "message": "נסו חיפוש אחר."
+  },
+  "duplicateProfileTitle": {
+    "message": "שכפול פרופיל"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "שכפול הפרופיל $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "שינוי שם"
+  },
+  "renameAriaLabel": {
+    "message": "שינוי שם הפרופיל $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "מחיקה"
+  },
+  "deleteAriaLabel": {
+    "message": "מחיקת הפרופיל $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "ביטול מחיקה"
+  },
+  "confirmDeleteTitle": {
+    "message": "אישור מחיקה"
+  },
+  "activeStatusPill": {
+    "message": "פעיל"
+  },
+  "heroLiveLabel": {
+    "message": "פעיל"
+  },
+  "openInNewTab": {
+    "message": "פתיחה בכרטיסייה חדשה"
+  },
+  "changeColorTitle": {
+    "message": "שינוי צבע"
+  },
+  "changeColorAriaLabel": {
+    "message": "שינוי צבע ההפעלה"
+  },
+  "pickColorAriaLabel": {
+    "message": "בחירת צבע ההפעלה"
+  },
+  "sessionColorLabel": {
+    "message": "צבע ההפעלה"
+  },
+  "hueSwatchTitle": {
+    "message": "גוון $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "גוון מותאם אישית"
+  },
+  "customHueAriaLabel": {
+    "message": "גוון מותאם אישית"
+  },
+  "customLabel": {
+    "message": "מותאם אישית"
+  },
+  "customHueValueAriaLabel": {
+    "message": "ערך גוון מותאם אישית"
+  },
+  "optionsSubtitle": {
+    "message": "בידוד הפעלות לכל כרטיסייה עבור Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "גרסת ההרחבה"
+  },
+  "tabSettings": {
+    "message": "הגדרות"
+  },
+  "tabAbout": {
+    "message": "אודות"
+  },
+  "appearanceSectionTitle": {
+    "message": "מראה"
+  },
+  "themeSettingLabel": {
+    "message": "ערכת נושא"
+  },
+  "themeSettingDesc": {
+    "message": "עקיפת העדפת ערכת הצבעים של מערכת ההפעלה"
+  },
+  "themeGroupAriaLabel": {
+    "message": "ערכת נושא"
+  },
+  "autoInheritLabel": {
+    "message": "פתיחה אוטומטית של כרטיסיות מקושרות באותו פרופיל"
+  },
+  "autoInheritDesc": {
+    "message": "כאשר האפשרות פעילה, כרטיסיות שנפתחות מקישור (קישורי כרטיסייה חדשה, Ctrl-קליק, קליק אמצעי) בפרופיל מבודד נשארות באותו פרופיל במקום להשתמש בעוגיות ברירת המחדל של Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "קיבוץ כרטיסיות לפי פרופיל בשורת הכרטיסיות"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "ממקם את הכרטיסיות של כל פרופיל בקבוצת כרטיסיות צבעונית. Chrome יבקש הרשאה לניהול קבוצות כרטיסיות. פעולה זו תסדר מחדש את הכרטיסיות שלך, וצבעי הקבוצות מוגבלים ל-9 הצבעים הקבועים מראש של Chrome, כך ששני צבעי פרופיל עשויים להיראות זהים."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "ההרשאה נדחתה. קיבוץ הכרטיסיות יישאר כבוי."
+  },
+  "aboutTagline": {
+    "message": "הרחבת Chrome חינמית וקוד פתוח לבידוד הפעלות לכל כרטיסייה. הישארו מחוברים למספר חשבונות באותו אתר בו-זמנית."
+  },
+  "supportSectionTitle": {
+    "message": "תמיכה בפרויקט"
+  },
+  "supportDesc": {
+    "message": "Shift חינמי וקוד פתוח. אם זה חוסך לכם זמן, שקלו תמיכה קטנה — היא שומרת על הפרויקט חי וללא פרסומות."
+  },
+  "supportCta": {
+    "message": "תמיכה ב-Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "קישורים"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "חנות האינטרנט של Chrome"
+  },
+  "contextMenuParentTitle": {
+    "message": "פתיחה בהפעלה"
+  },
+  "languageSettingLabel": {
+    "message": "שפה"
+  },
+  "languageSettingDesc": {
+    "message": "חל על חלונית זו, ההגדרות ותפריטי ההקשר. קיצורי המקלדת של Chrome עצמו, שם ההרחבה והתיאור תמיד עוקבים אחר שפת הדפדפן שלך."
+  },
+  "languageOptionSystem": {
+    "message": "מערכת (התאמה לדפדפן)"
+  },
+  "favoritesSectionTitle": {
+    "message": "מועדפים"
+  },
+  "saveFavoriteTitle": {
+    "message": "שמירה במועדפים"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "שמירה במועדפים"
+  },
+  "savedFavoriteTitle": {
+    "message": "נשמר — לחצו כדי להסיר"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "עברו תחילה עם הכרטיסייה הזו לפרופיל כדי לשמור אותה במועדפים."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "לא ניתן לשמור את הדף הזה במועדפים."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "פתיחת המועדף $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "הסרה מהמועדפים"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "הסרת המועדף $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "הפרופיל כבר לא קיים"
+  },
+  "favoritesLimitReached": {
+    "message": "הגעתם למגבלת המועדפים — הסירו אחד כדי לשמור חדש."
+  },
+  "tabFavorites": {
+    "message": "מועדפים"
+  },
+  "favoritesSectionDesc": {
+    "message": "דפים שמורים שנפתחים בפרופיל שנבחר. שמרו דף באמצעות הכוכב בחלון הקופץ; כאן אפשר לשנות שם, כתובת או סדר."
+  },
+  "favoriteLabelColumn": {
+    "message": "תווית"
+  },
+  "favoriteUrlColumn": {
+    "message": "כתובת URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "פרופיל"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "העברת $name$ למעלה",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "העברת $name$ למטה",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "מחיקת $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "אין עדיין מועדפים"
+  },
+  "favoritesEmptySub": {
+    "message": "פתחו דף בפרופיל ולחצו על הכוכב בחלון הקופץ של Shift כדי לשמור אותו כאן."
+  },
+  "favoriteInvalidUrl": {
+    "message": "הזינו כתובת http:// או https:// תקינה."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "סדר המועדפים שונה."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ הוסר.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "קיצורי מקלדת"
+  },
+  "shortcutsSectionDesc": {
+    "message": "מעבר בין פרופילים מעביר את הכרטיסייה הנוכחית לפרופיל הבא או הקודם וטוען אותה מחדש. הוא כבוי כברירת מחדל כדי ש-Ctrl/⌘+Shift+חץ ימשיך לבחור טקסט. אפשר להקצות מקשים בהגדרות הקיצורים של Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "פתיחת החלון הקופץ של Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "העברת הכרטיסייה לפרופיל הבא"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "העברת הכרטיסייה לפרופיל הקודם"
+  },
+  "shortcutNotSet": {
+    "message": "לא הוגדר"
+  },
+  "shortcutsChangeButton": {
+    "message": "שינוי קיצורים"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

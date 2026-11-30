@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "कोणत्याही साइटवर अनेक खात्यांमध्ये स्विच करा — प्रत्येक टॅबला स्वतःचे वेगळे सेशन मिळते."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shift पॉपअप उघडा"
+  },
+  "commandSessionNextDescription": {
+    "message": "या टॅबसाठी पुढील सेशनवर स्विच करा"
+  },
+  "commandSessionPrevDescription": {
+    "message": "या टॅबसाठी मागील सेशनवर स्विच करा"
+  },
+  "popupBrandSub": {
+    "message": "मल्टी-अकाउंट मॅनेजर"
+  },
+  "themeToggleLabel": {
+    "message": "थीम: $theme$ (बदलण्यासाठी क्लिक करा)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "हलकी"
+  },
+  "themeNameDark": {
+    "message": "गडद"
+  },
+  "themeNameSystem": {
+    "message": "सिस्टम"
+  },
+  "openOptionsLabel": {
+    "message": "पर्याय उघडा"
+  },
+  "heroActiveLabel": {
+    "message": "या टॅबवर सक्रिय"
+  },
+  "heroDefaultName": {
+    "message": "डीफॉल्ट"
+  },
+  "heroNoSessionMeta": {
+    "message": "कोणतेही सेशन नेमलेले नाही"
+  },
+  "searchPlaceholder": {
+    "message": "प्रोफाइल शोधा…"
+  },
+  "searchAriaLabel": {
+    "message": "प्रोफाइल शोधा"
+  },
+  "createPlaceholder": {
+    "message": "नवीन प्रोफाइलचे नाव द्या…"
+  },
+  "createButton": {
+    "message": "तयार करा"
+  },
+  "listHeadProfiles": {
+    "message": "प्रोफाइल्स"
+  },
+  "resetToDefault": {
+    "message": "डीफॉल्टवर रीसेट करा"
+  },
+  "switchToDefaultConfirm": {
+    "message": "डीफॉल्टवर स्विच करायचे?"
+  },
+  "cancelButton": {
+    "message": "रद्द करा"
+  },
+  "resetButton": {
+    "message": "रीसेट करा"
+  },
+  "cannotIsolatePage": {
+    "message": "हे पृष्ठ वेगळे करता येत नाही."
+  },
+  "generatedSessionName": {
+    "message": "सेशन $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (प्रत)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "अजून प्रोफाइल्स नाहीत"
+  },
+  "emptyNoProfilesSub": {
+    "message": "खाती वेगळी करणे सुरू करण्यासाठी वर एक तयार करा."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "जुळणी नाही"
+  },
+  "emptyNoMatchesSub": {
+    "message": "वेगळा शोध वापरून पहा."
+  },
+  "duplicateProfileTitle": {
+    "message": "प्रोफाइल डुप्लिकेट करा"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "$name$ प्रोफाइल डुप्लिकेट करा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "नाव बदला"
+  },
+  "renameAriaLabel": {
+    "message": "$name$ प्रोफाइलचे नाव बदला",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "हटवा"
+  },
+  "deleteAriaLabel": {
+    "message": "$name$ प्रोफाइल हटवा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "हटवणे रद्द करा"
+  },
+  "confirmDeleteTitle": {
+    "message": "हटवण्याची पुष्टी करा"
+  },
+  "activeStatusPill": {
+    "message": "सक्रिय"
+  },
+  "heroLiveLabel": {
+    "message": "लाइव्ह"
+  },
+  "openInNewTab": {
+    "message": "नवीन टॅबमध्ये उघडा"
+  },
+  "changeColorTitle": {
+    "message": "रंग बदला"
+  },
+  "changeColorAriaLabel": {
+    "message": "सेशनचा रंग बदला"
+  },
+  "pickColorAriaLabel": {
+    "message": "सेशनचा रंग निवडा"
+  },
+  "sessionColorLabel": {
+    "message": "सेशनचा रंग"
+  },
+  "hueSwatchTitle": {
+    "message": "ह्यू $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "कस्टम ह्यू"
+  },
+  "customHueAriaLabel": {
+    "message": "कस्टम ह्यू"
+  },
+  "customLabel": {
+    "message": "कस्टम"
+  },
+  "customHueValueAriaLabel": {
+    "message": "कस्टम ह्यू मूल्य"
+  },
+  "optionsSubtitle": {
+    "message": "Chrome साठी प्रति-टॅब सेशन आयसोलेशन."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "एक्सटेंशन आवृत्ती"
+  },
+  "tabSettings": {
+    "message": "सेटिंग्ज"
+  },
+  "tabAbout": {
+    "message": "विषयी"
+  },
+  "appearanceSectionTitle": {
+    "message": "दिसणे"
+  },
+  "themeSettingLabel": {
+    "message": "थीम"
+  },
+  "themeSettingDesc": {
+    "message": "OS कलर स्कीम प्राधान्य ओव्हरराइड करा"
+  },
+  "themeGroupAriaLabel": {
+    "message": "थीम"
+  },
+  "autoInheritLabel": {
+    "message": "लिंक केलेले टॅब आपोआप त्याच प्रोफाइलमध्ये उघडा"
+  },
+  "autoInheritDesc": {
+    "message": "सक्षम केल्यावर, वेगळ्या केलेल्या प्रोफाइलवर लिंक (नवीन-टॅब लिंक्स, Ctrl-क्लिक, मिडल-क्लिक) द्वारे उघडलेले टॅब Chrome च्या डीफॉल्ट कुकीजऐवजी त्याच प्रोफाइलमध्ये राहतात."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "टॅब स्ट्रिपमध्ये प्रोफाइलनुसार टॅब गटबद्ध करा"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "प्रत्येक प्रोफाइलचे टॅब रंगीत टॅब गटात ठेवते. Chrome टॅब गट व्यवस्थापित करण्यासाठी परवानगी मागेल. यामुळे तुमचे टॅब पुन्हा क्रमवारीत लावले जातील, आणि गटाचे रंग Chrome च्या 9 पूर्वनिर्धारित रंगांपुरते मर्यादित आहेत, त्यामुळे दोन प्रोफाइल रंग सारखे दिसू शकतात."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "परवानगी नाकारली. टॅब गटबद्धीकरण बंद राहील."
+  },
+  "aboutTagline": {
+    "message": "प्रति-टॅब सेशन आयसोलेशनसाठी एक मोफत, ओपन-सोर्स Chrome एक्सटेंशन. एकाच साइटवर एकाच वेळी अनेक खात्यांमध्ये लॉग इन रहा."
+  },
+  "supportSectionTitle": {
+    "message": "प्रकल्पाला पाठिंबा द्या"
+  },
+  "supportDesc": {
+    "message": "Shift मोफत आणि ओपन-सोर्स आहे. जर याने तुमचा वेळ वाचत असेल, तर एक छोटी टिप देण्याचा विचार करा — यामुळे प्रकल्प जिवंत आणि जाहिरातमुक्त राहतो."
+  },
+  "supportCta": {
+    "message": "Ko-fi वर पाठिंबा द्या"
+  },
+  "linksSectionTitle": {
+    "message": "लिंक्स"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "सेशनमध्ये उघडा"
+  },
+  "languageSettingLabel": {
+    "message": "भाषा"
+  },
+  "languageSettingDesc": {
+    "message": "हे या पॉपअप, पर्याय आणि कॉन्टेक्स्ट मेनूंना लागू होते. Chrome चे स्वतःचे कीबोर्ड शॉर्टकट, एक्सटेंशनचे नाव आणि वर्णन नेहमी तुमच्या ब्राउझरच्या भाषेचे अनुसरण करतात."
+  },
+  "languageOptionSystem": {
+    "message": "सिस्टम (ब्राउझरशी जुळणारी)"
+  },
+  "favoritesSectionTitle": {
+    "message": "आवडते"
+  },
+  "saveFavoriteTitle": {
+    "message": "आवडत्यांमध्ये जतन करा"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "आवडत्यांमध्ये जतन करा"
+  },
+  "savedFavoriteTitle": {
+    "message": "जतन केले — काढण्यासाठी क्लिक करा"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "आवडत्यांमध्ये जतन करण्यासाठी प्रथम हा टॅब प्रोफाइलवर बदला."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "हे पृष्ठ आवडत्यांमध्ये जतन करता येत नाही."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "आवडते $name$ उघडा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "आवडते काढा"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "आवडते $name$ काढा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "प्रोफाइल आता अस्तित्वात नाही"
+  },
+  "favoritesLimitReached": {
+    "message": "आवडत्यांची मर्यादा संपली — नवीन जतन करण्यासाठी एक काढा."
+  },
+  "tabFavorites": {
+    "message": "आवडते"
+  },
+  "favoritesSectionDesc": {
+    "message": "निवडलेल्या प्रोफाइलमध्ये उघडणारी जतन केलेली पृष्ठे. पॉपअपमधील ताऱ्याने जतन करा; येथे नाव, पत्ता किंवा क्रम बदला."
+  },
+  "favoriteLabelColumn": {
+    "message": "लेबल"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "प्रोफाइल"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ वर हलवा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ खाली हलवा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ हटवा",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "अद्याप आवडते नाहीत"
+  },
+  "favoritesEmptySub": {
+    "message": "प्रोफाइलमध्ये पृष्ठ उघडा, नंतर ते येथे जतन करण्यासाठी Shift पॉपअपमधील ताऱ्यावर क्लिक करा."
+  },
+  "favoriteInvalidUrl": {
+    "message": "वैध http:// किंवा https:// पत्ता प्रविष्ट करा."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "आवडत्यांचा क्रम बदलला."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ काढले.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "shortcutsSectionDesc": {
+    "message": "प्रोफाइल बदलल्याने सध्याचा टॅब पुढील किंवा मागील प्रोफाइलमध्ये जातो आणि पुन्हा लोड होतो. Ctrl/⌘+Shift+बाण मजकूर निवडत राहावा म्हणून हे डीफॉल्टनुसार बंद आहे. Chrome च्या शॉर्टकट सेटिंग्जमध्ये कोणत्याही की नेमा."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift पॉपअप उघडा"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "टॅब पुढील प्रोफाइलमध्ये हलवा"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "टॅब मागील प्रोफाइलमध्ये हलवा"
+  },
+  "shortcutNotSet": {
+    "message": "सेट केलेले नाही"
+  },
+  "shortcutsChangeButton": {
+    "message": "शॉर्टकट बदला"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

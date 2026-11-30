@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Váltson több fiók között bármely oldalon — minden lap saját elkülönített munkamenetet kap."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shift felugró ablak megnyitása"
+  },
+  "commandSessionNextDescription": {
+    "message": "Váltás a következő munkamenetre ehhez a laphoz"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Váltás az előző munkamenetre ehhez a laphoz"
+  },
+  "popupBrandSub": {
+    "message": "Több fiókos kezelő"
+  },
+  "themeToggleLabel": {
+    "message": "Téma: $theme$ (kattintson a módosításhoz)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "világos"
+  },
+  "themeNameDark": {
+    "message": "sötét"
+  },
+  "themeNameSystem": {
+    "message": "rendszer"
+  },
+  "openOptionsLabel": {
+    "message": "Beállítások megnyitása"
+  },
+  "heroActiveLabel": {
+    "message": "Aktív ezen a lapon"
+  },
+  "heroDefaultName": {
+    "message": "Alapértelmezett"
+  },
+  "heroNoSessionMeta": {
+    "message": "Nincs hozzárendelt munkamenet"
+  },
+  "searchPlaceholder": {
+    "message": "Profilok keresése…"
+  },
+  "searchAriaLabel": {
+    "message": "Profilok keresése"
+  },
+  "createPlaceholder": {
+    "message": "Új profil elnevezése…"
+  },
+  "createButton": {
+    "message": "Létrehozás"
+  },
+  "listHeadProfiles": {
+    "message": "Profilok"
+  },
+  "resetToDefault": {
+    "message": "Visszaállítás alapértelmezettre"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Váltás alapértelmezettre?"
+  },
+  "cancelButton": {
+    "message": "Mégse"
+  },
+  "resetButton": {
+    "message": "Visszaállítás"
+  },
+  "cannotIsolatePage": {
+    "message": "Ez az oldal nem különíthető el."
+  },
+  "generatedSessionName": {
+    "message": "Munkamenet $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (másolat)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Még nincs profil"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Hozzon létre egyet fent a fiókok elkülönítéséhez."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Nincs találat"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Próbáljon másik keresést."
+  },
+  "duplicateProfileTitle": {
+    "message": "Profil megkettőzése"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "$name$ profil megkettőzése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Átnevezés"
+  },
+  "renameAriaLabel": {
+    "message": "$name$ profil átnevezése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Törlés"
+  },
+  "deleteAriaLabel": {
+    "message": "$name$ profil törlése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Törlés megszakítása"
+  },
+  "confirmDeleteTitle": {
+    "message": "Törlés megerősítése"
+  },
+  "activeStatusPill": {
+    "message": "aktív"
+  },
+  "heroLiveLabel": {
+    "message": "élő"
+  },
+  "openInNewTab": {
+    "message": "Megnyitás új lapon"
+  },
+  "changeColorTitle": {
+    "message": "Szín módosítása"
+  },
+  "changeColorAriaLabel": {
+    "message": "Munkamenet színének módosítása"
+  },
+  "pickColorAriaLabel": {
+    "message": "Munkamenet színének kiválasztása"
+  },
+  "sessionColorLabel": {
+    "message": "Munkamenet színe"
+  },
+  "hueSwatchTitle": {
+    "message": "Árnyalat $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Egyéni árnyalat"
+  },
+  "customHueAriaLabel": {
+    "message": "Egyéni árnyalat"
+  },
+  "customLabel": {
+    "message": "Egyéni"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Egyéni árnyalat értéke"
+  },
+  "optionsSubtitle": {
+    "message": "Laponkénti munkamenet-elkülönítés Chrome-hoz."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Bővítmény verziója"
+  },
+  "tabSettings": {
+    "message": "Beállítások"
+  },
+  "tabAbout": {
+    "message": "Névjegy"
+  },
+  "appearanceSectionTitle": {
+    "message": "Megjelenés"
+  },
+  "themeSettingLabel": {
+    "message": "Téma"
+  },
+  "themeSettingDesc": {
+    "message": "Felülbírálja az operációs rendszer színséma-beállítását"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Téma"
+  },
+  "autoInheritLabel": {
+    "message": "Kapcsolódó lapok automatikus megnyitása ugyanabban a profilban"
+  },
+  "autoInheritDesc": {
+    "message": "Ha engedélyezve van, a hivatkozásból (új lapos hivatkozás, Ctrl-kattintás, középső gombos kattintás) elkülönített profilban megnyitott lapok abban a profilban maradnak, a Chrome alapértelmezett sütijei helyett."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Lapok csoportosítása profil szerint a lapsávban"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Az egyes profilok lapjait színes lapcsoportba helyezi. A Chrome engedélyt kér a lapcsoportok kezeléséhez. Ez átrendezi a lapokat, és a csoportszínek a Chrome 9 előre beállított színére korlátozódnak, így két profilszín egyformának tűnhet."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Az engedély megtagadva. A lapcsoportosítás kikapcsolva marad."
+  },
+  "aboutTagline": {
+    "message": "Ingyenes, nyílt forráskódú Chrome-bővítmény laponkénti munkamenet-elkülönítéshez. Maradjon bejelentkezve több fiókba egyszerre ugyanazon az oldalon."
+  },
+  "supportSectionTitle": {
+    "message": "Támogassa a projektet"
+  },
+  "supportDesc": {
+    "message": "A Shift ingyenes és nyílt forráskódú. Ha időt takarít meg vele, fontolja meg egy kis borravaló adását — ez életben tartja a projektet, reklámmentesen."
+  },
+  "supportCta": {
+    "message": "Támogatás Ko-fin"
+  },
+  "linksSectionTitle": {
+    "message": "Hivatkozások"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Webáruház"
+  },
+  "contextMenuParentTitle": {
+    "message": "Megnyitás munkamenetben"
+  },
+  "languageSettingLabel": {
+    "message": "Nyelv"
+  },
+  "languageSettingDesc": {
+    "message": "Erre a felugró ablakra, a beállításokra és a helyi menükre vonatkozik. A Chrome saját billentyűparancsai, a bővítmény neve és leírása mindig a böngésző nyelvét követik."
+  },
+  "languageOptionSystem": {
+    "message": "Rendszer (böngésző szerint)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Kedvencek"
+  },
+  "saveFavoriteTitle": {
+    "message": "Mentés kedvencként"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Mentés kedvencként"
+  },
+  "savedFavoriteTitle": {
+    "message": "Mentve – kattintson az eltávolításhoz"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Előbb váltsa ezt a lapot egy profilra, hogy kedvencként menthesse."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Ez az oldal nem menthető kedvencként."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "$name$ kedvenc megnyitása",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Kedvenc eltávolítása"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "$name$ kedvenc eltávolítása",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "A profil már nem létezik"
+  },
+  "favoritesLimitReached": {
+    "message": "Elérte a kedvencek korlátját – távolítson el egyet egy újabb mentéséhez."
+  },
+  "tabFavorites": {
+    "message": "Kedvencek"
+  },
+  "favoritesSectionDesc": {
+    "message": "Mentett oldalak, amelyek a kiválasztott profilban nyílnak meg. Mentse őket a felugró ablak csillagával; itt átnevezheti, átirányíthatja vagy átrendezheti őket."
+  },
+  "favoriteLabelColumn": {
+    "message": "Címke"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ mozgatása felfelé",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ mozgatása lefelé",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ törlése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Még nincsenek kedvencek"
+  },
+  "favoritesEmptySub": {
+    "message": "Nyisson meg egy oldalt egy profilban, majd kattintson a Shift felugró ablakának csillagára, hogy ide mentse."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Adjon meg érvényes http:// vagy https:// címet."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "A kedvencek sorrendje megváltozott."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ eltávolítva.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Billentyűparancsok"
+  },
+  "shortcutsSectionDesc": {
+    "message": "A profilváltás az aktuális lapot a következő vagy előző profilba helyezi, és újratölti. Alapértelmezés szerint ki van kapcsolva, hogy a Ctrl/⌘+Shift+nyíl továbbra is szöveget jelöljön ki. Bármilyen billentyűt hozzárendelhet a Chrome billentyűparancs-beállításaiban."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift felugró ablak megnyitása"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Lap áthelyezése a következő profilba"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Lap áthelyezése az előző profilba"
+  },
+  "shortcutNotSet": {
+    "message": "Nincs beállítva"
+  },
+  "shortcutsChangeButton": {
+    "message": "Billentyűparancsok módosítása"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

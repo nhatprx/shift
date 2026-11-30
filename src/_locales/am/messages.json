@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "በማንኛውም ድረ-ገጽ ላይ በበርካታ መለያዎች መካከል ይቀያይሩ — እያንዳንዱ ትር የራሱ የተነጠለ ክፍለ ጊዜ ይኖረዋል።"
+  },
+  "commandExecuteActionDescription": {
+    "message": "የShift ብቅ-ባይ ይክፈቱ"
+  },
+  "commandSessionNextDescription": {
+    "message": "ለዚህ ትር ወደሚቀጥለው ክፍለ ጊዜ ይቀይሩ"
+  },
+  "commandSessionPrevDescription": {
+    "message": "ለዚህ ትር ወደ ቀደመው ክፍለ ጊዜ ይቀይሩ"
+  },
+  "popupBrandSub": {
+    "message": "የብዙ መለያ አስተዳዳሪ"
+  },
+  "themeToggleLabel": {
+    "message": "ገጽታ: $theme$ (ለመቀየር ይጫኑ)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "ብሩህ"
+  },
+  "themeNameDark": {
+    "message": "ጨለማ"
+  },
+  "themeNameSystem": {
+    "message": "ሲስተም"
+  },
+  "openOptionsLabel": {
+    "message": "አማራጮችን ይክፈቱ"
+  },
+  "heroActiveLabel": {
+    "message": "በዚህ ትር ላይ ንቁ"
+  },
+  "heroDefaultName": {
+    "message": "ነባሪ"
+  },
+  "heroNoSessionMeta": {
+    "message": "ምንም ክፍለ ጊዜ አልተመደበም"
+  },
+  "searchPlaceholder": {
+    "message": "መገለጫዎችን ይፈልጉ…"
+  },
+  "searchAriaLabel": {
+    "message": "መገለጫዎችን ይፈልጉ"
+  },
+  "createPlaceholder": {
+    "message": "አዲስ መገለጫ ስም ይስጡ…"
+  },
+  "createButton": {
+    "message": "ፍጠር"
+  },
+  "listHeadProfiles": {
+    "message": "መገለጫዎች"
+  },
+  "resetToDefault": {
+    "message": "ወደ ነባሪ መልስ"
+  },
+  "switchToDefaultConfirm": {
+    "message": "ወደ ነባሪ ይቀየር?"
+  },
+  "cancelButton": {
+    "message": "ይቅር"
+  },
+  "resetButton": {
+    "message": "ዳግም አስጀምር"
+  },
+  "cannotIsolatePage": {
+    "message": "ይህን ገጽ መነጠል አይቻልም።"
+  },
+  "generatedSessionName": {
+    "message": "ክፍለ ጊዜ $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (ቅጂ)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "እስካሁን መገለጫዎች የሉም"
+  },
+  "emptyNoProfilesSub": {
+    "message": "መለያዎችን ለመነጠል ከላይ አንድ ይፍጠሩ።"
+  },
+  "emptyNoMatchesTitle": {
+    "message": "ምንም ግጥሚያ የለም"
+  },
+  "emptyNoMatchesSub": {
+    "message": "የተለየ ፍለጋ ይሞክሩ።"
+  },
+  "duplicateProfileTitle": {
+    "message": "መገለጫ ቅዳ"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "መገለጫ $name$ ቅዳ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "ስም ቀይር"
+  },
+  "renameAriaLabel": {
+    "message": "የመገለጫ $name$ ስም ቀይር",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "ሰርዝ"
+  },
+  "deleteAriaLabel": {
+    "message": "መገለጫ $name$ ሰርዝ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "ስረዛን ይቅር"
+  },
+  "confirmDeleteTitle": {
+    "message": "ስረዛን አረጋግጥ"
+  },
+  "activeStatusPill": {
+    "message": "ንቁ"
+  },
+  "heroLiveLabel": {
+    "message": "ቀጥታ"
+  },
+  "openInNewTab": {
+    "message": "በአዲስ ትር ይክፈቱ"
+  },
+  "changeColorTitle": {
+    "message": "ቀለም ቀይር"
+  },
+  "changeColorAriaLabel": {
+    "message": "የክፍለ ጊዜ ቀለም ቀይር"
+  },
+  "pickColorAriaLabel": {
+    "message": "የክፍለ ጊዜ ቀለም ምረጥ"
+  },
+  "sessionColorLabel": {
+    "message": "የክፍለ ጊዜ ቀለም"
+  },
+  "hueSwatchTitle": {
+    "message": "ሁዌ $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "ብጁ ሁዌ"
+  },
+  "customHueAriaLabel": {
+    "message": "ብጁ ሁዌ"
+  },
+  "customLabel": {
+    "message": "ብጁ"
+  },
+  "customHueValueAriaLabel": {
+    "message": "የብጁ ሁዌ እሴት"
+  },
+  "optionsSubtitle": {
+    "message": "ለChrome በትር-በትር ደረጃ ክፍለ ጊዜ መነጠል።"
+  },
+  "extensionVersionAriaLabel": {
+    "message": "የቅጥያ ስሪት"
+  },
+  "tabSettings": {
+    "message": "ቅንብሮች"
+  },
+  "tabAbout": {
+    "message": "ስለ"
+  },
+  "appearanceSectionTitle": {
+    "message": "መልክ"
+  },
+  "themeSettingLabel": {
+    "message": "ገጽታ"
+  },
+  "themeSettingDesc": {
+    "message": "የOS ቀለም ገጽታ ምርጫን ይሽራል"
+  },
+  "themeGroupAriaLabel": {
+    "message": "ገጽታ"
+  },
+  "autoInheritLabel": {
+    "message": "ከአገናኝ የተከፈቱ ትሮችን በራስ-ሰር በተመሳሳይ መገለጫ ውስጥ ይክፈቱ"
+  },
+  "autoInheritDesc": {
+    "message": "ሲነቃ፣ ከተነጠለ መገለጫ በአገናኝ (አዲስ ትር አገናኞች፣ Ctrl-ጠቅታ፣ መካከለኛ-ጠቅታ) የተከፈቱ ትሮች የChrome ነባሪ ኩኪዎችን ከመጠቀም ይልቅ በዚያ መገለጫ ውስጥ ይቆያሉ።"
+  },
+  "groupTabsByProfileLabel": {
+    "message": "ትሮችን በትር አሞሌ ውስጥ በመገለጫ ቡድን ማድረግ"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "እያንዳንዱን መገለጫ ትሮች ባለቀለም የትር ቡድን ውስጥ ያስገባል። Chrome የትር ቡድኖችን ለማስተዳደር ፈቃድ ይጠይቃል። ይህ ትሮችዎን እንደገና ያደራጃል፣ የቡድን ቀለሞችም በChrome 9 አስቀድሞ በተዘጋጁ ቀለሞች የተገደቡ ናቸው፣ ስለዚህ ሁለት የመገለጫ ቀለሞች ተመሳሳይ ሊመስሉ ይችላሉ።"
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "ፈቃድ ተከልክሏል። የትር ቡድን ማድረግ ጠፍቶ ይቆያል።"
+  },
+  "aboutTagline": {
+    "message": "ለትር-በትር ክፍለ ጊዜ መነጠል የተዘጋጀ ነጻ፣ ክፍት-ምንጭ የChrome ቅጥያ። በተመሳሳይ ድረ-ገጽ ላይ በበርካታ መለያዎች በአንድ ጊዜ ገብተው ይቆዩ።"
+  },
+  "supportSectionTitle": {
+    "message": "ፕሮጀክቱን ይደግፉ"
+  },
+  "supportDesc": {
+    "message": "Shift ነጻ እና ክፍት-ምንጭ ነው። ጊዜዎን የሚያድን ከሆነ፣ ትንሽ ስጦታ ያስቡ — ፕሮጀክቱን በህይወት እና ከማስታወቂያ ነጻ ያደርገዋል።"
+  },
+  "supportCta": {
+    "message": "በKo-fi ይደግፉ"
+  },
+  "linksSectionTitle": {
+    "message": "አገናኞች"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome ድር መደብር"
+  },
+  "contextMenuParentTitle": {
+    "message": "በክፍለ ጊዜ ውስጥ ክፈት"
+  },
+  "languageSettingLabel": {
+    "message": "ቋንቋ"
+  },
+  "languageSettingDesc": {
+    "message": "ለዚህ ብቅ-ባይ፣ ለአማራጮች እና ለአውድ ምናሌዎች ተፈጻሚ ይሆናል። የChrome ራሱ የቁልፍ ሰሌዳ አቋራጮች፣ የቅጥያ ስም እና መግለጫ ሁልጊዜ የአሳሽዎን ቋንቋ ይከተላሉ።"
+  },
+  "languageOptionSystem": {
+    "message": "ሲስተም (ከአሳሽ ጋር ይዛመድ)"
+  },
+  "favoritesSectionTitle": {
+    "message": "ተወዳጆች"
+  },
+  "saveFavoriteTitle": {
+    "message": "እንደ ተወዳጅ አስቀምጥ"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "እንደ ተወዳጅ አስቀምጥ"
+  },
+  "savedFavoriteTitle": {
+    "message": "ተቀምጧል — ለማስወገድ ጠቅ ያድርጉ"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "እንደ ተወዳጅ ለማስቀመጥ መጀመሪያ ይህን ትር ወደ መገለጫ ይለውጡ።"
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "ይህ ገጽ እንደ ተወዳጅ ሊቀመጥ አይችልም።"
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "ተወዳጁን $name$ ክፈት",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "ተወዳጅን አስወግድ"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "ተወዳጁን $name$ አስወግድ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "መገለጫው ከዚህ በኋላ የለም"
+  },
+  "favoritesLimitReached": {
+    "message": "የተወዳጆች ገደብ ደርሷል — አዲስ ለማስቀመጥ አንዱን ያስወግዱ።"
+  },
+  "tabFavorites": {
+    "message": "ተወዳጆች"
+  },
+  "favoritesSectionDesc": {
+    "message": "በተመረጠ መገለጫ ውስጥ የሚከፈቱ የተቀመጡ ገጾች። በብቅ-ባይ መስኮቱ ኮከብ ያስቀምጡ፤ እዚህ ስም፣ አድራሻ ወይም ቅደም ተከተል ይቀይሩ።"
+  },
+  "favoriteLabelColumn": {
+    "message": "መለያ"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "መገለጫ"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ን ወደ ላይ አንቀሳቅስ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ን ወደ ታች አንቀሳቅስ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ን ሰርዝ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "እስካሁን ተወዳጆች የሉም"
+  },
+  "favoritesEmptySub": {
+    "message": "ገጽን በመገለጫ ውስጥ ይክፈቱ፣ ከዚያ እዚህ ለማስቀመጥ በShift ብቅ-ባይ መስኮት ላይ ያለውን ኮከብ ጠቅ ያድርጉ።"
+  },
+  "favoriteInvalidUrl": {
+    "message": "ትክክለኛ http:// ወይም https:// አድራሻ ያስገቡ።"
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "የተወዳጆች ቅደም ተከተል ተቀይሯል።"
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ ተወግዷል።",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "የቁልፍ ሰሌዳ አቋራጮች"
+  },
+  "shortcutsSectionDesc": {
+    "message": "የመገለጫ ዑደት የአሁኑን ትር ወደ ቀጣዩ ወይም ቀዳሚው መገለጫ ያንቀሳቅሰዋል እና እንደገና ይጭነዋል። Ctrl/⌘+Shift+ቀስት ጽሑፍ መምረጡን እንዲቀጥል በነባሪ ጠፍቷል። በChrome አቋራጭ ቅንብሮች ውስጥ ማንኛውንም ቁልፎች ይመድቡ።"
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "የShift ብቅ-ባይን ክፈት"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "ትሩን ወደ ቀጣዩ መገለጫ ቀይር"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "ትሩን ወደ ቀዳሚው መገለጫ ቀይር"
+  },
+  "shortcutNotSet": {
+    "message": "አልተዘጋጀም"
+  },
+  "shortcutsChangeButton": {
+    "message": "አቋራጮችን ቀይር"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

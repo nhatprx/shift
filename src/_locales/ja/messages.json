@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "どのサイトでも複数アカウントを切り替え — タブごとに独立したセッションを持てます。"
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shiftのポップアップを開く"
+  },
+  "commandSessionNextDescription": {
+    "message": "このタブの次のセッションに切り替え"
+  },
+  "commandSessionPrevDescription": {
+    "message": "このタブの前のセッションに切り替え"
+  },
+  "popupBrandSub": {
+    "message": "マルチアカウント管理"
+  },
+  "themeToggleLabel": {
+    "message": "テーマ: $theme$（クリックで変更）",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "ライト"
+  },
+  "themeNameDark": {
+    "message": "ダーク"
+  },
+  "themeNameSystem": {
+    "message": "システム"
+  },
+  "openOptionsLabel": {
+    "message": "オプションを開く"
+  },
+  "heroActiveLabel": {
+    "message": "このタブで有効"
+  },
+  "heroDefaultName": {
+    "message": "デフォルト"
+  },
+  "heroNoSessionMeta": {
+    "message": "セッション未割り当て"
+  },
+  "searchPlaceholder": {
+    "message": "プロファイルを検索…"
+  },
+  "searchAriaLabel": {
+    "message": "プロファイルを検索"
+  },
+  "createPlaceholder": {
+    "message": "新しいプロファイル名…"
+  },
+  "createButton": {
+    "message": "作成"
+  },
+  "listHeadProfiles": {
+    "message": "プロファイル"
+  },
+  "resetToDefault": {
+    "message": "デフォルトに戻す"
+  },
+  "switchToDefaultConfirm": {
+    "message": "デフォルトに切り替えますか？"
+  },
+  "cancelButton": {
+    "message": "キャンセル"
+  },
+  "resetButton": {
+    "message": "リセット"
+  },
+  "cannotIsolatePage": {
+    "message": "このページは分離できません。"
+  },
+  "generatedSessionName": {
+    "message": "セッション $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (コピー)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "プロファイルがありません"
+  },
+  "emptyNoProfilesSub": {
+    "message": "上のボタンから作成してアカウントを分離しましょう。"
+  },
+  "emptyNoMatchesTitle": {
+    "message": "一致なし"
+  },
+  "emptyNoMatchesSub": {
+    "message": "別のキーワードで検索してください。"
+  },
+  "duplicateProfileTitle": {
+    "message": "プロファイルを複製"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "プロファイル $name$ を複製",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "名前を変更"
+  },
+  "renameAriaLabel": {
+    "message": "プロファイル $name$ の名前を変更",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "削除"
+  },
+  "deleteAriaLabel": {
+    "message": "プロファイル $name$ を削除",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "削除をキャンセル"
+  },
+  "confirmDeleteTitle": {
+    "message": "削除を確定"
+  },
+  "activeStatusPill": {
+    "message": "有効"
+  },
+  "heroLiveLabel": {
+    "message": "ライブ"
+  },
+  "openInNewTab": {
+    "message": "新しいタブで開く"
+  },
+  "changeColorTitle": {
+    "message": "色を変更"
+  },
+  "changeColorAriaLabel": {
+    "message": "セッションの色を変更"
+  },
+  "pickColorAriaLabel": {
+    "message": "セッションの色を選択"
+  },
+  "sessionColorLabel": {
+    "message": "セッションカラー"
+  },
+  "hueSwatchTitle": {
+    "message": "色相 $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "カスタム色相"
+  },
+  "customHueAriaLabel": {
+    "message": "カスタム色相"
+  },
+  "customLabel": {
+    "message": "カスタム"
+  },
+  "customHueValueAriaLabel": {
+    "message": "カスタム色相の値"
+  },
+  "optionsSubtitle": {
+    "message": "Chrome向けタブ単位のセッション分離。"
+  },
+  "extensionVersionAriaLabel": {
+    "message": "拡張機能のバージョン"
+  },
+  "tabSettings": {
+    "message": "設定"
+  },
+  "tabAbout": {
+    "message": "概要"
+  },
+  "appearanceSectionTitle": {
+    "message": "外観"
+  },
+  "themeSettingLabel": {
+    "message": "テーマ"
+  },
+  "themeSettingDesc": {
+    "message": "OSのカラースキーム設定を上書き"
+  },
+  "themeGroupAriaLabel": {
+    "message": "テーマ"
+  },
+  "autoInheritLabel": {
+    "message": "リンクから開いたタブを同じプロファイルで自動的に開く"
+  },
+  "autoInheritDesc": {
+    "message": "有効にすると、分離されたプロファイル上のリンク（新しいタブリンク、Ctrlクリック、中クリック）から開いたタブは、Chromeの標準Cookieではなく、そのプロファイル内にとどまります。"
+  },
+  "groupTabsByProfileLabel": {
+    "message": "タブバーでプロファイルごとにタブをグループ化"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "各プロファイルのタブを色付きのタブグループにまとめます。Chromeがタブグループを管理する許可を求めます。これによりタブが再配置され、グループの色はChromeのプリセット9色に限られるため、2つのプロファイルの色が同じに見えることがあります。"
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "許可が拒否されました。タブのグループ化はオフのままです。"
+  },
+  "aboutTagline": {
+    "message": "タブ単位のセッション分離を実現する無料のオープンソースChrome拡張機能。同じサイトの複数アカウントに同時にログインしたままにできます。"
+  },
+  "supportSectionTitle": {
+    "message": "プロジェクトを応援する"
+  },
+  "supportDesc": {
+    "message": "Shiftは無料のオープンソースです。時間の節約に役立ったら、少額のチップをご検討ください — プロジェクトの継続と広告なしの運営に役立ちます。"
+  },
+  "supportCta": {
+    "message": "Ko-fiで応援する"
+  },
+  "linksSectionTitle": {
+    "message": "リンク"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chromeウェブストア"
+  },
+  "contextMenuParentTitle": {
+    "message": "セッションで開く"
+  },
+  "languageSettingLabel": {
+    "message": "言語"
+  },
+  "languageSettingDesc": {
+    "message": "このポップアップ、オプション、コンテキストメニューに適用されます。Chrome自体のキーボードショートカット、拡張機能名、説明は常にブラウザの言語に従います。"
+  },
+  "languageOptionSystem": {
+    "message": "システム（ブラウザに合わせる）"
+  },
+  "favoritesSectionTitle": {
+    "message": "お気に入り"
+  },
+  "saveFavoriteTitle": {
+    "message": "お気に入りに保存"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "お気に入りに保存"
+  },
+  "savedFavoriteTitle": {
+    "message": "保存済み — クリックで削除"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "お気に入りに保存するには、まずこのタブをプロファイルに切り替えてください。"
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "このページはお気に入りに保存できません。"
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "お気に入り $name$ を開く",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "お気に入りを削除"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "お気に入り $name$ を削除",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "プロファイルは存在しません"
+  },
+  "favoritesLimitReached": {
+    "message": "お気に入りの上限に達しました。新しく保存するには 1 件削除してください。"
+  },
+  "tabFavorites": {
+    "message": "お気に入り"
+  },
+  "favoritesSectionDesc": {
+    "message": "選択したプロファイルで開く保存済みページです。ポップアップの星ボタンで保存し、ここで名前・アドレス・並び順を変更できます。"
+  },
+  "favoriteLabelColumn": {
+    "message": "ラベル"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "プロファイル"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ を上へ移動",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ を下へ移動",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ を削除",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "お気に入りはまだありません"
+  },
+  "favoritesEmptySub": {
+    "message": "プロファイルでページを開き、Shift のポップアップで星をクリックするとここに保存されます。"
+  },
+  "favoriteInvalidUrl": {
+    "message": "有効な http:// または https:// のアドレスを入力してください。"
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "お気に入りを並べ替えました。"
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ を削除しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "キーボード ショートカット"
+  },
+  "shortcutsSectionDesc": {
+    "message": "プロファイルの切り替えは、現在のタブを次または前のプロファイルに移動して再読み込みします。Ctrl/⌘+Shift+矢印キーでのテキスト選択を妨げないよう、既定ではオフです。Chrome のショートカット設定で任意のキーを割り当ててください。"
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift のポップアップを開く"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "タブを次のプロファイルに移動"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "タブを前のプロファイルに移動"
+  },
+  "shortcutNotSet": {
+    "message": "未設定"
+  },
+  "shortcutsChangeButton": {
+    "message": "ショートカットを変更"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

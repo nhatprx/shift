@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "بدّل بين عدة حسابات على أي موقع — يحصل كل تبويب على جلسة معزولة خاصة به."
+  },
+  "commandExecuteActionDescription": {
+    "message": "فتح نافذة Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "التبديل إلى الجلسة التالية لهذا التبويب"
+  },
+  "commandSessionPrevDescription": {
+    "message": "التبديل إلى الجلسة السابقة لهذا التبويب"
+  },
+  "popupBrandSub": {
+    "message": "مدير حسابات متعددة"
+  },
+  "themeToggleLabel": {
+    "message": "المظهر: $theme$ (انقر للتغيير)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "فاتح"
+  },
+  "themeNameDark": {
+    "message": "داكن"
+  },
+  "themeNameSystem": {
+    "message": "النظام"
+  },
+  "openOptionsLabel": {
+    "message": "فتح الإعدادات"
+  },
+  "heroActiveLabel": {
+    "message": "نشط في هذا التبويب"
+  },
+  "heroDefaultName": {
+    "message": "افتراضي"
+  },
+  "heroNoSessionMeta": {
+    "message": "لا توجد جلسة محددة"
+  },
+  "searchPlaceholder": {
+    "message": "بحث في الملفات الشخصية…"
+  },
+  "searchAriaLabel": {
+    "message": "بحث في الملفات الشخصية"
+  },
+  "createPlaceholder": {
+    "message": "اسم ملف شخصي جديد…"
+  },
+  "createButton": {
+    "message": "إنشاء"
+  },
+  "listHeadProfiles": {
+    "message": "الملفات الشخصية"
+  },
+  "resetToDefault": {
+    "message": "إعادة الضبط إلى الافتراضي"
+  },
+  "switchToDefaultConfirm": {
+    "message": "التبديل إلى الافتراضي؟"
+  },
+  "cancelButton": {
+    "message": "إلغاء"
+  },
+  "resetButton": {
+    "message": "إعادة ضبط"
+  },
+  "cannotIsolatePage": {
+    "message": "لا يمكن عزل هذه الصفحة."
+  },
+  "generatedSessionName": {
+    "message": "جلسة $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (نسخة)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "لا توجد ملفات شخصية بعد"
+  },
+  "emptyNoProfilesSub": {
+    "message": "أنشئ واحدًا أعلاه لبدء عزل الحسابات."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "لا توجد نتائج"
+  },
+  "emptyNoMatchesSub": {
+    "message": "جرّب بحثًا مختلفًا."
+  },
+  "duplicateProfileTitle": {
+    "message": "تكرار الملف الشخصي"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "تكرار الملف الشخصي $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "إعادة تسمية"
+  },
+  "renameAriaLabel": {
+    "message": "إعادة تسمية الملف الشخصي $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "حذف"
+  },
+  "deleteAriaLabel": {
+    "message": "حذف الملف الشخصي $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "إلغاء الحذف"
+  },
+  "confirmDeleteTitle": {
+    "message": "تأكيد الحذف"
+  },
+  "activeStatusPill": {
+    "message": "نشط"
+  },
+  "heroLiveLabel": {
+    "message": "مباشر"
+  },
+  "openInNewTab": {
+    "message": "فتح في تبويب جديد"
+  },
+  "changeColorTitle": {
+    "message": "تغيير اللون"
+  },
+  "changeColorAriaLabel": {
+    "message": "تغيير لون الجلسة"
+  },
+  "pickColorAriaLabel": {
+    "message": "اختيار لون الجلسة"
+  },
+  "sessionColorLabel": {
+    "message": "لون الجلسة"
+  },
+  "hueSwatchTitle": {
+    "message": "درجة اللون $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "درجة لون مخصصة"
+  },
+  "customHueAriaLabel": {
+    "message": "درجة لون مخصصة"
+  },
+  "customLabel": {
+    "message": "مخصص"
+  },
+  "customHueValueAriaLabel": {
+    "message": "قيمة درجة اللون المخصصة"
+  },
+  "optionsSubtitle": {
+    "message": "عزل الجلسات لكل تبويب في Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "إصدار الإضافة"
+  },
+  "tabSettings": {
+    "message": "الإعدادات"
+  },
+  "tabAbout": {
+    "message": "حول"
+  },
+  "appearanceSectionTitle": {
+    "message": "المظهر"
+  },
+  "themeSettingLabel": {
+    "message": "المظهر"
+  },
+  "themeSettingDesc": {
+    "message": "تجاوز إعداد نظام الألوان لنظام التشغيل"
+  },
+  "themeGroupAriaLabel": {
+    "message": "المظهر"
+  },
+  "autoInheritLabel": {
+    "message": "فتح التبويبات المرتبطة تلقائيًا في نفس الملف الشخصي"
+  },
+  "autoInheritDesc": {
+    "message": "عند التفعيل، تبقى التبويبات المفتوحة من رابط (روابط تبويب جديد، Ctrl+نقر، النقر الأوسط) على ملف شخصي معزول ضمن نفس الملف الشخصي بدلاً من استخدام ملفات تعريف الارتباط الافتراضية في Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "تجميع علامات التبويب حسب الملف الشخصي في شريط علامات التبويب"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "يضع علامات تبويب كل ملف شخصي في مجموعة ملونة. سيطلب Chrome إذنًا لإدارة مجموعات علامات التبويب. سيؤدي هذا إلى إعادة ترتيب علامات التبويب لديك، وتقتصر ألوان المجموعات على ألوان Chrome الجاهزة التسعة، لذا قد يبدو لونا ملفين شخصيين متشابهين."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "تم رفض الإذن. سيبقى تجميع علامات التبويب معطلاً."
+  },
+  "aboutTagline": {
+    "message": "إضافة Chrome مجانية ومفتوحة المصدر لعزل الجلسات لكل تبويب. ابقَ مسجّلاً في عدة حسابات على نفس الموقع في وقت واحد."
+  },
+  "supportSectionTitle": {
+    "message": "دعم المشروع"
+  },
+  "supportDesc": {
+    "message": "Shift مجاني ومفتوح المصدر. إذا كان يوفر عليك الوقت، ففكّر في تقديم دعم بسيط — فهذا يبقي المشروع حيًا وخاليًا من الإعلانات."
+  },
+  "supportCta": {
+    "message": "الدعم عبر Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "روابط"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "متجر Chrome الإلكتروني"
+  },
+  "contextMenuParentTitle": {
+    "message": "فتح في جلسة"
+  },
+  "languageSettingLabel": {
+    "message": "اللغة"
+  },
+  "languageSettingDesc": {
+    "message": "ينطبق على هذه النافذة المنبثقة والإعدادات وقوائم السياق. تتبع اختصارات لوحة المفاتيح الخاصة بـ Chrome واسم الإضافة ووصفها دائمًا لغة متصفحك."
+  },
+  "languageOptionSystem": {
+    "message": "النظام (مطابقة المتصفح)"
+  },
+  "favoritesSectionTitle": {
+    "message": "المفضلة"
+  },
+  "saveFavoriteTitle": {
+    "message": "حفظ في المفضلة"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "حفظ في المفضلة"
+  },
+  "savedFavoriteTitle": {
+    "message": "تم الحفظ — انقر للإزالة"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "بدّل هذه العلامة إلى ملف شخصي أولاً لحفظها في المفضلة."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "لا يمكن حفظ هذه الصفحة في المفضلة."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "فتح المفضلة $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "إزالة من المفضلة"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "إزالة المفضلة $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "لم يعد الملف الشخصي موجودًا"
+  },
+  "favoritesLimitReached": {
+    "message": "تم بلوغ حد المفضلة — أزل عنصرًا لحفظ عنصر آخر."
+  },
+  "tabFavorites": {
+    "message": "المفضلة"
+  },
+  "favoritesSectionDesc": {
+    "message": "صفحات محفوظة تُفتح في ملف شخصي محدد. احفظ صفحة بالنجمة في النافذة المنبثقة، وأعد تسميتها أو غيّر عنوانها أو ترتيبها هنا."
+  },
+  "favoriteLabelColumn": {
+    "message": "التسمية"
+  },
+  "favoriteUrlColumn": {
+    "message": "عنوان URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "الملف الشخصي"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "نقل $name$ لأعلى",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "نقل $name$ لأسفل",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "حذف $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "لا توجد مفضلات بعد"
+  },
+  "favoritesEmptySub": {
+    "message": "افتح صفحة في ملف شخصي، ثم انقر على النجمة في نافذة Shift المنبثقة لحفظها هنا."
+  },
+  "favoriteInvalidUrl": {
+    "message": "أدخل عنوان http:// أو https:// صالحًا."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "تم تغيير ترتيب المفضلة."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "تمت إزالة $name$.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "اختصارات لوحة المفاتيح"
+  },
+  "shortcutsSectionDesc": {
+    "message": "ينقل التبديل بين الملفات الشخصية علامة التبويب الحالية إلى الملف الشخصي التالي أو السابق ويعيد تحميلها. وهو متوقف افتراضيًا حتى يظل Ctrl/⌘+Shift+السهم يحدد النص. عيّن أي مفاتيح من إعدادات اختصارات Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "فتح نافذة Shift المنبثقة"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "نقل التبويب إلى الملف الشخصي التالي"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "نقل التبويب إلى الملف الشخصي السابق"
+  },
+  "shortcutNotSet": {
+    "message": "غير معيّن"
+  },
+  "shortcutsChangeButton": {
+    "message": "تغيير الاختصارات"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

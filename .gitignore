@@ -1,0 +1,21 @@
+.agents
+.claude
+.codex
+skills-lock.json
+releases/
+dist/
+node_modules/
+coverage/
+.DS_Store
+GUIDE.md
+plans/
+AGENTS.md
+CLAUDE.md
+.repomixignore
+.opencode
+release-manifest.json
+.env
+# Playwright
+test-results/
+playwright-report/
+screenshot/

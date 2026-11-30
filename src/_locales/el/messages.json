@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Εναλλαγή μεταξύ πολλών λογαριασμών σε οποιονδήποτε ιστότοπο — κάθε καρτέλα έχει τη δική της απομονωμένη περίοδο σύνδεσης."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Άνοιγμα αναδυόμενου παραθύρου Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "Μετάβαση στην επόμενη περίοδο σύνδεσης για αυτήν την καρτέλα"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Μετάβαση στην προηγούμενη περίοδο σύνδεσης για αυτήν την καρτέλα"
+  },
+  "popupBrandSub": {
+    "message": "Διαχειριστής πολλαπλών λογαριασμών"
+  },
+  "themeToggleLabel": {
+    "message": "Θέμα: $theme$ (κάντε κλικ για αλλαγή)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "ανοιχτό"
+  },
+  "themeNameDark": {
+    "message": "σκούρο"
+  },
+  "themeNameSystem": {
+    "message": "σύστημα"
+  },
+  "openOptionsLabel": {
+    "message": "Άνοιγμα επιλογών"
+  },
+  "heroActiveLabel": {
+    "message": "Ενεργό σε αυτήν την καρτέλα"
+  },
+  "heroDefaultName": {
+    "message": "Προεπιλογή"
+  },
+  "heroNoSessionMeta": {
+    "message": "Δεν έχει οριστεί περίοδος σύνδεσης"
+  },
+  "searchPlaceholder": {
+    "message": "Αναζήτηση προφίλ…"
+  },
+  "searchAriaLabel": {
+    "message": "Αναζήτηση προφίλ"
+  },
+  "createPlaceholder": {
+    "message": "Ονομάστε ένα νέο προφίλ…"
+  },
+  "createButton": {
+    "message": "Δημιουργία"
+  },
+  "listHeadProfiles": {
+    "message": "Προφίλ"
+  },
+  "resetToDefault": {
+    "message": "Επαναφορά στην προεπιλογή"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Εναλλαγή στην προεπιλογή;"
+  },
+  "cancelButton": {
+    "message": "Ακύρωση"
+  },
+  "resetButton": {
+    "message": "Επαναφορά"
+  },
+  "cannotIsolatePage": {
+    "message": "Δεν είναι δυνατή η απομόνωση αυτής της σελίδας."
+  },
+  "generatedSessionName": {
+    "message": "Περίοδος σύνδεσης $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (αντίγραφο)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Δεν υπάρχουν ακόμη προφίλ"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Δημιουργήστε ένα παραπάνω για να ξεκινήσετε την απομόνωση λογαριασμών."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Καμία αντιστοιχία"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Δοκιμάστε διαφορετική αναζήτηση."
+  },
+  "duplicateProfileTitle": {
+    "message": "Διπλασιασμός προφίλ"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Διπλασιασμός προφίλ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Μετονομασία"
+  },
+  "renameAriaLabel": {
+    "message": "Μετονομασία προφίλ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Διαγραφή"
+  },
+  "deleteAriaLabel": {
+    "message": "Διαγραφή προφίλ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Ακύρωση διαγραφής"
+  },
+  "confirmDeleteTitle": {
+    "message": "Επιβεβαίωση διαγραφής"
+  },
+  "activeStatusPill": {
+    "message": "ενεργό"
+  },
+  "heroLiveLabel": {
+    "message": "ζωντανά"
+  },
+  "openInNewTab": {
+    "message": "Άνοιγμα σε νέα καρτέλα"
+  },
+  "changeColorTitle": {
+    "message": "Αλλαγή χρώματος"
+  },
+  "changeColorAriaLabel": {
+    "message": "Αλλαγή χρώματος περιόδου σύνδεσης"
+  },
+  "pickColorAriaLabel": {
+    "message": "Επιλογή χρώματος περιόδου σύνδεσης"
+  },
+  "sessionColorLabel": {
+    "message": "Χρώμα περιόδου σύνδεσης"
+  },
+  "hueSwatchTitle": {
+    "message": "Απόχρωση $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Προσαρμοσμένη απόχρωση"
+  },
+  "customHueAriaLabel": {
+    "message": "Προσαρμοσμένη απόχρωση"
+  },
+  "customLabel": {
+    "message": "Προσαρμοσμένο"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Τιμή προσαρμοσμένης απόχρωσης"
+  },
+  "optionsSubtitle": {
+    "message": "Απομόνωση περιόδου σύνδεσης ανά καρτέλα για το Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Έκδοση επέκτασης"
+  },
+  "tabSettings": {
+    "message": "Ρυθμίσεις"
+  },
+  "tabAbout": {
+    "message": "Σχετικά"
+  },
+  "appearanceSectionTitle": {
+    "message": "Εμφάνιση"
+  },
+  "themeSettingLabel": {
+    "message": "Θέμα"
+  },
+  "themeSettingDesc": {
+    "message": "Παράκαμψη της προτίμησης χρωματικού θέματος του λειτουργικού συστήματος"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Θέμα"
+  },
+  "autoInheritLabel": {
+    "message": "Αυτόματο άνοιγμα συνδεδεμένων καρτελών στο ίδιο προφίλ"
+  },
+  "autoInheritDesc": {
+    "message": "Όταν είναι ενεργοποιημένο, οι καρτέλες που ανοίγουν από έναν σύνδεσμο (σύνδεσμοι νέας καρτέλας, Ctrl-κλικ, μεσαίο κλικ) σε ένα απομονωμένο προφίλ παραμένουν σε αυτό το προφίλ αντί να χρησιμοποιούν τα προεπιλεγμένα cookies του Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Ομαδοποίηση καρτελών ανά προφίλ στη γραμμή καρτελών"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Τοποθετεί τις καρτέλες κάθε προφίλ σε μια έγχρωμη ομάδα καρτελών. Το Chrome θα ζητήσει άδεια για τη διαχείριση ομάδων καρτελών. Αυτό θα αναδιατάξει τις καρτέλες σας και τα χρώματα ομάδων περιορίζονται στα 9 προκαθορισμένα χρώματα του Chrome, οπότε δύο χρώματα προφίλ ενδέχεται να μοιάζουν ίδια."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Η άδεια απορρίφθηκε. Η ομαδοποίηση καρτελών παραμένει απενεργοποιημένη."
+  },
+  "aboutTagline": {
+    "message": "Μια δωρεάν επέκταση Chrome ανοιχτού κώδικα για απομόνωση περιόδου σύνδεσης ανά καρτέλα. Παραμείνετε συνδεδεμένοι σε πολλούς λογαριασμούς στον ίδιο ιστότοπο ταυτόχρονα."
+  },
+  "supportSectionTitle": {
+    "message": "Υποστηρίξτε το έργο"
+  },
+  "supportDesc": {
+    "message": "Το Shift είναι δωρεάν και ανοιχτού κώδικα. Αν σας εξοικονομεί χρόνο, σκεφτείτε ένα μικρό φιλοδώρημα — κρατά το έργο ζωντανό και χωρίς διαφημίσεις."
+  },
+  "supportCta": {
+    "message": "Υποστήριξη στο Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Σύνδεσμοι"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Άνοιγμα σε περίοδο σύνδεσης"
+  },
+  "languageSettingLabel": {
+    "message": "Γλώσσα"
+  },
+  "languageSettingDesc": {
+    "message": "Ισχύει για αυτό το αναδυόμενο παράθυρο, τις επιλογές και τα μενού περιβάλλοντος. Οι συντομεύσεις πληκτρολογίου, το όνομα και η περιγραφή της επέκτασης του Chrome ακολουθούν πάντα τη γλώσσα του προγράμματος περιήγησής σας."
+  },
+  "languageOptionSystem": {
+    "message": "Σύστημα (όπως το πρόγραμμα περιήγησης)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Αγαπημένα"
+  },
+  "saveFavoriteTitle": {
+    "message": "Αποθήκευση στα αγαπημένα"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Αποθήκευση στα αγαπημένα"
+  },
+  "savedFavoriteTitle": {
+    "message": "Αποθηκεύτηκε — κάντε κλικ για αφαίρεση"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Αλλάξτε πρώτα αυτήν την καρτέλα σε προφίλ για να την αποθηκεύσετε στα αγαπημένα."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Αυτή η σελίδα δεν μπορεί να αποθηκευτεί στα αγαπημένα."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Άνοιγμα του αγαπημένου $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Αφαίρεση από τα αγαπημένα"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Αφαίρεση του αγαπημένου $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Το προφίλ δεν υπάρχει πλέον"
+  },
+  "favoritesLimitReached": {
+    "message": "Συμπληρώθηκε το όριο αγαπημένων — αφαιρέστε ένα για να αποθηκεύσετε άλλο."
+  },
+  "tabFavorites": {
+    "message": "Αγαπημένα"
+  },
+  "favoritesSectionDesc": {
+    "message": "Αποθηκευμένες σελίδες που ανοίγουν σε επιλεγμένο προφίλ. Αποθηκεύστε μία με το αστέρι στο αναδυόμενο παράθυρο· εδώ τη μετονομάζετε, αλλάζετε διεύθυνση ή σειρά."
+  },
+  "favoriteLabelColumn": {
+    "message": "Ετικέτα"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Προφίλ"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Μετακίνηση του $name$ επάνω",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Μετακίνηση του $name$ κάτω",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Διαγραφή του $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Δεν υπάρχουν ακόμη αγαπημένα"
+  },
+  "favoritesEmptySub": {
+    "message": "Ανοίξτε μια σελίδα σε ένα προφίλ και κάντε κλικ στο αστέρι στο αναδυόμενο παράθυρο του Shift για να την αποθηκεύσετε εδώ."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Εισαγάγετε έγκυρη διεύθυνση http:// ή https://."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Η σειρά των αγαπημένων άλλαξε."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "Το $name$ αφαιρέθηκε.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Συντομεύσεις πληκτρολογίου"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Η εναλλαγή προφίλ μεταφέρει την τρέχουσα καρτέλα στο επόμενο ή στο προηγούμενο προφίλ και την επαναφορτώνει. Είναι απενεργοποιημένη από προεπιλογή, ώστε το Ctrl/⌘+Shift+Βέλος να συνεχίζει να επιλέγει κείμενο. Ορίστε πλήκτρα στις ρυθμίσεις συντομεύσεων του Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Άνοιγμα αναδυόμενου παραθύρου Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Μεταφορά καρτέλας στο επόμενο προφίλ"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Μεταφορά καρτέλας στο προηγούμενο προφίλ"
+  },
+  "shortcutNotSet": {
+    "message": "Δεν έχει οριστεί"
+  },
+  "shortcutsChangeButton": {
+    "message": "Αλλαγή συντομεύσεων"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

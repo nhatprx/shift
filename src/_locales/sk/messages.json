@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Prepínajte medzi viacerými účtami na ľubovoľnej stránke — každá karta získa vlastnú izolovanú reláciu."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Otvoriť kontextové okno Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "Prepnúť na ďalšiu reláciu pre túto kartu"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Prepnúť na predchádzajúcu reláciu pre túto kartu"
+  },
+  "popupBrandSub": {
+    "message": "Správca viacerých účtov"
+  },
+  "themeToggleLabel": {
+    "message": "Motív: $theme$ (kliknutím zmeníte)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "svetlý"
+  },
+  "themeNameDark": {
+    "message": "tmavý"
+  },
+  "themeNameSystem": {
+    "message": "systémový"
+  },
+  "openOptionsLabel": {
+    "message": "Otvoriť možnosti"
+  },
+  "heroActiveLabel": {
+    "message": "Aktívne na tejto karte"
+  },
+  "heroDefaultName": {
+    "message": "Predvolené"
+  },
+  "heroNoSessionMeta": {
+    "message": "Žiadna priradená relácia"
+  },
+  "searchPlaceholder": {
+    "message": "Hľadať profily…"
+  },
+  "searchAriaLabel": {
+    "message": "Hľadať profily"
+  },
+  "createPlaceholder": {
+    "message": "Pomenujte nový profil…"
+  },
+  "createButton": {
+    "message": "Vytvoriť"
+  },
+  "listHeadProfiles": {
+    "message": "Profily"
+  },
+  "resetToDefault": {
+    "message": "Obnoviť predvolené"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Prepnúť na predvolené?"
+  },
+  "cancelButton": {
+    "message": "Zrušiť"
+  },
+  "resetButton": {
+    "message": "Obnoviť"
+  },
+  "cannotIsolatePage": {
+    "message": "Túto stránku nie je možné izolovať."
+  },
+  "generatedSessionName": {
+    "message": "Relácia $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (kópia)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Zatiaľ žiadne profily"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Vytvorte jeden vyššie na izoláciu účtov."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Žiadne zhody"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Skúste iné vyhľadávanie."
+  },
+  "duplicateProfileTitle": {
+    "message": "Duplikovať profil"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Duplikovať profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Premenovať"
+  },
+  "renameAriaLabel": {
+    "message": "Premenovať profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Odstrániť"
+  },
+  "deleteAriaLabel": {
+    "message": "Odstrániť profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Zrušiť odstránenie"
+  },
+  "confirmDeleteTitle": {
+    "message": "Potvrdiť odstránenie"
+  },
+  "activeStatusPill": {
+    "message": "aktívne"
+  },
+  "heroLiveLabel": {
+    "message": "naživo"
+  },
+  "openInNewTab": {
+    "message": "Otvoriť na novej karte"
+  },
+  "changeColorTitle": {
+    "message": "Zmeniť farbu"
+  },
+  "changeColorAriaLabel": {
+    "message": "Zmeniť farbu relácie"
+  },
+  "pickColorAriaLabel": {
+    "message": "Vybrať farbu relácie"
+  },
+  "sessionColorLabel": {
+    "message": "Farba relácie"
+  },
+  "hueSwatchTitle": {
+    "message": "Odtieň $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Vlastný odtieň"
+  },
+  "customHueAriaLabel": {
+    "message": "Vlastný odtieň"
+  },
+  "customLabel": {
+    "message": "Vlastný"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Hodnota vlastného odtieňa"
+  },
+  "optionsSubtitle": {
+    "message": "Izolácia relácií podľa kariet pre Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Verzia rozšírenia"
+  },
+  "tabSettings": {
+    "message": "Nastavenia"
+  },
+  "tabAbout": {
+    "message": "O aplikácii"
+  },
+  "appearanceSectionTitle": {
+    "message": "Vzhľad"
+  },
+  "themeSettingLabel": {
+    "message": "Motív"
+  },
+  "themeSettingDesc": {
+    "message": "Prepíše nastavenie farebnej schémy operačného systému"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Motív"
+  },
+  "autoInheritLabel": {
+    "message": "Automaticky otvárať prepojené karty v rovnakom profile"
+  },
+  "autoInheritDesc": {
+    "message": "Keď je povolené, karty otvorené z odkazu (odkazy novej karty, Ctrl-klik, stredné tlačidlo) v izolovanom profile zostanú v tomto profile namiesto použitia predvolených cookies Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Zoskupovať karty podľa profilu na paneli kariet"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Umiestni karty každého profilu do farebnej skupiny kariet. Chrome požiada o povolenie na správu skupín kariet. Tým sa karty preusporiadajú a farby skupín sú obmedzené na 9 prednastavených farieb Chromu, takže dve farby profilov môžu vyzerať rovnako."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Povolenie zamietnuté. Zoskupovanie kariet zostáva vypnuté."
+  },
+  "aboutTagline": {
+    "message": "Bezplatné rozšírenie Chrome s otvoreným zdrojovým kódom na izoláciu relácií podľa kariet. Zostaňte prihlásení vo viacerých účtoch na tej istej stránke súčasne."
+  },
+  "supportSectionTitle": {
+    "message": "Podporte projekt"
+  },
+  "supportDesc": {
+    "message": "Shift je bezplatný a s otvoreným zdrojovým kódom. Ak vám šetrí čas, zvážte malý príspevok — udrží projekt nažive a bez reklám."
+  },
+  "supportCta": {
+    "message": "Podporiť na Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Odkazy"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Otvoriť v relácii"
+  },
+  "languageSettingLabel": {
+    "message": "Jazyk"
+  },
+  "languageSettingDesc": {
+    "message": "Platí pre toto kontextové okno, možnosti a kontextové ponuky. Vlastné klávesové skratky, názov a popis rozšírenia v Chrome vždy sledujú jazyk vášho prehliadača."
+  },
+  "languageOptionSystem": {
+    "message": "Systémový (podľa prehliadača)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Obľúbené"
+  },
+  "saveFavoriteTitle": {
+    "message": "Uložiť medzi obľúbené"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Uložiť medzi obľúbené"
+  },
+  "savedFavoriteTitle": {
+    "message": "Uložené – kliknutím odstránite"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Najprv prepnite túto kartu na profil, aby ste ju mohli uložiť medzi obľúbené."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Túto stránku nie je možné uložiť medzi obľúbené."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Otvoriť obľúbenú položku $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Odstrániť z obľúbených"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Odstrániť obľúbenú položku $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profil už neexistuje"
+  },
+  "favoritesLimitReached": {
+    "message": "Dosiahol sa limit obľúbených – jednu odstráňte, aby ste mohli uložiť ďalšiu."
+  },
+  "tabFavorites": {
+    "message": "Obľúbené"
+  },
+  "favoritesSectionDesc": {
+    "message": "Uložené stránky, ktoré sa otvoria vo zvolenom profile. Uložte ich hviezdičkou vo vyskakovacom okne; tu ich premenujte, zmeňte adresu alebo poradie."
+  },
+  "favoriteLabelColumn": {
+    "message": "Označenie"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Posunúť $name$ nahor",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Posunúť $name$ nadol",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Odstrániť $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Zatiaľ žiadne obľúbené"
+  },
+  "favoritesEmptySub": {
+    "message": "Otvorte stránku v profile a kliknutím na hviezdičku vo vyskakovacom okne Shift ju sem uložte."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Zadajte platnú adresu http:// alebo https://."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Poradie obľúbených sa zmenilo."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ odstránené.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Klávesové skratky"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Prepínanie profilov presunie aktuálnu kartu do nasledujúceho alebo predchádzajúceho profilu a znova ju načíta. Predvolene je vypnuté, aby Ctrl/⌘+Shift+šípka naďalej vyberali text. Klávesy priraďte v nastaveniach skratiek Chromu."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Otvoriť kontextové okno Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Presunúť kartu do nasledujúceho profilu"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Presunúť kartu do predchádzajúceho profilu"
+  },
+  "shortcutNotSet": {
+    "message": "Nenastavené"
+  },
+  "shortcutsChangeButton": {
+    "message": "Zmeniť skratky"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

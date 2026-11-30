@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Switch between multiple accounts on any site — each tab gets its own isolated session."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Open Shift popup"
+  },
+  "commandSessionNextDescription": {
+    "message": "Switch to next session for this tab"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Switch to previous session for this tab"
+  },
+  "popupBrandSub": {
+    "message": "Multi-account manager"
+  },
+  "themeToggleLabel": {
+    "message": "Theme: $theme$ (click to change)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "light"
+  },
+  "themeNameDark": {
+    "message": "dark"
+  },
+  "themeNameSystem": {
+    "message": "system"
+  },
+  "openOptionsLabel": {
+    "message": "Open options"
+  },
+  "heroActiveLabel": {
+    "message": "Active on this tab"
+  },
+  "heroDefaultName": {
+    "message": "Default"
+  },
+  "heroNoSessionMeta": {
+    "message": "No session scoped"
+  },
+  "searchPlaceholder": {
+    "message": "Search profiles…"
+  },
+  "searchAriaLabel": {
+    "message": "Search profiles"
+  },
+  "createPlaceholder": {
+    "message": "Name a new profile…"
+  },
+  "createButton": {
+    "message": "Create"
+  },
+  "listHeadProfiles": {
+    "message": "Profiles"
+  },
+  "resetToDefault": {
+    "message": "Reset to default"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Switch to default?"
+  },
+  "cancelButton": {
+    "message": "Cancel"
+  },
+  "resetButton": {
+    "message": "Reset"
+  },
+  "cannotIsolatePage": {
+    "message": "Cannot isolate this page."
+  },
+  "generatedSessionName": {
+    "message": "Session $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (copy)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "No profiles yet"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Create one above to start isolating accounts."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "No matches"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Try a different search."
+  },
+  "duplicateProfileTitle": {
+    "message": "Duplicate profile"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Duplicate profile $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Rename"
+  },
+  "renameAriaLabel": {
+    "message": "Rename profile $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Delete"
+  },
+  "deleteAriaLabel": {
+    "message": "Delete profile $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Cancel delete"
+  },
+  "confirmDeleteTitle": {
+    "message": "Confirm delete"
+  },
+  "activeStatusPill": {
+    "message": "active"
+  },
+  "heroLiveLabel": {
+    "message": "live"
+  },
+  "openInNewTab": {
+    "message": "Open in new tab"
+  },
+  "changeColorTitle": {
+    "message": "Change colour"
+  },
+  "changeColorAriaLabel": {
+    "message": "Change session colour"
+  },
+  "pickColorAriaLabel": {
+    "message": "Pick session colour"
+  },
+  "sessionColorLabel": {
+    "message": "Session colour"
+  },
+  "hueSwatchTitle": {
+    "message": "Hue $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Custom hue"
+  },
+  "customHueAriaLabel": {
+    "message": "Custom hue"
+  },
+  "customLabel": {
+    "message": "Custom"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Custom hue value"
+  },
+  "optionsSubtitle": {
+    "message": "Per-tab session isolation for Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Extension version"
+  },
+  "tabSettings": {
+    "message": "Settings"
+  },
+  "tabAbout": {
+    "message": "About"
+  },
+  "appearanceSectionTitle": {
+    "message": "Appearance"
+  },
+  "themeSettingLabel": {
+    "message": "Theme"
+  },
+  "themeSettingDesc": {
+    "message": "Override the OS colour scheme preference"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Theme"
+  },
+  "autoInheritLabel": {
+    "message": "Auto-open linked tabs in the same profile"
+  },
+  "autoInheritDesc": {
+    "message": "When enabled, tabs opened from a link (new-tab links, Ctrl-click, middle-click) on an isolated profile stay in that profile instead of using Chrome's default cookies."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Group tabs by profile in the tab strip"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Puts each profile's tabs into a colored tab group. Chrome will ask permission to manage tab groups. This reorders your tabs, and group colors are limited to Chrome's 9 preset colors, so two profile colors may look the same."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Permission declined. Tab grouping stays off."
+  },
+  "aboutTagline": {
+    "message": "A free, open-source Chrome extension for per-tab session isolation. Stay logged into multiple accounts on the same site, simultaneously."
+  },
+  "supportSectionTitle": {
+    "message": "Support the project"
+  },
+  "supportDesc": {
+    "message": "Shift is free and open-source. If it saves you time, consider a small tip — it keeps the project alive and ad-free."
+  },
+  "supportCta": {
+    "message": "Support on Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Links"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Open in Session"
+  },
+  "languageSettingLabel": {
+    "message": "Language"
+  },
+  "languageSettingDesc": {
+    "message": "Applies to this popup, Options, and context menus. Chrome's own keyboard shortcuts, extension name, and description always follow your browser's language."
+  },
+  "languageOptionSystem": {
+    "message": "System (match browser)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Favourites"
+  },
+  "saveFavoriteTitle": {
+    "message": "Save as favourite"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Save as favourite"
+  },
+  "savedFavoriteTitle": {
+    "message": "Saved — click to remove"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Switch this tab to a profile first to save it as a favourite."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "This page cannot be saved as a favourite."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Open favourite $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Remove favourite"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Remove favourite $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profile no longer exists"
+  },
+  "favoritesLimitReached": {
+    "message": "Favourite limit reached — remove one to save another."
+  },
+  "tabFavorites": {
+    "message": "Favourites"
+  },
+  "favoritesSectionDesc": {
+    "message": "Saved pages that open in a chosen profile. Save one with the star in the popup; rename, re-point or reorder it here."
+  },
+  "favoriteLabelColumn": {
+    "message": "Label"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profile"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Move $name$ up",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Move $name$ down",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Delete $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "No favourites yet"
+  },
+  "favoritesEmptySub": {
+    "message": "Open a page in a profile, then click the star in the Shift popup to save it here."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Enter a valid http:// or https:// address."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Favourites reordered."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ removed.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Keyboard shortcuts"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Profile cycling moves the current tab to the next or previous profile and reloads it. It is off by default so Ctrl/⌘+Shift+Arrow keeps selecting text. Assign any keys in Chrome's shortcut settings."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Open Shift popup"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Switch tab to next profile"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Switch tab to previous profile"
+  },
+  "shortcutNotSet": {
+    "message": "Not set"
+  },
+  "shortcutsChangeButton": {
+    "message": "Change shortcuts"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Wissel op elke site tussen meerdere accounts — elk tabblad krijgt zijn eigen geïsoleerde sessie."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shift-popup openen"
+  },
+  "commandSessionNextDescription": {
+    "message": "Naar volgende sessie voor dit tabblad wisselen"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Naar vorige sessie voor dit tabblad wisselen"
+  },
+  "popupBrandSub": {
+    "message": "Multi-accountbeheer"
+  },
+  "themeToggleLabel": {
+    "message": "Thema: $theme$ (klik om te wijzigen)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "licht"
+  },
+  "themeNameDark": {
+    "message": "donker"
+  },
+  "themeNameSystem": {
+    "message": "systeem"
+  },
+  "openOptionsLabel": {
+    "message": "Opties openen"
+  },
+  "heroActiveLabel": {
+    "message": "Actief op dit tabblad"
+  },
+  "heroDefaultName": {
+    "message": "Standaard"
+  },
+  "heroNoSessionMeta": {
+    "message": "Geen sessie toegewezen"
+  },
+  "searchPlaceholder": {
+    "message": "Profielen zoeken…"
+  },
+  "searchAriaLabel": {
+    "message": "Profielen zoeken"
+  },
+  "createPlaceholder": {
+    "message": "Geef een nieuw profiel een naam…"
+  },
+  "createButton": {
+    "message": "Aanmaken"
+  },
+  "listHeadProfiles": {
+    "message": "Profielen"
+  },
+  "resetToDefault": {
+    "message": "Terugzetten naar standaard"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Overschakelen naar standaard?"
+  },
+  "cancelButton": {
+    "message": "Annuleren"
+  },
+  "resetButton": {
+    "message": "Terugzetten"
+  },
+  "cannotIsolatePage": {
+    "message": "Deze pagina kan niet worden geïsoleerd."
+  },
+  "generatedSessionName": {
+    "message": "Sessie $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (kopie)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Nog geen profielen"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Maak er hierboven een aan om accounts te isoleren."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Geen overeenkomsten"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Probeer een andere zoekopdracht."
+  },
+  "duplicateProfileTitle": {
+    "message": "Profiel dupliceren"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Profiel $name$ dupliceren",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Naam wijzigen"
+  },
+  "renameAriaLabel": {
+    "message": "Naam van profiel $name$ wijzigen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Verwijderen"
+  },
+  "deleteAriaLabel": {
+    "message": "Profiel $name$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Verwijderen annuleren"
+  },
+  "confirmDeleteTitle": {
+    "message": "Verwijderen bevestigen"
+  },
+  "activeStatusPill": {
+    "message": "actief"
+  },
+  "heroLiveLabel": {
+    "message": "live"
+  },
+  "openInNewTab": {
+    "message": "Openen in nieuw tabblad"
+  },
+  "changeColorTitle": {
+    "message": "Kleur wijzigen"
+  },
+  "changeColorAriaLabel": {
+    "message": "Sessiekleur wijzigen"
+  },
+  "pickColorAriaLabel": {
+    "message": "Sessiekleur kiezen"
+  },
+  "sessionColorLabel": {
+    "message": "Sessiekleur"
+  },
+  "hueSwatchTitle": {
+    "message": "Tint $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Aangepaste tint"
+  },
+  "customHueAriaLabel": {
+    "message": "Aangepaste tint"
+  },
+  "customLabel": {
+    "message": "Aangepast"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Waarde van aangepaste tint"
+  },
+  "optionsSubtitle": {
+    "message": "Sessie-isolatie per tabblad voor Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Versie van de extensie"
+  },
+  "tabSettings": {
+    "message": "Instellingen"
+  },
+  "tabAbout": {
+    "message": "Over"
+  },
+  "appearanceSectionTitle": {
+    "message": "Weergave"
+  },
+  "themeSettingLabel": {
+    "message": "Thema"
+  },
+  "themeSettingDesc": {
+    "message": "Voorkeur voor het kleurenschema van het besturingssysteem overschrijven"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Thema"
+  },
+  "autoInheritLabel": {
+    "message": "Gekoppelde tabbladen automatisch in hetzelfde profiel openen"
+  },
+  "autoInheritDesc": {
+    "message": "Indien ingeschakeld blijven tabbladen die vanuit een link (nieuw-tabblad-links, Ctrl-klik, middelste klik) op een geïsoleerd profiel worden geopend in dat profiel, in plaats van de standaardcookies van Chrome te gebruiken."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Tabbladen groeperen op profiel in de tabbalk"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Plaatst de tabbladen van elk profiel in een gekleurde tabbladgroep. Chrome vraagt toestemming om tabbladgroepen te beheren. Dit herschikt uw tabbladen, en groepskleuren zijn beperkt tot de 9 vooraf ingestelde kleuren van Chrome, dus twee profielkleuren kunnen er hetzelfde uitzien."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Toestemming geweigerd. Tabbladgroepering blijft uitgeschakeld."
+  },
+  "aboutTagline": {
+    "message": "Een gratis, opensource Chrome-extensie voor sessie-isolatie per tabblad. Blijf tegelijkertijd ingelogd op meerdere accounts op dezelfde site."
+  },
+  "supportSectionTitle": {
+    "message": "Steun het project"
+  },
+  "supportDesc": {
+    "message": "Shift is gratis en opensource. Als het je tijd bespaart, overweeg dan een kleine fooi — dat houdt het project levend en reclamevrij."
+  },
+  "supportCta": {
+    "message": "Steun op Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Links"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Openen in sessie"
+  },
+  "languageSettingLabel": {
+    "message": "Taal"
+  },
+  "languageSettingDesc": {
+    "message": "Geldt voor deze popup, de opties en contextmenu's. Chromes eigen sneltoetsen, extensienaam en beschrijving volgen altijd de taal van je browser."
+  },
+  "languageOptionSystem": {
+    "message": "Systeem (volgens browser)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Favorieten"
+  },
+  "saveFavoriteTitle": {
+    "message": "Opslaan als favoriet"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Opslaan als favoriet"
+  },
+  "savedFavoriteTitle": {
+    "message": "Opgeslagen — klik om te verwijderen"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Zet dit tabblad eerst op een profiel om het als favoriet op te slaan."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Deze pagina kan niet als favoriet worden opgeslagen."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Favoriet $name$ openen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Favoriet verwijderen"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Favoriet $name$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profiel bestaat niet meer"
+  },
+  "favoritesLimitReached": {
+    "message": "Limiet voor favorieten bereikt — verwijder er een om een nieuwe op te slaan."
+  },
+  "tabFavorites": {
+    "message": "Favorieten"
+  },
+  "favoritesSectionDesc": {
+    "message": "Opgeslagen pagina’s die in een gekozen profiel worden geopend. Sla er een op met de ster in de pop-up; hernoem, verwijs opnieuw of herschik ze hier."
+  },
+  "favoriteLabelColumn": {
+    "message": "Label"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profiel"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ omhoog verplaatsen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ omlaag verplaatsen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Nog geen favorieten"
+  },
+  "favoritesEmptySub": {
+    "message": "Open een pagina in een profiel en klik op de ster in de Shift-pop-up om die hier op te slaan."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Voer een geldig http://- of https://-adres in."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Favorieten opnieuw gerangschikt."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ verwijderd.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Sneltoetsen"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Profielwisselen verplaatst het huidige tabblad naar het volgende of vorige profiel en laadt het opnieuw. Het staat standaard uit, zodat Ctrl/⌘+Shift+pijl tekst blijft selecteren. Wijs toetsen toe in de sneltoetsinstellingen van Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift-pop-up openen"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Tabblad naar volgend profiel verplaatsen"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Tabblad naar vorig profiel verplaatsen"
+  },
+  "shortcutNotSet": {
+    "message": "Niet ingesteld"
+  },
+  "shortcutsChangeButton": {
+    "message": "Sneltoetsen wijzigen"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

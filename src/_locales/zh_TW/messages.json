@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "在任何網站上切換多個帳號 — 每個分頁都擁有獨立的工作階段。"
+  },
+  "commandExecuteActionDescription": {
+    "message": "開啟 Shift 彈出視窗"
+  },
+  "commandSessionNextDescription": {
+    "message": "切換至此分頁的下一個工作階段"
+  },
+  "commandSessionPrevDescription": {
+    "message": "切換至此分頁的上一個工作階段"
+  },
+  "popupBrandSub": {
+    "message": "多帳號管理工具"
+  },
+  "themeToggleLabel": {
+    "message": "佈景主題：$theme$（點擊以變更）",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "淺色"
+  },
+  "themeNameDark": {
+    "message": "深色"
+  },
+  "themeNameSystem": {
+    "message": "系統預設"
+  },
+  "openOptionsLabel": {
+    "message": "開啟選項"
+  },
+  "heroActiveLabel": {
+    "message": "此分頁已啟用"
+  },
+  "heroDefaultName": {
+    "message": "預設"
+  },
+  "heroNoSessionMeta": {
+    "message": "尚未指定工作階段"
+  },
+  "searchPlaceholder": {
+    "message": "搜尋設定檔…"
+  },
+  "searchAriaLabel": {
+    "message": "搜尋設定檔"
+  },
+  "createPlaceholder": {
+    "message": "輸入新設定檔名稱…"
+  },
+  "createButton": {
+    "message": "建立"
+  },
+  "listHeadProfiles": {
+    "message": "設定檔"
+  },
+  "resetToDefault": {
+    "message": "重設為預設值"
+  },
+  "switchToDefaultConfirm": {
+    "message": "要切換至預設值嗎？"
+  },
+  "cancelButton": {
+    "message": "取消"
+  },
+  "resetButton": {
+    "message": "重設"
+  },
+  "cannotIsolatePage": {
+    "message": "此頁面無法隔離。"
+  },
+  "generatedSessionName": {
+    "message": "工作階段 $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$（複本）",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "尚無任何設定檔"
+  },
+  "emptyNoProfilesSub": {
+    "message": "在上方建立一個，開始隔離帳號。"
+  },
+  "emptyNoMatchesTitle": {
+    "message": "查無符合項目"
+  },
+  "emptyNoMatchesSub": {
+    "message": "請嘗試其他搜尋關鍵字。"
+  },
+  "duplicateProfileTitle": {
+    "message": "複製設定檔"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "複製設定檔 $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "重新命名"
+  },
+  "renameAriaLabel": {
+    "message": "重新命名設定檔 $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "刪除"
+  },
+  "deleteAriaLabel": {
+    "message": "刪除設定檔 $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "取消刪除"
+  },
+  "confirmDeleteTitle": {
+    "message": "確認刪除"
+  },
+  "activeStatusPill": {
+    "message": "使用中"
+  },
+  "heroLiveLabel": {
+    "message": "即時"
+  },
+  "openInNewTab": {
+    "message": "在新分頁中開啟"
+  },
+  "changeColorTitle": {
+    "message": "變更顏色"
+  },
+  "changeColorAriaLabel": {
+    "message": "變更工作階段顏色"
+  },
+  "pickColorAriaLabel": {
+    "message": "選擇工作階段顏色"
+  },
+  "sessionColorLabel": {
+    "message": "工作階段顏色"
+  },
+  "hueSwatchTitle": {
+    "message": "色相 $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "自訂色相"
+  },
+  "customHueAriaLabel": {
+    "message": "自訂色相"
+  },
+  "customLabel": {
+    "message": "自訂"
+  },
+  "customHueValueAriaLabel": {
+    "message": "自訂色相數值"
+  },
+  "optionsSubtitle": {
+    "message": "適用於 Chrome 的逐分頁工作階段隔離。"
+  },
+  "extensionVersionAriaLabel": {
+    "message": "擴充功能版本"
+  },
+  "tabSettings": {
+    "message": "設定"
+  },
+  "tabAbout": {
+    "message": "關於"
+  },
+  "appearanceSectionTitle": {
+    "message": "外觀"
+  },
+  "themeSettingLabel": {
+    "message": "佈景主題"
+  },
+  "themeSettingDesc": {
+    "message": "覆寫作業系統的配色方案設定"
+  },
+  "themeGroupAriaLabel": {
+    "message": "佈景主題"
+  },
+  "autoInheritLabel": {
+    "message": "自動在相同設定檔中開啟連結的分頁"
+  },
+  "autoInheritDesc": {
+    "message": "啟用後，從隔離設定檔中的連結（開新分頁連結、Ctrl 點擊、中鍵點擊）開啟的分頁會留在該設定檔中，而不會使用 Chrome 的預設 Cookie。"
+  },
+  "groupTabsByProfileLabel": {
+    "message": "在分頁列中依設定檔將分頁分組"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "將每個設定檔的分頁放入彩色分頁群組。Chrome 將要求管理分頁群組的權限。這會重新排列您的分頁，且群組顏色僅限於 Chrome 預設的 9 種顏色，因此兩個設定檔的顏色可能看起來相同。"
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "權限遭拒。分頁分組將保持關閉。"
+  },
+  "aboutTagline": {
+    "message": "一款免費、開放原始碼的 Chrome 擴充功能，提供逐分頁工作階段隔離。讓你能同時登入同一網站的多個帳號。"
+  },
+  "supportSectionTitle": {
+    "message": "支持這個專案"
+  },
+  "supportDesc": {
+    "message": "Shift 是免費且開放原始碼的。如果它幫你節省了時間，歡迎小額贊助 — 這能讓專案持續維運且不含廣告。"
+  },
+  "supportCta": {
+    "message": "在 Ko-fi 上贊助"
+  },
+  "linksSectionTitle": {
+    "message": "相關連結"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome 線上應用程式商店"
+  },
+  "contextMenuParentTitle": {
+    "message": "以工作階段開啟"
+  },
+  "languageSettingLabel": {
+    "message": "語言"
+  },
+  "languageSettingDesc": {
+    "message": "適用於此彈出視窗、選項頁面與右鍵選單。Chrome 本身的鍵盤快捷鍵、擴充功能名稱與描述一律依瀏覽器語言而定。"
+  },
+  "languageOptionSystem": {
+    "message": "系統預設（跟隨瀏覽器）"
+  },
+  "favoritesSectionTitle": {
+    "message": "我的最愛"
+  },
+  "saveFavoriteTitle": {
+    "message": "加入我的最愛"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "加入我的最愛"
+  },
+  "savedFavoriteTitle": {
+    "message": "已加入 — 按一下即可移除"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "請先將此分頁切換到某個設定檔，才能加入我的最愛。"
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "這個頁面無法加入我的最愛。"
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "開啟我的最愛 $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "移除我的最愛"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "移除我的最愛 $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "該設定檔已不存在"
+  },
+  "favoritesLimitReached": {
+    "message": "已達我的最愛上限，請先移除一項再新增。"
+  },
+  "tabFavorites": {
+    "message": "我的最愛"
+  },
+  "favoritesSectionDesc": {
+    "message": "已儲存的頁面會在所選設定檔中開啟。用彈出式視窗中的星號儲存，在這裡重新命名、改網址或調整順序。"
+  },
+  "favoriteLabelColumn": {
+    "message": "名稱"
+  },
+  "favoriteUrlColumn": {
+    "message": "網址"
+  },
+  "favoriteProfileColumn": {
+    "message": "設定檔"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "將 $name$ 上移",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "將 $name$ 下移",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "刪除 $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "尚無我的最愛"
+  },
+  "favoritesEmptySub": {
+    "message": "在某個設定檔中開啟頁面，然後按一下 Shift 彈出式視窗中的星號即可儲存到這裡。"
+  },
+  "favoriteInvalidUrl": {
+    "message": "請輸入有效的 http:// 或 https:// 網址。"
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "我的最愛順序已調整。"
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "已移除 $name$。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "鍵盤快速鍵"
+  },
+  "shortcutsSectionDesc": {
+    "message": "切換設定檔會將目前分頁移到下一個或上一個設定檔並重新載入。此功能預設為關閉，讓 Ctrl/⌘+Shift+方向鍵仍可用來選取文字。可在 Chrome 的快速鍵設定中指派任意按鍵。"
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "開啟 Shift 彈出式視窗"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "將分頁切換到下一個設定檔"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "將分頁切換到上一個設定檔"
+  },
+  "shortcutNotSet": {
+    "message": "未設定"
+  },
+  "shortcutsChangeButton": {
+    "message": "變更快速鍵"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

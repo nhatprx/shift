@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "ಯಾವುದೇ ಸೈಟ್‌ನಲ್ಲಿ ಬಹು ಖಾತೆಗಳ ನಡುವೆ ಬದಲಾಯಿಸಿ — ಪ್ರತಿ ಟ್ಯಾಬ್‌ಗೆ ತನ್ನದೇ ಆದ ಪ್ರತ್ಯೇಕ ಸೆಷನ್ ಇರುತ್ತದೆ."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shift ಪಾಪ್‌ಅಪ್ ತೆರೆಯಿರಿ"
+  },
+  "commandSessionNextDescription": {
+    "message": "ಈ ಟ್ಯಾಬ್‌ಗಾಗಿ ಮುಂದಿನ ಸೆಷನ್‌ಗೆ ಬದಲಾಯಿಸಿ"
+  },
+  "commandSessionPrevDescription": {
+    "message": "ಈ ಟ್ಯಾಬ್‌ಗಾಗಿ ಹಿಂದಿನ ಸೆಷನ್‌ಗೆ ಬದಲಾಯಿಸಿ"
+  },
+  "popupBrandSub": {
+    "message": "ಬಹು-ಖಾತೆ ನಿರ್ವಾಹಕ"
+  },
+  "themeToggleLabel": {
+    "message": "ಥೀಮ್: $theme$ (ಬದಲಾಯಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "ಬೆಳಕು"
+  },
+  "themeNameDark": {
+    "message": "ಗಾಢ"
+  },
+  "themeNameSystem": {
+    "message": "ಸಿಸ್ಟಂ"
+  },
+  "openOptionsLabel": {
+    "message": "ಆಯ್ಕೆಗಳನ್ನು ತೆರೆಯಿರಿ"
+  },
+  "heroActiveLabel": {
+    "message": "ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸಕ್ರಿಯ"
+  },
+  "heroDefaultName": {
+    "message": "ಡೀಫಾಲ್ಟ್"
+  },
+  "heroNoSessionMeta": {
+    "message": "ಯಾವುದೇ ಸೆಷನ್ ನಿಗದಿಪಡಿಸಿಲ್ಲ"
+  },
+  "searchPlaceholder": {
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಹುಡುಕಿ…"
+  },
+  "searchAriaLabel": {
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಹುಡುಕಿ"
+  },
+  "createPlaceholder": {
+    "message": "ಹೊಸ ಪ್ರೊಫೈಲ್‌ಗೆ ಹೆಸರಿಡಿ…"
+  },
+  "createButton": {
+    "message": "ರಚಿಸಿ"
+  },
+  "listHeadProfiles": {
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳು"
+  },
+  "resetToDefault": {
+    "message": "ಡೀಫಾಲ್ಟ್‌ಗೆ ಮರುಹೊಂದಿಸಿ"
+  },
+  "switchToDefaultConfirm": {
+    "message": "ಡೀಫಾಲ್ಟ್‌ಗೆ ಬದಲಾಯಿಸುವುದೇ?"
+  },
+  "cancelButton": {
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "resetButton": {
+    "message": "ಮರುಹೊಂದಿಸಿ"
+  },
+  "cannotIsolatePage": {
+    "message": "ಈ ಪುಟವನ್ನು ಪ್ರತ್ಯೇಕಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "generatedSessionName": {
+    "message": "ಸೆಷನ್ $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (ಪ್ರತಿ)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "ಇನ್ನೂ ಯಾವುದೇ ಪ್ರೊಫೈಲ್‌ಗಳಿಲ್ಲ"
+  },
+  "emptyNoProfilesSub": {
+    "message": "ಖಾತೆಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸಲು ಪ್ರಾರಂಭಿಸಲು ಮೇಲೆ ಒಂದನ್ನು ರಚಿಸಿ."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆ ಇಲ್ಲ"
+  },
+  "emptyNoMatchesSub": {
+    "message": "ಬೇರೆ ಹುಡುಕಾಟವನ್ನು ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "duplicateProfileTitle": {
+    "message": "ಪ್ರೊಫೈಲ್ ನಕಲಿಸಿ"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "$name$ ಪ್ರೊಫೈಲ್ ನಕಲಿಸಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "ಮರುಹೆಸರಿಸಿ"
+  },
+  "renameAriaLabel": {
+    "message": "$name$ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "ಅಳಿಸಿ"
+  },
+  "deleteAriaLabel": {
+    "message": "$name$ ಪ್ರೊಫೈಲ್ ಅಳಿಸಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "ಅಳಿಸುವಿಕೆಯನ್ನು ರದ್ದುಮಾಡಿ"
+  },
+  "confirmDeleteTitle": {
+    "message": "ಅಳಿಸುವಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಿ"
+  },
+  "activeStatusPill": {
+    "message": "ಸಕ್ರಿಯ"
+  },
+  "heroLiveLabel": {
+    "message": "ಲೈವ್"
+  },
+  "openInNewTab": {
+    "message": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "changeColorTitle": {
+    "message": "ಬಣ್ಣ ಬದಲಾಯಿಸಿ"
+  },
+  "changeColorAriaLabel": {
+    "message": "ಸೆಷನ್ ಬಣ್ಣ ಬದಲಾಯಿಸಿ"
+  },
+  "pickColorAriaLabel": {
+    "message": "ಸೆಷನ್ ಬಣ್ಣ ಆಯ್ಕೆ ಮಾಡಿ"
+  },
+  "sessionColorLabel": {
+    "message": "ಸೆಷನ್ ಬಣ್ಣ"
+  },
+  "hueSwatchTitle": {
+    "message": "ಹ್ಯೂ $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "ಕಸ್ಟಮ್ ಹ್ಯೂ"
+  },
+  "customHueAriaLabel": {
+    "message": "ಕಸ್ಟಮ್ ಹ್ಯೂ"
+  },
+  "customLabel": {
+    "message": "ಕಸ್ಟಮ್"
+  },
+  "customHueValueAriaLabel": {
+    "message": "ಕಸ್ಟಮ್ ಹ್ಯೂ ಮೌಲ್ಯ"
+  },
+  "optionsSubtitle": {
+    "message": "Chrome ಗಾಗಿ ಪ್ರತಿ-ಟ್ಯಾಬ್ ಸೆಷನ್ ಪ್ರತ್ಯೇಕತೆ."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "ಎಕ್ಸ್‌ಟೆನ್ಷನ್ ಆವೃತ್ತಿ"
+  },
+  "tabSettings": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "tabAbout": {
+    "message": "ಬಗ್ಗೆ"
+  },
+  "appearanceSectionTitle": {
+    "message": "ಗೋಚರತೆ"
+  },
+  "themeSettingLabel": {
+    "message": "ಥೀಮ್"
+  },
+  "themeSettingDesc": {
+    "message": "OS ಬಣ್ಣ ಯೋಜನೆ ಆದ್ಯತೆಯನ್ನು ಅತಿಕ್ರಮಿಸಿ"
+  },
+  "themeGroupAriaLabel": {
+    "message": "ಥೀಮ್"
+  },
+  "autoInheritLabel": {
+    "message": "ಲಿಂಕ್ ಮಾಡಿದ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅದೇ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "autoInheritDesc": {
+    "message": "ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಪ್ರತ್ಯೇಕಿಸಿದ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಲಿಂಕ್ (ಹೊಸ-ಟ್ಯಾಬ್ ಲಿಂಕ್‌ಗಳು, Ctrl-ಕ್ಲಿಕ್, ಮಿಡಲ್-ಕ್ಲಿಕ್) ಮೂಲಕ ತೆರೆದ ಟ್ಯಾಬ್‌ಗಳು Chrome ನ ಡೀಫಾಲ್ಟ್ ಕುಕೀಗಳ ಬದಲು ಅದೇ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತವೆ."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "ಟ್ಯಾಬ್ ಸ್ಟ್ರಿಪ್‌ನಲ್ಲಿ ಪ್ರೊಫೈಲ್ ಪ್ರಕಾರ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಗುಂಪು ಮಾಡಿ"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "ಪ್ರತಿ ಪ್ರೊಫೈಲ್‌ನ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಬಣ್ಣದ ಟ್ಯಾಬ್ ಗುಂಪಿನಲ್ಲಿ ಇರಿಸುತ್ತದೆ. ಟ್ಯಾಬ್ ಗುಂಪುಗಳನ್ನು ನಿರ್ವಹಿಸಲು Chrome ಅನುಮತಿ ಕೇಳುತ್ತದೆ. ಇದು ನಿಮ್ಮ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಮರುಹೊಂದಿಸುತ್ತದೆ, ಮತ್ತು ಗುಂಪಿನ ಬಣ್ಣಗಳು Chrome ನ 9 ಪೂರ್ವನಿಗದಿತ ಬಣ್ಣಗಳಿಗೆ ಸೀಮಿತವಾಗಿವೆ, ಆದ್ದರಿಂದ ಎರಡು ಪ್ರೊಫೈಲ್ ಬಣ್ಣಗಳು ಒಂದೇ ರೀತಿ ಕಾಣಿಸಬಹುದು."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಟ್ಯಾಬ್ ಗುಂಪುಗೊಳಿಸುವಿಕೆ ಆಫ್ ಆಗಿಯೇ ಉಳಿಯುತ್ತದೆ."
+  },
+  "aboutTagline": {
+    "message": "ಪ್ರತಿ-ಟ್ಯಾಬ್ ಸೆಷನ್ ಪ್ರತ್ಯೇಕತೆಗಾಗಿ ಉಚಿತ, ಓಪನ್-ಸೋರ್ಸ್ Chrome ಎಕ್ಸ್‌ಟೆನ್ಷನ್. ಒಂದೇ ಸೈಟ್‌ನಲ್ಲಿ ಏಕಕಾಲದಲ್ಲಿ ಬಹು ಖಾತೆಗಳಲ್ಲಿ ಲಾಗ್ ಇನ್ ಆಗಿರಿ."
+  },
+  "supportSectionTitle": {
+    "message": "ಯೋಜನೆಗೆ ಬೆಂಬಲ ನೀಡಿ"
+  },
+  "supportDesc": {
+    "message": "Shift ಉಚಿತ ಮತ್ತು ಓಪನ್-ಸೋರ್ಸ್ ಆಗಿದೆ. ಇದು ನಿಮ್ಮ ಸಮಯ ಉಳಿಸಿದರೆ, ಸಣ್ಣ ಟಿಪ್ ನೀಡುವುದನ್ನು ಪರಿಗಣಿಸಿ — ಇದು ಯೋಜನೆಯನ್ನು ಜೀವಂತವಾಗಿ ಮತ್ತು ಜಾಹೀರಾತು-ಮುಕ್ತವಾಗಿ ಇಡುತ್ತದೆ."
+  },
+  "supportCta": {
+    "message": "Ko-fi ನಲ್ಲಿ ಬೆಂಬಲಿಸಿ"
+  },
+  "linksSectionTitle": {
+    "message": "ಲಿಂಕ್‌ಗಳು"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "ಸೆಷನ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "languageSettingLabel": {
+    "message": "ಭಾಷೆ"
+  },
+  "languageSettingDesc": {
+    "message": "ಇದು ಈ ಪಾಪ್‌ಅಪ್, ಆಯ್ಕೆಗಳು ಮತ್ತು ಸಂದರ್ಭ ಮೆನುಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ. Chrome ನ ಸ್ವಂತ ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು, ಎಕ್ಸ್‌ಟೆನ್ಷನ್ ಹೆಸರು ಮತ್ತು ವಿವರಣೆ ಯಾವಾಗಲೂ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನ ಭಾಷೆಯನ್ನು ಅನುಸರಿಸುತ್ತವೆ."
+  },
+  "languageOptionSystem": {
+    "message": "ಸಿಸ್ಟಂ (ಬ್ರೌಸರ್‌ಗೆ ಹೊಂದಿಕೆ)"
+  },
+  "favoritesSectionTitle": {
+    "message": "ಮೆಚ್ಚಿನವು"
+  },
+  "saveFavoriteTitle": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳಲ್ಲಿ ಉಳಿಸಿ"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳಲ್ಲಿ ಉಳಿಸಿ"
+  },
+  "savedFavoriteTitle": {
+    "message": "ಉಳಿಸಲಾಗಿದೆ — ತೆಗೆದುಹಾಕಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳಲ್ಲಿ ಉಳಿಸಲು ಮೊದಲು ಈ ಟ್ಯಾಬ್ ಅನ್ನು ಪ್ರೊಫೈಲ್‌ಗೆ ಬದಲಿಸಿ."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "ಈ ಪುಟವನ್ನು ಮೆಚ್ಚಿನವುಗಳಲ್ಲಿ ಉಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "ಮೆಚ್ಚಿನ $name$ ತೆರೆಯಿರಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "ಮೆಚ್ಚಿನದನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "ಮೆಚ್ಚಿನ $name$ ತೆಗೆದುಹಾಕಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "ಪ್ರೊಫೈಲ್ ಇನ್ನು ಇಲ್ಲ"
+  },
+  "favoritesLimitReached": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳ ಮಿತಿ ತಲುಪಿದೆ — ಹೊಸದನ್ನು ಉಳಿಸಲು ಒಂದನ್ನು ತೆಗೆದುಹಾಕಿ."
+  },
+  "tabFavorites": {
+    "message": "ಮೆಚ್ಚಿನವು"
+  },
+  "favoritesSectionDesc": {
+    "message": "ಆಯ್ಕೆಮಾಡಿದ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ತೆರೆಯುವ ಉಳಿಸಿದ ಪುಟಗಳು. ಪಾಪ್‌ಅಪ್‌ನ ನಕ್ಷತ್ರದಿಂದ ಉಳಿಸಿ; ಇಲ್ಲಿ ಹೆಸರು, ವಿಳಾಸ ಅಥವಾ ಕ್ರಮ ಬದಲಿಸಿ."
+  },
+  "favoriteLabelColumn": {
+    "message": "ಲೇಬಲ್"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "ಪ್ರೊಫೈಲ್"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ ಅನ್ನು ಮೇಲಕ್ಕೆ ಸರಿಸಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ ಅನ್ನು ಕೆಳಕ್ಕೆ ಸರಿಸಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ ಅಳಿಸಿ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "ಇನ್ನೂ ಮೆಚ್ಚಿನವುಗಳಿಲ್ಲ"
+  },
+  "favoritesEmptySub": {
+    "message": "ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಪುಟವನ್ನು ತೆರೆಯಿರಿ, ನಂತರ ಅದನ್ನು ಇಲ್ಲಿ ಉಳಿಸಲು Shift ಪಾಪ್‌ಅಪ್‌ನಲ್ಲಿ ನಕ್ಷತ್ರ ಕ್ಲಿಕ್ ಮಾಡಿ."
+  },
+  "favoriteInvalidUrl": {
+    "message": "ಮಾನ್ಯ http:// ಅಥವಾ https:// ವಿಳಾಸ ನಮೂದಿಸಿ."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳ ಕ್ರಮ ಬದಲಾಗಿದೆ."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ ತೆಗೆದುಹಾಕಲಾಗಿದೆ.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು"
+  },
+  "shortcutsSectionDesc": {
+    "message": "ಪ್ರೊಫೈಲ್ ಬದಲಾವಣೆಯು ಪ್ರಸ್ತುತ ಟ್ಯಾಬ್ ಅನ್ನು ಮುಂದಿನ ಅಥವಾ ಹಿಂದಿನ ಪ್ರೊಫೈಲ್‌ಗೆ ಸರಿಸಿ ಮರುಲೋಡ್ ಮಾಡುತ್ತದೆ. Ctrl/⌘+Shift+ಬಾಣ ಪಠ್ಯ ಆಯ್ಕೆ ಮಾಡುವುದನ್ನು ಮುಂದುವರಿಸಲು ಇದು ಡೀಫಾಲ್ಟ್ ಆಗಿ ಆಫ್ ಆಗಿದೆ. Chrome ಶಾರ್ಟ್‌ಕಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಯಾವುದೇ ಕೀಗಳನ್ನು ನಿಯೋಜಿಸಿ."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift ಪಾಪ್‌ಅಪ್ ತೆರೆಯಿರಿ"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "ಟ್ಯಾಬ್ ಅನ್ನು ಮುಂದಿನ ಪ್ರೊಫೈಲ್‌ಗೆ ಸರಿಸಿ"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "ಟ್ಯಾಬ್ ಅನ್ನು ಹಿಂದಿನ ಪ್ರೊಫೈಲ್‌ಗೆ ಸರಿಸಿ"
+  },
+  "shortcutNotSet": {
+    "message": "ಹೊಂದಿಸಿಲ್ಲ"
+  },
+  "shortcutsChangeButton": {
+    "message": "ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಬದಲಿಸಿ"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

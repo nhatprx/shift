@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Växla mellan flera konton på vilken webbplats som helst — varje flik får sin egen isolerade session."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Öppna Shift-popup"
+  },
+  "commandSessionNextDescription": {
+    "message": "Växla till nästa session för denna flik"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Växla till föregående session för denna flik"
+  },
+  "popupBrandSub": {
+    "message": "Hantering av flera konton"
+  },
+  "themeToggleLabel": {
+    "message": "Tema: $theme$ (klicka för att ändra)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "ljust"
+  },
+  "themeNameDark": {
+    "message": "mörkt"
+  },
+  "themeNameSystem": {
+    "message": "system"
+  },
+  "openOptionsLabel": {
+    "message": "Öppna alternativ"
+  },
+  "heroActiveLabel": {
+    "message": "Aktiv på denna flik"
+  },
+  "heroDefaultName": {
+    "message": "Standard"
+  },
+  "heroNoSessionMeta": {
+    "message": "Ingen session tilldelad"
+  },
+  "searchPlaceholder": {
+    "message": "Sök profiler…"
+  },
+  "searchAriaLabel": {
+    "message": "Sök profiler"
+  },
+  "createPlaceholder": {
+    "message": "Namnge en ny profil…"
+  },
+  "createButton": {
+    "message": "Skapa"
+  },
+  "listHeadProfiles": {
+    "message": "Profiler"
+  },
+  "resetToDefault": {
+    "message": "Återställ till standard"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Växla till standard?"
+  },
+  "cancelButton": {
+    "message": "Avbryt"
+  },
+  "resetButton": {
+    "message": "Återställ"
+  },
+  "cannotIsolatePage": {
+    "message": "Det går inte att isolera den här sidan."
+  },
+  "generatedSessionName": {
+    "message": "Session $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (kopia)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Inga profiler ännu"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Skapa en ovan för att börja isolera konton."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Inga träffar"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Prova en annan sökning."
+  },
+  "duplicateProfileTitle": {
+    "message": "Duplicera profil"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Duplicera profilen $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Byt namn"
+  },
+  "renameAriaLabel": {
+    "message": "Byt namn på profilen $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Ta bort"
+  },
+  "deleteAriaLabel": {
+    "message": "Ta bort profilen $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Avbryt borttagning"
+  },
+  "confirmDeleteTitle": {
+    "message": "Bekräfta borttagning"
+  },
+  "activeStatusPill": {
+    "message": "aktiv"
+  },
+  "heroLiveLabel": {
+    "message": "live"
+  },
+  "openInNewTab": {
+    "message": "Öppna i ny flik"
+  },
+  "changeColorTitle": {
+    "message": "Byt färg"
+  },
+  "changeColorAriaLabel": {
+    "message": "Byt sessionsfärg"
+  },
+  "pickColorAriaLabel": {
+    "message": "Välj sessionsfärg"
+  },
+  "sessionColorLabel": {
+    "message": "Sessionsfärg"
+  },
+  "hueSwatchTitle": {
+    "message": "Nyans $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Anpassad nyans"
+  },
+  "customHueAriaLabel": {
+    "message": "Anpassad nyans"
+  },
+  "customLabel": {
+    "message": "Anpassad"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Värde för anpassad nyans"
+  },
+  "optionsSubtitle": {
+    "message": "Sessionsisolering per flik för Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Tilläggsversion"
+  },
+  "tabSettings": {
+    "message": "Inställningar"
+  },
+  "tabAbout": {
+    "message": "Om"
+  },
+  "appearanceSectionTitle": {
+    "message": "Utseende"
+  },
+  "themeSettingLabel": {
+    "message": "Tema"
+  },
+  "themeSettingDesc": {
+    "message": "Åsidosätt operativsystemets inställning för färgschema"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Tema"
+  },
+  "autoInheritLabel": {
+    "message": "Öppna automatiskt länkade flikar i samma profil"
+  },
+  "autoInheritDesc": {
+    "message": "När detta är aktiverat förblir flikar som öppnas från en länk (nya-flik-länkar, Ctrl-klick, mittenklick) på en isolerad profil i den profilen istället för att använda Chromes standardkakor."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Gruppera flikar efter profil i flikfältet"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Placerar varje profils flikar i en färgad flikgrupp. Chrome kommer att be om tillstånd att hantera flikgrupper. Detta ordnar om dina flikar, och gruppfärger är begränsade till Chromes 9 förinställda färger, så två profilfärger kan se likadana ut."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Behörighet nekad. Flikgruppering förblir avstängd."
+  },
+  "aboutTagline": {
+    "message": "Ett gratis, öppen källkod-tillägg för Chrome för sessionsisolering per flik. Förbli inloggad på flera konton på samma webbplats samtidigt."
+  },
+  "supportSectionTitle": {
+    "message": "Stöd projektet"
+  },
+  "supportDesc": {
+    "message": "Shift är gratis och öppen källkod. Om det sparar dig tid kan du överväga en liten dricks — det håller projektet vid liv och reklamfritt."
+  },
+  "supportCta": {
+    "message": "Stöd på Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Länkar"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Öppna i session"
+  },
+  "languageSettingLabel": {
+    "message": "Språk"
+  },
+  "languageSettingDesc": {
+    "message": "Gäller för denna popup, alternativ och snabbmenyer. Chromes egna tangentbordsgenvägar, tilläggets namn och beskrivning följer alltid din webbläsares språk."
+  },
+  "languageOptionSystem": {
+    "message": "System (enligt webbläsaren)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Favoriter"
+  },
+  "saveFavoriteTitle": {
+    "message": "Spara som favorit"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Spara som favorit"
+  },
+  "savedFavoriteTitle": {
+    "message": "Sparad – klicka för att ta bort"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Växla först den här fliken till en profil för att spara den som favorit."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Den här sidan kan inte sparas som favorit."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Öppna favoriten $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Ta bort favorit"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Ta bort favoriten $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profilen finns inte längre"
+  },
+  "favoritesLimitReached": {
+    "message": "Gränsen för favoriter är nådd – ta bort en för att spara en ny."
+  },
+  "tabFavorites": {
+    "message": "Favoriter"
+  },
+  "favoritesSectionDesc": {
+    "message": "Sparade sidor som öppnas i en vald profil. Spara en med stjärnan i popupfönstret; byt namn, ändra adress eller ordning här."
+  },
+  "favoriteLabelColumn": {
+    "message": "Etikett"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Flytta $name$ uppåt",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Flytta $name$ nedåt",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Ta bort $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Inga favoriter än"
+  },
+  "favoritesEmptySub": {
+    "message": "Öppna en sida i en profil och klicka på stjärnan i Shift-popupen för att spara den här."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Ange en giltig http://- eller https://-adress."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Favoriter omordnade."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ borttagen.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Kortkommandon"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Profilbyte flyttar den aktuella fliken till nästa eller föregående profil och läser in den igen. Det är avstängt som standard så att Ctrl/⌘+Skift+pil fortsätter att markera text. Tilldela tangenter i Chromes inställningar för kortkommandon."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Öppna Shift-popupen"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Flytta fliken till nästa profil"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Flytta fliken till föregående profil"
+  },
+  "shortcutNotSet": {
+    "message": "Inte angivet"
+  },
+  "shortcutsChangeButton": {
+    "message": "Ändra kortkommandon"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

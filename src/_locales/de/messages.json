@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Wechseln Sie auf jeder Website zwischen mehreren Konten — jeder Tab erhält seine eigene isolierte Sitzung."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shift-Popup öffnen"
+  },
+  "commandSessionNextDescription": {
+    "message": "Zur nächsten Sitzung für diesen Tab wechseln"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Zur vorherigen Sitzung für diesen Tab wechseln"
+  },
+  "popupBrandSub": {
+    "message": "Multi-Konto-Manager"
+  },
+  "themeToggleLabel": {
+    "message": "Design: $theme$ (klicken zum Ändern)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "hell"
+  },
+  "themeNameDark": {
+    "message": "dunkel"
+  },
+  "themeNameSystem": {
+    "message": "System"
+  },
+  "openOptionsLabel": {
+    "message": "Optionen öffnen"
+  },
+  "heroActiveLabel": {
+    "message": "Aktiv auf diesem Tab"
+  },
+  "heroDefaultName": {
+    "message": "Standard"
+  },
+  "heroNoSessionMeta": {
+    "message": "Keine Sitzung zugewiesen"
+  },
+  "searchPlaceholder": {
+    "message": "Profile durchsuchen…"
+  },
+  "searchAriaLabel": {
+    "message": "Profile durchsuchen"
+  },
+  "createPlaceholder": {
+    "message": "Neues Profil benennen…"
+  },
+  "createButton": {
+    "message": "Erstellen"
+  },
+  "listHeadProfiles": {
+    "message": "Profile"
+  },
+  "resetToDefault": {
+    "message": "Auf Standard zurücksetzen"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Zum Standard wechseln?"
+  },
+  "cancelButton": {
+    "message": "Abbrechen"
+  },
+  "resetButton": {
+    "message": "Zurücksetzen"
+  },
+  "cannotIsolatePage": {
+    "message": "Diese Seite kann nicht isoliert werden."
+  },
+  "generatedSessionName": {
+    "message": "Sitzung $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (Kopie)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Noch keine Profile"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Erstellen Sie oben eines, um Konten zu isolieren."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Keine Treffer"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Versuchen Sie eine andere Suche."
+  },
+  "duplicateProfileTitle": {
+    "message": "Profil duplizieren"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Profil $name$ duplizieren",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Umbenennen"
+  },
+  "renameAriaLabel": {
+    "message": "Profil $name$ umbenennen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Löschen"
+  },
+  "deleteAriaLabel": {
+    "message": "Profil $name$ löschen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Löschen abbrechen"
+  },
+  "confirmDeleteTitle": {
+    "message": "Löschen bestätigen"
+  },
+  "activeStatusPill": {
+    "message": "aktiv"
+  },
+  "heroLiveLabel": {
+    "message": "live"
+  },
+  "openInNewTab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "changeColorTitle": {
+    "message": "Farbe ändern"
+  },
+  "changeColorAriaLabel": {
+    "message": "Sitzungsfarbe ändern"
+  },
+  "pickColorAriaLabel": {
+    "message": "Sitzungsfarbe auswählen"
+  },
+  "sessionColorLabel": {
+    "message": "Sitzungsfarbe"
+  },
+  "hueSwatchTitle": {
+    "message": "Farbton $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Eigener Farbton"
+  },
+  "customHueAriaLabel": {
+    "message": "Eigener Farbton"
+  },
+  "customLabel": {
+    "message": "Eigene"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Wert des eigenen Farbtons"
+  },
+  "optionsSubtitle": {
+    "message": "Sitzungsisolierung pro Tab für Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Erweiterungsversion"
+  },
+  "tabSettings": {
+    "message": "Einstellungen"
+  },
+  "tabAbout": {
+    "message": "Über"
+  },
+  "appearanceSectionTitle": {
+    "message": "Erscheinungsbild"
+  },
+  "themeSettingLabel": {
+    "message": "Design"
+  },
+  "themeSettingDesc": {
+    "message": "Systemfarbschema-Einstellung überschreiben"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Design"
+  },
+  "autoInheritLabel": {
+    "message": "Verknüpfte Tabs automatisch im selben Profil öffnen"
+  },
+  "autoInheritDesc": {
+    "message": "Wenn aktiviert, bleiben Tabs, die über einen Link (neue Tab-Links, Strg-Klick, mittlere Maustaste) aus einem isolierten Profil geöffnet werden, in diesem Profil, statt Chromes Standard-Cookies zu verwenden."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Tabs nach Profil in der Tableiste gruppieren"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Ordnet die Tabs jedes Profils einer farbigen Tabgruppe zu. Chrome fragt um Erlaubnis, Tabgruppen zu verwalten. Dadurch werden Ihre Tabs neu angeordnet, und die Gruppenfarben sind auf die 9 voreingestellten Farben von Chrome beschränkt, sodass zwei Profilfarben gleich aussehen können."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Berechtigung abgelehnt. Die Tab-Gruppierung bleibt deaktiviert."
+  },
+  "aboutTagline": {
+    "message": "Eine kostenlose, quelloffene Chrome-Erweiterung für Sitzungsisolierung pro Tab. Bleiben Sie gleichzeitig bei mehreren Konten auf derselben Website angemeldet."
+  },
+  "supportSectionTitle": {
+    "message": "Das Projekt unterstützen"
+  },
+  "supportDesc": {
+    "message": "Shift ist kostenlos und quelloffen. Wenn es Ihnen Zeit spart, erwägen Sie ein kleines Trinkgeld — es hält das Projekt am Leben und werbefrei."
+  },
+  "supportCta": {
+    "message": "Auf Ko-fi unterstützen"
+  },
+  "linksSectionTitle": {
+    "message": "Links"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "In Sitzung öffnen"
+  },
+  "languageSettingLabel": {
+    "message": "Sprache"
+  },
+  "languageSettingDesc": {
+    "message": "Gilt für dieses Popup, die Optionen und Kontextmenüs. Chromes eigene Tastenkürzel, der Erweiterungsname und die Beschreibung folgen immer der Sprache Ihres Browsers."
+  },
+  "languageOptionSystem": {
+    "message": "System (wie Browser)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Favoriten"
+  },
+  "saveFavoriteTitle": {
+    "message": "Als Favorit speichern"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Als Favorit speichern"
+  },
+  "savedFavoriteTitle": {
+    "message": "Gespeichert – zum Entfernen klicken"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Wechsle diesen Tab zuerst zu einem Profil, um ihn als Favorit zu speichern."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Diese Seite kann nicht als Favorit gespeichert werden."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Favorit $name$ öffnen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Favorit entfernen"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Favorit $name$ entfernen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profil existiert nicht mehr"
+  },
+  "favoritesLimitReached": {
+    "message": "Favoritenlimit erreicht – entferne einen, um einen weiteren zu speichern."
+  },
+  "tabFavorites": {
+    "message": "Favoriten"
+  },
+  "favoritesSectionDesc": {
+    "message": "Gespeicherte Seiten, die in einem ausgewählten Profil geöffnet werden. Mit dem Stern im Popup speichern; hier umbenennen, neu verknüpfen oder neu anordnen."
+  },
+  "favoriteLabelColumn": {
+    "message": "Bezeichnung"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ nach oben verschieben",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ nach unten verschieben",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ löschen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Noch keine Favoriten"
+  },
+  "favoritesEmptySub": {
+    "message": "Öffne eine Seite in einem Profil und klicke im Shift-Popup auf den Stern, um sie hier zu speichern."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Gib eine gültige http://- oder https://-Adresse ein."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Favoriten neu angeordnet."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ entfernt.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Tastenkombinationen"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Der Profilwechsel verschiebt den aktuellen Tab in das nächste oder vorherige Profil und lädt ihn neu. Standardmäßig ist er aus, damit Strg/⌘+Umschalt+Pfeil weiterhin Text markiert. Weise in den Chrome-Tastenkombinationen beliebige Tasten zu."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift-Pop-up öffnen"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Tab ins nächste Profil verschieben"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Tab ins vorherige Profil verschieben"
+  },
+  "shortcutNotSet": {
+    "message": "Nicht festgelegt"
+  },
+  "shortcutsChangeButton": {
+    "message": "Tastenkombinationen ändern"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

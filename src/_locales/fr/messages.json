@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Basculez entre plusieurs comptes sur n'importe quel site — chaque onglet dispose de sa propre session isolée."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Ouvrir la fenêtre Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "Passer à la session suivante pour cet onglet"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Passer à la session précédente pour cet onglet"
+  },
+  "popupBrandSub": {
+    "message": "Gestionnaire multi-comptes"
+  },
+  "themeToggleLabel": {
+    "message": "Thème : $theme$ (cliquez pour changer)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "clair"
+  },
+  "themeNameDark": {
+    "message": "sombre"
+  },
+  "themeNameSystem": {
+    "message": "système"
+  },
+  "openOptionsLabel": {
+    "message": "Ouvrir les options"
+  },
+  "heroActiveLabel": {
+    "message": "Actif sur cet onglet"
+  },
+  "heroDefaultName": {
+    "message": "Par défaut"
+  },
+  "heroNoSessionMeta": {
+    "message": "Aucune session attribuée"
+  },
+  "searchPlaceholder": {
+    "message": "Rechercher des profils…"
+  },
+  "searchAriaLabel": {
+    "message": "Rechercher des profils"
+  },
+  "createPlaceholder": {
+    "message": "Nommez un nouveau profil…"
+  },
+  "createButton": {
+    "message": "Créer"
+  },
+  "listHeadProfiles": {
+    "message": "Profils"
+  },
+  "resetToDefault": {
+    "message": "Réinitialiser par défaut"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Basculer vers le profil par défaut ?"
+  },
+  "cancelButton": {
+    "message": "Annuler"
+  },
+  "resetButton": {
+    "message": "Réinitialiser"
+  },
+  "cannotIsolatePage": {
+    "message": "Impossible d'isoler cette page."
+  },
+  "generatedSessionName": {
+    "message": "Session $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (copie)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Aucun profil pour l'instant"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Créez-en un ci-dessus pour commencer à isoler des comptes."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Aucun résultat"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Essayez une autre recherche."
+  },
+  "duplicateProfileTitle": {
+    "message": "Dupliquer le profil"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Dupliquer le profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Renommer"
+  },
+  "renameAriaLabel": {
+    "message": "Renommer le profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Supprimer"
+  },
+  "deleteAriaLabel": {
+    "message": "Supprimer le profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Annuler la suppression"
+  },
+  "confirmDeleteTitle": {
+    "message": "Confirmer la suppression"
+  },
+  "activeStatusPill": {
+    "message": "actif"
+  },
+  "heroLiveLabel": {
+    "message": "en direct"
+  },
+  "openInNewTab": {
+    "message": "Ouvrir dans un nouvel onglet"
+  },
+  "changeColorTitle": {
+    "message": "Changer la couleur"
+  },
+  "changeColorAriaLabel": {
+    "message": "Changer la couleur de la session"
+  },
+  "pickColorAriaLabel": {
+    "message": "Choisir la couleur de la session"
+  },
+  "sessionColorLabel": {
+    "message": "Couleur de la session"
+  },
+  "hueSwatchTitle": {
+    "message": "Teinte $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Teinte personnalisée"
+  },
+  "customHueAriaLabel": {
+    "message": "Teinte personnalisée"
+  },
+  "customLabel": {
+    "message": "Personnalisé"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Valeur de la teinte personnalisée"
+  },
+  "optionsSubtitle": {
+    "message": "Isolation de session par onglet pour Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Version de l'extension"
+  },
+  "tabSettings": {
+    "message": "Paramètres"
+  },
+  "tabAbout": {
+    "message": "À propos"
+  },
+  "appearanceSectionTitle": {
+    "message": "Apparence"
+  },
+  "themeSettingLabel": {
+    "message": "Thème"
+  },
+  "themeSettingDesc": {
+    "message": "Remplacer la préférence de thème du système d'exploitation"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Thème"
+  },
+  "autoInheritLabel": {
+    "message": "Ouvrir automatiquement les onglets liés dans le même profil"
+  },
+  "autoInheritDesc": {
+    "message": "Lorsque cette option est activée, les onglets ouverts depuis un lien (liens de nouvel onglet, Ctrl-clic, clic central) sur un profil isolé restent dans ce profil au lieu d'utiliser les cookies par défaut de Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Grouper les onglets par profil dans la barre d'onglets"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Place les onglets de chaque profil dans un groupe d'onglets coloré. Chrome demandera l'autorisation de gérer les groupes d'onglets. Cela réorganisera vos onglets, et les couleurs de groupe sont limitées aux 9 couleurs prédéfinies de Chrome, donc deux couleurs de profil peuvent se ressembler."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Autorisation refusée. Le regroupement des onglets reste désactivé."
+  },
+  "aboutTagline": {
+    "message": "Une extension Chrome gratuite et open source pour l'isolation de session par onglet. Restez connecté à plusieurs comptes sur le même site, simultanément."
+  },
+  "supportSectionTitle": {
+    "message": "Soutenir le projet"
+  },
+  "supportDesc": {
+    "message": "Shift est gratuit et open source. Si ça vous fait gagner du temps, envisagez un petit don — cela permet au projet de rester actif et sans publicité."
+  },
+  "supportCta": {
+    "message": "Soutenir sur Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Liens"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Ouvrir dans la session"
+  },
+  "languageSettingLabel": {
+    "message": "Langue"
+  },
+  "languageSettingDesc": {
+    "message": "S'applique à cette fenêtre, aux options et aux menus contextuels. Les raccourcis clavier propres à Chrome, le nom et la description de l'extension suivent toujours la langue de votre navigateur."
+  },
+  "languageOptionSystem": {
+    "message": "Système (selon le navigateur)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Favoris"
+  },
+  "saveFavoriteTitle": {
+    "message": "Ajouter aux favoris"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Ajouter aux favoris"
+  },
+  "savedFavoriteTitle": {
+    "message": "Enregistré — cliquez pour le retirer"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Basculez d’abord cet onglet sur un profil pour l’ajouter aux favoris."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Cette page ne peut pas être ajoutée aux favoris."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Ouvrir le favori $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Retirer le favori"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Retirer le favori $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Ce profil n’existe plus"
+  },
+  "favoritesLimitReached": {
+    "message": "Limite de favoris atteinte — retirez-en un pour en enregistrer un autre."
+  },
+  "tabFavorites": {
+    "message": "Favoris"
+  },
+  "favoritesSectionDesc": {
+    "message": "Pages enregistrées qui s’ouvrent dans un profil choisi. Enregistrez-en une avec l’étoile de la fenêtre contextuelle ; renommez-la, changez son adresse ou son ordre ici."
+  },
+  "favoriteLabelColumn": {
+    "message": "Libellé"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Déplacer $name$ vers le haut",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Déplacer $name$ vers le bas",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Supprimer $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Aucun favori pour l’instant"
+  },
+  "favoritesEmptySub": {
+    "message": "Ouvrez une page dans un profil, puis cliquez sur l’étoile de la fenêtre Shift pour l’enregistrer ici."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Saisissez une adresse http:// ou https:// valide."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Favoris réordonnés."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ supprimé.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Raccourcis clavier"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Le changement de profil déplace l’onglet actuel vers le profil suivant ou précédent et le recharge. Il est désactivé par défaut pour que Ctrl/⌘+Maj+Flèche continue de sélectionner du texte. Attribuez des touches dans les paramètres de raccourcis de Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Ouvrir la fenêtre Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Déplacer l’onglet vers le profil suivant"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Déplacer l’onglet vers le profil précédent"
+  },
+  "shortcutNotSet": {
+    "message": "Non défini"
+  },
+  "shortcutsChangeButton": {
+    "message": "Modifier les raccourcis"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

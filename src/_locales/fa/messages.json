@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "بین چند حساب کاربری در هر سایتی جابه‌جا شوید — هر برگه نشست ایزوله‌شدهٔ خودش را دارد."
+  },
+  "commandExecuteActionDescription": {
+    "message": "باز کردن پنجرهٔ Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "رفتن به نشست بعدی برای این برگه"
+  },
+  "commandSessionPrevDescription": {
+    "message": "رفتن به نشست قبلی برای این برگه"
+  },
+  "popupBrandSub": {
+    "message": "مدیریت چند حساب"
+  },
+  "themeToggleLabel": {
+    "message": "پوسته: $theme$ (برای تغییر کلیک کنید)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "روشن"
+  },
+  "themeNameDark": {
+    "message": "تیره"
+  },
+  "themeNameSystem": {
+    "message": "سیستم"
+  },
+  "openOptionsLabel": {
+    "message": "باز کردن تنظیمات"
+  },
+  "heroActiveLabel": {
+    "message": "فعال در این برگه"
+  },
+  "heroDefaultName": {
+    "message": "پیش‌فرض"
+  },
+  "heroNoSessionMeta": {
+    "message": "نشستی تعیین نشده"
+  },
+  "searchPlaceholder": {
+    "message": "جستجوی نمایه‌ها…"
+  },
+  "searchAriaLabel": {
+    "message": "جستجوی نمایه‌ها"
+  },
+  "createPlaceholder": {
+    "message": "نام‌گذاری نمایهٔ جدید…"
+  },
+  "createButton": {
+    "message": "ایجاد"
+  },
+  "listHeadProfiles": {
+    "message": "نمایه‌ها"
+  },
+  "resetToDefault": {
+    "message": "بازنشانی به پیش‌فرض"
+  },
+  "switchToDefaultConfirm": {
+    "message": "به پیش‌فرض تغییر یابد؟"
+  },
+  "cancelButton": {
+    "message": "انصراف"
+  },
+  "resetButton": {
+    "message": "بازنشانی"
+  },
+  "cannotIsolatePage": {
+    "message": "این صفحه قابل ایزوله‌سازی نیست."
+  },
+  "generatedSessionName": {
+    "message": "نشست $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (کپی)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "هنوز نمایه‌ای وجود ندارد"
+  },
+  "emptyNoProfilesSub": {
+    "message": "برای شروع ایزوله‌سازی حساب‌ها، یکی در بالا بسازید."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "موردی یافت نشد"
+  },
+  "emptyNoMatchesSub": {
+    "message": "جستجوی دیگری را امتحان کنید."
+  },
+  "duplicateProfileTitle": {
+    "message": "تکثیر نمایه"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "تکثیر نمایهٔ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "تغییر نام"
+  },
+  "renameAriaLabel": {
+    "message": "تغییر نام نمایهٔ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "حذف"
+  },
+  "deleteAriaLabel": {
+    "message": "حذف نمایهٔ $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "انصراف از حذف"
+  },
+  "confirmDeleteTitle": {
+    "message": "تأیید حذف"
+  },
+  "activeStatusPill": {
+    "message": "فعال"
+  },
+  "heroLiveLabel": {
+    "message": "زنده"
+  },
+  "openInNewTab": {
+    "message": "باز کردن در برگهٔ جدید"
+  },
+  "changeColorTitle": {
+    "message": "تغییر رنگ"
+  },
+  "changeColorAriaLabel": {
+    "message": "تغییر رنگ نشست"
+  },
+  "pickColorAriaLabel": {
+    "message": "انتخاب رنگ نشست"
+  },
+  "sessionColorLabel": {
+    "message": "رنگ نشست"
+  },
+  "hueSwatchTitle": {
+    "message": "طیف رنگ $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "طیف رنگ سفارشی"
+  },
+  "customHueAriaLabel": {
+    "message": "طیف رنگ سفارشی"
+  },
+  "customLabel": {
+    "message": "سفارشی"
+  },
+  "customHueValueAriaLabel": {
+    "message": "مقدار طیف رنگ سفارشی"
+  },
+  "optionsSubtitle": {
+    "message": "ایزوله‌سازی نشست برای هر برگه در Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "نسخهٔ افزونه"
+  },
+  "tabSettings": {
+    "message": "تنظیمات"
+  },
+  "tabAbout": {
+    "message": "درباره"
+  },
+  "appearanceSectionTitle": {
+    "message": "ظاهر"
+  },
+  "themeSettingLabel": {
+    "message": "پوسته"
+  },
+  "themeSettingDesc": {
+    "message": "لغو ترجیح طرح رنگ سیستم‌عامل"
+  },
+  "themeGroupAriaLabel": {
+    "message": "پوسته"
+  },
+  "autoInheritLabel": {
+    "message": "باز کردن خودکار برگه‌های پیوندی در همان نمایه"
+  },
+  "autoInheritDesc": {
+    "message": "در صورت فعال بودن، برگه‌های بازشده از یک پیوند (پیوندهای برگهٔ جدید، Ctrl-کلیک، کلیک وسط) روی یک نمایهٔ ایزوله، در همان نمایه باقی می‌مانند به‌جای استفاده از کوکی‌های پیش‌فرض Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "گروه‌بندی برگه‌ها بر اساس نمایه در نوار برگه‌ها"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "برگه‌های هر نمایه را در یک گروه برگه رنگی قرار می‌دهد. Chrome برای مدیریت گروه‌های برگه اجازه می‌خواهد. این کار برگه‌های شما را دوباره مرتب می‌کند و رنگ گروه‌ها به ۹ رنگ از پیش تعیین‌شده Chrome محدود است، بنابراین دو رنگ نمایه ممکن است یکسان به نظر برسند."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "اجازه رد شد. گروه‌بندی برگه‌ها خاموش می‌ماند."
+  },
+  "aboutTagline": {
+    "message": "یک افزونهٔ رایگان و متن‌باز Chrome برای ایزوله‌سازی نشست در هر برگه. هم‌زمان در چند حساب روی یک سایت واردشده بمانید."
+  },
+  "supportSectionTitle": {
+    "message": "حمایت از پروژه"
+  },
+  "supportDesc": {
+    "message": "Shift رایگان و متن‌باز است. اگر در وقت شما صرفه‌جویی می‌کند، یک کمک کوچک در نظر بگیرید — این کار پروژه را زنده و بدون تبلیغ نگه می‌دارد."
+  },
+  "supportCta": {
+    "message": "حمایت در Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "پیوندها"
+  },
+  "githubLink": {
+    "message": "گیت‌هاب"
+  },
+  "chromeWebStoreLink": {
+    "message": "فروشگاه وب Chrome"
+  },
+  "contextMenuParentTitle": {
+    "message": "باز کردن در نشست"
+  },
+  "languageSettingLabel": {
+    "message": "زبان"
+  },
+  "languageSettingDesc": {
+    "message": "روی این پنجرهٔ بازشو، تنظیمات و منوهای زمینه اعمال می‌شود. میان‌برهای صفحه‌کلید Chrome، نام و توضیحات افزونه همیشه از زبان مرورگر شما پیروی می‌کنند."
+  },
+  "languageOptionSystem": {
+    "message": "سیستم (مطابق مرورگر)"
+  },
+  "favoritesSectionTitle": {
+    "message": "علاقه‌مندی‌ها"
+  },
+  "saveFavoriteTitle": {
+    "message": "ذخیره در علاقه‌مندی‌ها"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "ذخیره در علاقه‌مندی‌ها"
+  },
+  "savedFavoriteTitle": {
+    "message": "ذخیره شد — برای حذف کلیک کنید"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "ابتدا این زبانه را به یک نمایه تغییر دهید تا بتوانید آن را در علاقه‌مندی‌ها ذخیره کنید."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "این صفحه را نمی‌توان در علاقه‌مندی‌ها ذخیره کرد."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "باز کردن علاقه‌مندی $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "حذف از علاقه‌مندی‌ها"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "حذف علاقه‌مندی $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "این نمایه دیگر وجود ندارد"
+  },
+  "favoritesLimitReached": {
+    "message": "به سقف علاقه‌مندی‌ها رسیدید — یکی را حذف کنید تا مورد جدیدی ذخیره شود."
+  },
+  "tabFavorites": {
+    "message": "علاقه‌مندی‌ها"
+  },
+  "favoritesSectionDesc": {
+    "message": "صفحه‌های ذخیره‌شده‌ای که در نمایهٔ انتخابی باز می‌شوند. با ستارهٔ پنجرهٔ بازشو ذخیره کنید؛ اینجا نام، نشانی یا ترتیب را تغییر دهید."
+  },
+  "favoriteLabelColumn": {
+    "message": "برچسب"
+  },
+  "favoriteUrlColumn": {
+    "message": "نشانی اینترنتی"
+  },
+  "favoriteProfileColumn": {
+    "message": "نمایه"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "انتقال $name$ به بالا",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "انتقال $name$ به پایین",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "حذف $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "هنوز علاقه‌مندی‌ای نیست"
+  },
+  "favoritesEmptySub": {
+    "message": "صفحه‌ای را در یک نمایه باز کنید و روی ستارهٔ پنجرهٔ بازشوی Shift کلیک کنید تا اینجا ذخیره شود."
+  },
+  "favoriteInvalidUrl": {
+    "message": "یک نشانی معتبر http:// یا https:// وارد کنید."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "ترتیب علاقه‌مندی‌ها تغییر کرد."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ حذف شد.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "میان‌برهای صفحه‌کلید"
+  },
+  "shortcutsSectionDesc": {
+    "message": "جابه‌جایی نمایه، برگه فعلی را به نمایه بعدی یا قبلی منتقل می‌کند و دوباره بار می‌کند. به‌طور پیش‌فرض خاموش است تا Ctrl/⌘+Shift+پیکان همچنان متن را انتخاب کند. هر کلیدی را در تنظیمات میان‌بر Chrome اختصاص دهید."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "باز کردن پنجره بازشوی Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "انتقال برگه به نمایه بعدی"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "انتقال برگه به نمایه قبلی"
+  },
+  "shortcutNotSet": {
+    "message": "تنظیم نشده"
+  },
+  "shortcutsChangeButton": {
+    "message": "تغییر میان‌برها"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

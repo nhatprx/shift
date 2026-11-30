@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Tukar antara beberapa akaun pada mana-mana laman — setiap tab mendapat sesi terasingnya sendiri."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Buka popup Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "Tukar ke sesi seterusnya untuk tab ini"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Tukar ke sesi sebelumnya untuk tab ini"
+  },
+  "popupBrandSub": {
+    "message": "Pengurus pelbagai akaun"
+  },
+  "themeToggleLabel": {
+    "message": "Tema: $theme$ (klik untuk tukar)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "terang"
+  },
+  "themeNameDark": {
+    "message": "gelap"
+  },
+  "themeNameSystem": {
+    "message": "sistem"
+  },
+  "openOptionsLabel": {
+    "message": "Buka pilihan"
+  },
+  "heroActiveLabel": {
+    "message": "Aktif pada tab ini"
+  },
+  "heroDefaultName": {
+    "message": "Lalai"
+  },
+  "heroNoSessionMeta": {
+    "message": "Tiada sesi ditetapkan"
+  },
+  "searchPlaceholder": {
+    "message": "Cari profil…"
+  },
+  "searchAriaLabel": {
+    "message": "Cari profil"
+  },
+  "createPlaceholder": {
+    "message": "Namakan profil baharu…"
+  },
+  "createButton": {
+    "message": "Cipta"
+  },
+  "listHeadProfiles": {
+    "message": "Profil"
+  },
+  "resetToDefault": {
+    "message": "Set semula kepada lalai"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Tukar kepada lalai?"
+  },
+  "cancelButton": {
+    "message": "Batal"
+  },
+  "resetButton": {
+    "message": "Set Semula"
+  },
+  "cannotIsolatePage": {
+    "message": "Halaman ini tidak dapat diasingkan."
+  },
+  "generatedSessionName": {
+    "message": "Sesi $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (salinan)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Belum ada profil"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Cipta satu di atas untuk mula mengasingkan akaun."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Tiada padanan"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Cuba carian lain."
+  },
+  "duplicateProfileTitle": {
+    "message": "Gandakan profil"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Gandakan profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Namakan semula"
+  },
+  "renameAriaLabel": {
+    "message": "Namakan semula profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Padam"
+  },
+  "deleteAriaLabel": {
+    "message": "Padam profil $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Batalkan pemadaman"
+  },
+  "confirmDeleteTitle": {
+    "message": "Sahkan pemadaman"
+  },
+  "activeStatusPill": {
+    "message": "aktif"
+  },
+  "heroLiveLabel": {
+    "message": "langsung"
+  },
+  "openInNewTab": {
+    "message": "Buka dalam tab baharu"
+  },
+  "changeColorTitle": {
+    "message": "Tukar warna"
+  },
+  "changeColorAriaLabel": {
+    "message": "Tukar warna sesi"
+  },
+  "pickColorAriaLabel": {
+    "message": "Pilih warna sesi"
+  },
+  "sessionColorLabel": {
+    "message": "Warna sesi"
+  },
+  "hueSwatchTitle": {
+    "message": "Rona $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Rona tersuai"
+  },
+  "customHueAriaLabel": {
+    "message": "Rona tersuai"
+  },
+  "customLabel": {
+    "message": "Tersuai"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Nilai rona tersuai"
+  },
+  "optionsSubtitle": {
+    "message": "Pengasingan sesi setiap tab untuk Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Versi sambungan"
+  },
+  "tabSettings": {
+    "message": "Tetapan"
+  },
+  "tabAbout": {
+    "message": "Perihal"
+  },
+  "appearanceSectionTitle": {
+    "message": "Penampilan"
+  },
+  "themeSettingLabel": {
+    "message": "Tema"
+  },
+  "themeSettingDesc": {
+    "message": "Batalkan keutamaan skema warna OS"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Tema"
+  },
+  "autoInheritLabel": {
+    "message": "Buka tab bertaut secara automatik dalam profil yang sama"
+  },
+  "autoInheritDesc": {
+    "message": "Apabila diaktifkan, tab yang dibuka daripada pautan (pautan tab baharu, Ctrl-klik, klik tengah) pada profil terasing akan kekal dalam profil itu dan bukannya menggunakan kuki lalai Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Kumpulkan tab mengikut profil dalam jalur tab"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Meletakkan tab setiap profil ke dalam kumpulan tab berwarna. Chrome akan meminta kebenaran untuk menguruskan kumpulan tab. Ini akan menyusun semula tab anda, dan warna kumpulan terhad kepada 9 warna praset Chrome, jadi dua warna profil mungkin kelihatan sama."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "Kebenaran ditolak. Pengumpulan tab kekal dimatikan."
+  },
+  "aboutTagline": {
+    "message": "Sambungan Chrome percuma dan sumber terbuka untuk pengasingan sesi setiap tab. Kekal log masuk ke pelbagai akaun pada laman yang sama secara serentak."
+  },
+  "supportSectionTitle": {
+    "message": "Sokong projek ini"
+  },
+  "supportDesc": {
+    "message": "Shift adalah percuma dan sumber terbuka. Jika ia menjimatkan masa anda, pertimbangkan untuk memberi sedikit tip — ia membantu projek ini terus hidup dan bebas iklan."
+  },
+  "supportCta": {
+    "message": "Sokong di Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Pautan"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Buka dalam Sesi"
+  },
+  "languageSettingLabel": {
+    "message": "Bahasa"
+  },
+  "languageSettingDesc": {
+    "message": "Terpakai untuk popup ini, Pilihan dan menu konteks. Pintasan papan kekunci, nama sambungan dan huraian Chrome sendiri sentiasa mengikut bahasa penyemak imbas anda."
+  },
+  "languageOptionSystem": {
+    "message": "Sistem (sepadan dengan penyemak imbas)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Kegemaran"
+  },
+  "saveFavoriteTitle": {
+    "message": "Simpan sebagai kegemaran"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Simpan sebagai kegemaran"
+  },
+  "savedFavoriteTitle": {
+    "message": "Disimpan — klik untuk mengalih keluar"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Tukar tab ini kepada satu profil dahulu untuk menyimpannya sebagai kegemaran."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Halaman ini tidak boleh disimpan sebagai kegemaran."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Buka kegemaran $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Alih keluar kegemaran"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Alih keluar kegemaran $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profil sudah tiada"
+  },
+  "favoritesLimitReached": {
+    "message": "Had kegemaran dicapai — alih keluar satu untuk menyimpan yang baharu."
+  },
+  "tabFavorites": {
+    "message": "Kegemaran"
+  },
+  "favoritesSectionDesc": {
+    "message": "Halaman tersimpan yang dibuka dalam profil pilihan. Simpan dengan bintang dalam tetingkap timbul; namakan semula, tukar alamat atau susunannya di sini."
+  },
+  "favoriteLabelColumn": {
+    "message": "Label"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Alihkan $name$ ke atas",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Alihkan $name$ ke bawah",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Padam $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Belum ada kegemaran"
+  },
+  "favoritesEmptySub": {
+    "message": "Buka halaman dalam satu profil, kemudian klik bintang dalam tetingkap timbul Shift untuk menyimpannya di sini."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Masukkan alamat http:// atau https:// yang sah."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Susunan kegemaran diubah."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ dialih keluar.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Pintasan papan kekunci"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Tukar profil mengalihkan tab semasa ke profil seterusnya atau sebelumnya dan memuatkannya semula. Ia dimatikan secara lalai supaya Ctrl/⌘+Shift+Anak Panah terus memilih teks. Tetapkan sebarang kekunci dalam tetapan pintasan Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Buka tetingkap timbul Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Alihkan tab ke profil seterusnya"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Alihkan tab ke profil sebelumnya"
+  },
+  "shortcutNotSet": {
+    "message": "Tidak ditetapkan"
+  },
+  "shortcutsChangeButton": {
+    "message": "Tukar pintasan"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

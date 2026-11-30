@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Herhangi bir sitede birden fazla hesap arasında geçiş yapın — her sekme kendi izole oturumuna sahip olur."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Shift açılır penceresini aç"
+  },
+  "commandSessionNextDescription": {
+    "message": "Bu sekme için sonraki oturuma geç"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Bu sekme için önceki oturuma geç"
+  },
+  "popupBrandSub": {
+    "message": "Çoklu hesap yöneticisi"
+  },
+  "themeToggleLabel": {
+    "message": "Tema: $theme$ (değiştirmek için tıklayın)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "açık"
+  },
+  "themeNameDark": {
+    "message": "koyu"
+  },
+  "themeNameSystem": {
+    "message": "sistem"
+  },
+  "openOptionsLabel": {
+    "message": "Seçenekleri aç"
+  },
+  "heroActiveLabel": {
+    "message": "Bu sekmede etkin"
+  },
+  "heroDefaultName": {
+    "message": "Varsayılan"
+  },
+  "heroNoSessionMeta": {
+    "message": "Atanmış oturum yok"
+  },
+  "searchPlaceholder": {
+    "message": "Profilleri ara…"
+  },
+  "searchAriaLabel": {
+    "message": "Profilleri ara"
+  },
+  "createPlaceholder": {
+    "message": "Yeni bir profil adlandırın…"
+  },
+  "createButton": {
+    "message": "Oluştur"
+  },
+  "listHeadProfiles": {
+    "message": "Profiller"
+  },
+  "resetToDefault": {
+    "message": "Varsayılana sıfırla"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Varsayılana geçilsin mi?"
+  },
+  "cancelButton": {
+    "message": "İptal"
+  },
+  "resetButton": {
+    "message": "Sıfırla"
+  },
+  "cannotIsolatePage": {
+    "message": "Bu sayfa izole edilemez."
+  },
+  "generatedSessionName": {
+    "message": "Oturum $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (kopya)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Henüz profil yok"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Hesapları izole etmek için yukarıda bir tane oluşturun."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Eşleşme yok"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Farklı bir arama deneyin."
+  },
+  "duplicateProfileTitle": {
+    "message": "Profili çoğalt"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "$name$ profilini çoğalt",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Yeniden adlandır"
+  },
+  "renameAriaLabel": {
+    "message": "$name$ profilini yeniden adlandır",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Sil"
+  },
+  "deleteAriaLabel": {
+    "message": "$name$ profilini sil",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Silmeyi iptal et"
+  },
+  "confirmDeleteTitle": {
+    "message": "Silmeyi onayla"
+  },
+  "activeStatusPill": {
+    "message": "etkin"
+  },
+  "heroLiveLabel": {
+    "message": "canlı"
+  },
+  "openInNewTab": {
+    "message": "Yeni sekmede aç"
+  },
+  "changeColorTitle": {
+    "message": "Rengi değiştir"
+  },
+  "changeColorAriaLabel": {
+    "message": "Oturum rengini değiştir"
+  },
+  "pickColorAriaLabel": {
+    "message": "Oturum rengi seç"
+  },
+  "sessionColorLabel": {
+    "message": "Oturum rengi"
+  },
+  "hueSwatchTitle": {
+    "message": "Ton $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Özel ton"
+  },
+  "customHueAriaLabel": {
+    "message": "Özel ton"
+  },
+  "customLabel": {
+    "message": "Özel"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Özel ton değeri"
+  },
+  "optionsSubtitle": {
+    "message": "Chrome için sekme başına oturum izolasyonu."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Uzantı sürümü"
+  },
+  "tabSettings": {
+    "message": "Ayarlar"
+  },
+  "tabAbout": {
+    "message": "Hakkında"
+  },
+  "appearanceSectionTitle": {
+    "message": "Görünüm"
+  },
+  "themeSettingLabel": {
+    "message": "Tema"
+  },
+  "themeSettingDesc": {
+    "message": "İşletim sistemi renk şeması tercihini geçersiz kılar"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Tema"
+  },
+  "autoInheritLabel": {
+    "message": "Bağlantılı sekmeleri otomatik olarak aynı profilde aç"
+  },
+  "autoInheritDesc": {
+    "message": "Etkinleştirildiğinde, izole bir profildeki bir bağlantıdan (yeni sekme bağlantıları, Ctrl-tıklama, orta tık) açılan sekmeler, Chrome'un varsayılan çerezlerini kullanmak yerine o profilde kalır."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Sekme şeridinde sekmeleri profile göre grupla"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Her profilin sekmelerini renkli bir sekme grubuna yerleştirir. Chrome, sekme gruplarını yönetmek için izin isteyecektir. Bu, sekmelerinizi yeniden düzenler ve grup renkleri Chrome'un 9 önceden tanımlı rengiyle sınırlıdır, bu nedenle iki profil rengi aynı görünebilir."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "İzin reddedildi. Sekme gruplama kapalı kalır."
+  },
+  "aboutTagline": {
+    "message": "Sekme başına oturum izolasyonu için ücretsiz, açık kaynaklı bir Chrome uzantısı. Aynı sitede birden fazla hesapta aynı anda oturum açık kalın."
+  },
+  "supportSectionTitle": {
+    "message": "Projeyi destekle"
+  },
+  "supportDesc": {
+    "message": "Shift ücretsiz ve açık kaynaklıdır. Size zaman kazandırıyorsa küçük bir bahşiş düşünün — bu, projeyi canlı ve reklamsız tutar."
+  },
+  "supportCta": {
+    "message": "Ko-fi'de destekle"
+  },
+  "linksSectionTitle": {
+    "message": "Bağlantılar"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Mağazası"
+  },
+  "contextMenuParentTitle": {
+    "message": "Oturumda aç"
+  },
+  "languageSettingLabel": {
+    "message": "Dil"
+  },
+  "languageSettingDesc": {
+    "message": "Bu açılır pencereye, seçeneklere ve bağlam menülerine uygulanır. Chrome'un kendi klavye kısayolları, uzantı adı ve açıklaması her zaman tarayıcınızın dilini izler."
+  },
+  "languageOptionSystem": {
+    "message": "Sistem (tarayıcıyla eşleş)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Favoriler"
+  },
+  "saveFavoriteTitle": {
+    "message": "Favorilere kaydet"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Favorilere kaydet"
+  },
+  "savedFavoriteTitle": {
+    "message": "Kaydedildi — kaldırmak için tıklayın"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Favorilere kaydetmek için önce bu sekmeyi bir profile geçirin."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Bu sayfa favorilere kaydedilemez."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "$name$ favorisini aç",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Favoriden kaldır"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "$name$ favorisini kaldır",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Profil artık mevcut değil"
+  },
+  "favoritesLimitReached": {
+    "message": "Favori sınırına ulaşıldı — yenisini kaydetmek için birini kaldırın."
+  },
+  "tabFavorites": {
+    "message": "Favoriler"
+  },
+  "favoritesSectionDesc": {
+    "message": "Seçilen profilde açılan kayıtlı sayfalar. Açılır penceredeki yıldızla kaydedin; burada yeniden adlandırın, adresini değiştirin veya sıralayın."
+  },
+  "favoriteLabelColumn": {
+    "message": "Etiket"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Profil"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "$name$ öğesini yukarı taşı",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "$name$ öğesini aşağı taşı",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "$name$ öğesini sil",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Henüz favori yok"
+  },
+  "favoritesEmptySub": {
+    "message": "Bir sayfayı profilde açın, ardından buraya kaydetmek için Shift açılır penceresindeki yıldıza tıklayın."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Geçerli bir http:// veya https:// adresi girin."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Favorilerin sırası değiştirildi."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ kaldırıldı.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Klavye kısayolları"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Profil değiştirme, geçerli sekmeyi sonraki veya önceki profile taşır ve yeniden yükler. Ctrl/⌘+Shift+Ok metin seçmeye devam etsin diye varsayılan olarak kapalıdır. Chrome kısayol ayarlarından istediğiniz tuşları atayın."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Shift açılır penceresini aç"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Sekmeyi sonraki profile taşı"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Sekmeyi önceki profile taşı"
+  },
+  "shortcutNotSet": {
+    "message": "Ayarlanmadı"
+  },
+  "shortcutsChangeButton": {
+    "message": "Kısayolları değiştir"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

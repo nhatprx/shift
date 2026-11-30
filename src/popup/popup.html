@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Shift</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="v2-popup" inert aria-busy="true">
+
+    <!-- HERO — brand + top-right icon actions + active session -->
+    <div class="v2-hero" id="heroSection">
+      <div class="v2-hero-bg"></div>
+
+      <div class="v2-hero-top">
+        <div class="v2-brand">
+          <img src="../icons/icon-128.png" alt="Shift" class="v2-logo">
+          <div>
+            <div class="v2-brand-title">Shift</div>
+            <div class="v2-brand-sub">Multi-account manager</div>
+          </div>
+        </div>
+        <div class="v2-hero-actions">
+          <button id="btnDefault" class="v2-reset-icon" type="button"
+                  aria-label="Reset to default"
+                  title="Reset to default">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8a5 5 0 1 0 1.5-3.5M3 3v3h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="themeToggle" class="v2-theme-toggle" type="button"
+                  aria-label="Theme: Dark (click to switch to Light)"
+                  title="Theme: Dark (click to switch to Light)"></button>
+          <button id="openOptions" class="v2-options-btn" type="button" aria-pressed="false"
+                  aria-label="Settings"
+                  title="Settings">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.343 3.94c.09-.542.56-.94 1.11-.94h1.093c.55 0 1.02.398 1.11.94l.149.894c.07.424.384.764.78.93.398.164.855.142 1.205-.108l.737-.527a1.125 1.125 0 0 1 1.45.12l.773.774c.39.389.44 1.002.12 1.45l-.527.737c-.25.35-.272.806-.107 1.204.165.397.505.71.93.78l.893.15c.543.09.94.56.94 1.109v1.094c0 .55-.397 1.02-.94 1.11l-.893.149c-.425.07-.765.383-.93.78-.165.398-.143.854.107 1.204l.527.738c.32.447.269 1.06-.12 1.45l-.774.773a1.125 1.125 0 0 1-1.449.12l-.738-.527c-.35-.25-.806-.272-1.203-.107-.398.165-.71.505-.781.929l-.149.894c-.09.542-.56.94-1.11.94h-1.094c-.55 0-1.019-.398-1.11-.94l-.148-.894c-.071-.424-.384-.764-.781-.93-.398-.164-.854-.142-1.204.108l-.738.527c-.447.32-1.06.269-1.45-.12l-.773-.774a1.125 1.125 0 0 1-.12-1.45l.527-.737c.25-.35.273-.806.108-1.204-.165-.397-.506-.71-.93-.78l-.894-.15c-.542-.09-.94-.56-.94-1.109v-1.094c0-.55.398-1.02.94-1.11l.894-.149c.424-.07.765-.383.93-.78.165-.398.143-.854-.107-1.204l-.527-.738a1.125 1.125 0 0 1 .12-1.45l.773-.773a1.125 1.125 0 0 1 1.45-.12l.737.527c.35.25.807.272 1.204.107.397-.165.71-.505.78-.929l.15-.894Z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/>
+            </svg>
+          </button>
+          <a id="githubLink" class="v2-github-btn" href="https://github.com/nhatprx/shift"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Shift on GitHub"
+             title="Shift on GitHub">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M8 1C4.13 1 1 4.13 1 8c0 3.09 2.01 5.72 4.79 6.64.35.06.48-.15.48-.34 0-.17-.01-.61-.01-1.2-1.95.42-2.36-.94-2.36-.94-.32-.81-.78-1.02-.78-1.02-.64-.43.05-.43.05-.43.7.05 1.07.72 1.07.72.63 1.07 1.64.76 2.04.58.06-.45.24-.76.44-.94-1.56-.18-3.19-.78-3.19-3.46 0-.76.27-1.39.72-1.88-.07-.18-.31-.89.07-1.85 0 0 .59-.19 1.93.72a6.7 6.7 0 0 1 3.5 0c1.34-.91 1.93-.72 1.93-.72.38.96.14 1.67.07 1.85.45.49.72 1.12.72 1.88 0 2.69-1.64 3.28-3.2 3.45.25.22.48.64.48 1.3 0 .94-.01 1.69-.01 1.92 0 .19.13.41.48.34A7.002 7.002 0 0 0 15 8c0-3.87-3.13-7-7-7Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="v2-hero-active" id="heroActiveWrap">
+        <div class="v2-hero-label">Active on this tab</div>
+        <div class="v2-hero-session" id="heroSession">
+          <div class="v2-hero-mark v2-mark-default" id="heroMark">
+            <span class="v2-hero-mark-dot"></span>
+          </div>
+          <div class="v2-hero-info">
+            <div class="v2-hero-name" id="heroName" dir="auto">Default</div>
+            <div class="v2-hero-meta" id="heroMeta">No session scoped</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="resetArea" class="v2-reset-confirm-bar hidden"></div>
+    </div>
+
+    <!-- MAIN VIEW -->
+    <div id="popupMainView" class="v2-main-view">
+      <!-- SEARCH -->
+      <div class="v2-search-wrap" id="searchWrap">
+        <svg class="v2-search-icon" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <input type="search" id="searchInput" class="v2-search" placeholder="Search profiles…" autocomplete="off" spellcheck="false" aria-label="Search profiles">
+      </div>
+
+      <!-- CREATE PROFILE -->
+      <div class="v2-create" id="createRow">
+        <div class="v2-create-icon">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <input type="text" id="newSessionName" class="v2-create-input" placeholder="Name a new profile…" autocomplete="off" spellcheck="false" dir="auto">
+        <button id="btnNewSession" class="v2-create-btn">
+          <span>Create</span>
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <!-- VIEW TABS (This site vs All sites) -->
+      <div class="v2-view-tabs hidden" id="viewTabs" role="tablist">
+        <button type="button" class="v2-view-tab" id="tabThisSite" role="tab" aria-selected="true" data-view="site">
+          <span class="v2-view-tab-label">This site</span>
+          <span class="v2-view-tab-count" id="tabThisSiteCount">0</span>
+        </button>
+        <button type="button" class="v2-view-tab" id="tabAllSites" role="tab" aria-selected="false" data-view="all">
+          <span class="v2-view-tab-label">All sites</span>
+          <span class="v2-view-tab-count" id="tabAllSitesCount">0</span>
+        </button>
+      </div>
+
+      <!-- SESSION LIST -->
+      <div class="v2-list-wrap" id="savedSessionsList">
+        <div class="v2-list-head">
+          <span id="listHeadLabel">Profiles</span>
+          <span class="v2-list-count" id="sessionCount" aria-live="polite" aria-atomic="true">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- INLINE SETTINGS VIEW -->
+    <div id="popupSettingsView" class="v2-settings-view hidden">
+      <div class="v2-settings-head">
+        <button type="button" id="btnSettingsBack" class="v2-settings-back" aria-label="Back to profiles">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 3.5L5.5 8 10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Back</span>
+        </button>
+        <span class="v2-settings-title">Settings</span>
+      </div>
+
+      <div class="v2-settings-body">
+        <div class="v2-setting-card">
+          <div class="v2-setting-row">
+            <div class="v2-setting-info">
+              <div class="v2-setting-label">Appearance</div>
+              <div class="v2-setting-desc">Switch between Dark and Light mode</div>
+            </div>
+            <div class="v2-theme-segmented" role="group" aria-label="Appearance">
+              <button type="button" class="v2-theme-seg-btn" data-theme-val="dark" aria-pressed="true">
+                <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M13 9.5A5.5 5.5 0 1 1 6.5 3a4.5 4.5 0 0 0 6.5 6.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                <span>Dark</span>
+              </button>
+              <button type="button" class="v2-theme-seg-btn" data-theme-val="light" aria-pressed="false">
+                <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8 1.5v1.5M8 13v1.5M1.5 8h1.5M13 8h1.5M3.05 3.05l1.06 1.06M11.89 11.89l1.06 1.06M3.05 12.95l1.06-1.06M11.89 4.11l1.06-1.06" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>Light</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="v2-setting-card">
+          <label class="v2-setting-row v2-setting-toggle-row">
+            <div class="v2-setting-info">
+              <div class="v2-setting-label">Inherit profile on linked tabs</div>
+              <div class="v2-setting-desc">Keep links opened in a new tab in the same profile.</div>
+            </div>
+            <input type="checkbox" id="autoInheritToggle" class="v2-switch">
+          </label>
+
+          <label class="v2-setting-row v2-setting-toggle-row">
+            <div class="v2-setting-info">
+              <div class="v2-setting-label">Group tabs by profile</div>
+              <div class="v2-setting-desc">Organize each profile's tabs into a Chrome tab group.</div>
+              <div class="v2-setting-notice hidden" id="groupTabsDeniedNotice" role="status">Permission declined. Tab grouping stays off.</div>
+            </div>
+            <input type="checkbox" id="groupTabsByProfileToggle" class="v2-switch">
+          </label>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

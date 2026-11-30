@@ -1,0 +1,433 @@
+{
+  "extensionName": {
+    "message": "Shift"
+  },
+  "extensionDescription": {
+    "message": "Переключайтесь между несколькими аккаунтами на любом сайте — каждая вкладка получает свою изолированную сессию."
+  },
+  "commandExecuteActionDescription": {
+    "message": "Открыть всплывающее окно Shift"
+  },
+  "commandSessionNextDescription": {
+    "message": "Переключиться на следующую сессию для этой вкладки"
+  },
+  "commandSessionPrevDescription": {
+    "message": "Переключиться на предыдущую сессию для этой вкладки"
+  },
+  "popupBrandSub": {
+    "message": "Менеджер нескольких аккаунтов"
+  },
+  "themeToggleLabel": {
+    "message": "Тема: $theme$ (нажмите, чтобы изменить)",
+    "placeholders": {
+      "theme": {
+        "content": "$1",
+        "example": "system"
+      }
+    }
+  },
+  "themeNameLight": {
+    "message": "светлая"
+  },
+  "themeNameDark": {
+    "message": "тёмная"
+  },
+  "themeNameSystem": {
+    "message": "системная"
+  },
+  "openOptionsLabel": {
+    "message": "Открыть настройки"
+  },
+  "heroActiveLabel": {
+    "message": "Активно на этой вкладке"
+  },
+  "heroDefaultName": {
+    "message": "По умолчанию"
+  },
+  "heroNoSessionMeta": {
+    "message": "Сессия не назначена"
+  },
+  "searchPlaceholder": {
+    "message": "Поиск профилей…"
+  },
+  "searchAriaLabel": {
+    "message": "Поиск профилей"
+  },
+  "createPlaceholder": {
+    "message": "Название нового профиля…"
+  },
+  "createButton": {
+    "message": "Создать"
+  },
+  "listHeadProfiles": {
+    "message": "Профили"
+  },
+  "resetToDefault": {
+    "message": "Сбросить на умолчания"
+  },
+  "switchToDefaultConfirm": {
+    "message": "Переключиться на профиль по умолчанию?"
+  },
+  "cancelButton": {
+    "message": "Отмена"
+  },
+  "resetButton": {
+    "message": "Сбросить"
+  },
+  "cannotIsolatePage": {
+    "message": "Эту страницу нельзя изолировать."
+  },
+  "generatedSessionName": {
+    "message": "Сессия $index$",
+    "placeholders": {
+      "index": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "duplicatedSessionName": {
+    "message": "$name$ (копия)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyNoProfilesTitle": {
+    "message": "Профилей пока нет"
+  },
+  "emptyNoProfilesSub": {
+    "message": "Создайте профиль выше, чтобы изолировать аккаунты."
+  },
+  "emptyNoMatchesTitle": {
+    "message": "Совпадений нет"
+  },
+  "emptyNoMatchesSub": {
+    "message": "Попробуйте другой запрос."
+  },
+  "duplicateProfileTitle": {
+    "message": "Дублировать профиль"
+  },
+  "duplicateProfileAriaLabel": {
+    "message": "Дублировать профиль $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "renameTitle": {
+    "message": "Переименовать"
+  },
+  "renameAriaLabel": {
+    "message": "Переименовать профиль $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Удалить"
+  },
+  "deleteAriaLabel": {
+    "message": "Удалить профиль $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "cancelDeleteTitle": {
+    "message": "Отменить удаление"
+  },
+  "confirmDeleteTitle": {
+    "message": "Подтвердить удаление"
+  },
+  "activeStatusPill": {
+    "message": "активен"
+  },
+  "heroLiveLabel": {
+    "message": "сейчас"
+  },
+  "openInNewTab": {
+    "message": "Открыть в новой вкладке"
+  },
+  "changeColorTitle": {
+    "message": "Изменить цвет"
+  },
+  "changeColorAriaLabel": {
+    "message": "Изменить цвет сессии"
+  },
+  "pickColorAriaLabel": {
+    "message": "Выбрать цвет сессии"
+  },
+  "sessionColorLabel": {
+    "message": "Цвет сессии"
+  },
+  "hueSwatchTitle": {
+    "message": "Оттенок $hue$",
+    "placeholders": {
+      "hue": {
+        "content": "$1",
+        "example": "212"
+      }
+    }
+  },
+  "customHueTitle": {
+    "message": "Свой оттенок"
+  },
+  "customHueAriaLabel": {
+    "message": "Свой оттенок"
+  },
+  "customLabel": {
+    "message": "Свой"
+  },
+  "customHueValueAriaLabel": {
+    "message": "Значение своего оттенка"
+  },
+  "optionsSubtitle": {
+    "message": "Изоляция сессий по вкладкам для Chrome."
+  },
+  "extensionVersionAriaLabel": {
+    "message": "Версия расширения"
+  },
+  "tabSettings": {
+    "message": "Настройки"
+  },
+  "tabAbout": {
+    "message": "О расширении"
+  },
+  "appearanceSectionTitle": {
+    "message": "Оформление"
+  },
+  "themeSettingLabel": {
+    "message": "Тема"
+  },
+  "themeSettingDesc": {
+    "message": "Переопределяет настройку цветовой схемы ОС"
+  },
+  "themeGroupAriaLabel": {
+    "message": "Тема"
+  },
+  "autoInheritLabel": {
+    "message": "Автоматически открывать связанные вкладки в том же профиле"
+  },
+  "autoInheritDesc": {
+    "message": "При включении вкладки, открытые по ссылке (ссылки новой вкладки, Ctrl-клик, клик средней кнопкой) в изолированном профиле, остаются в этом профиле вместо использования стандартных файлов cookie Chrome."
+  },
+  "groupTabsByProfileLabel": {
+    "message": "Группировать вкладки по профилю на панели вкладок"
+  },
+  "groupTabsByProfileDesc": {
+    "message": "Помещает вкладки каждого профиля в цветную группу вкладок. Chrome запросит разрешение на управление группами вкладок. Это изменит порядок ваших вкладок, а цвета групп ограничены 9 предустановленными цветами Chrome, поэтому цвета двух профилей могут выглядеть одинаково."
+  },
+  "groupTabsPermissionDeniedNotice": {
+    "message": "В разрешении отказано. Группировка вкладок остаётся выключенной."
+  },
+  "aboutTagline": {
+    "message": "Бесплатное расширение Chrome с открытым исходным кодом для изоляции сессий по вкладкам. Оставайтесь одновременно в нескольких аккаунтах на одном сайте."
+  },
+  "supportSectionTitle": {
+    "message": "Поддержать проект"
+  },
+  "supportDesc": {
+    "message": "Shift бесплатен и имеет открытый исходный код. Если он экономит ваше время, рассмотрите небольшой донат — это поддерживает проект живым и без рекламы."
+  },
+  "supportCta": {
+    "message": "Поддержать на Ko-fi"
+  },
+  "linksSectionTitle": {
+    "message": "Ссылки"
+  },
+  "githubLink": {
+    "message": "GitHub"
+  },
+  "chromeWebStoreLink": {
+    "message": "Chrome Web Store"
+  },
+  "contextMenuParentTitle": {
+    "message": "Открыть в сессии"
+  },
+  "languageSettingLabel": {
+    "message": "Язык"
+  },
+  "languageSettingDesc": {
+    "message": "Применяется к этому всплывающему окну, настройкам и контекстным меню. Собственные сочетания клавиш Chrome, название и описание расширения всегда следуют языку вашего браузера."
+  },
+  "languageOptionSystem": {
+    "message": "Системный (как в браузере)"
+  },
+  "favoritesSectionTitle": {
+    "message": "Избранное"
+  },
+  "saveFavoriteTitle": {
+    "message": "Сохранить в избранное"
+  },
+  "saveFavoriteAriaLabel": {
+    "message": "Сохранить в избранное"
+  },
+  "savedFavoriteTitle": {
+    "message": "Сохранено — нажмите, чтобы удалить"
+  },
+  "saveFavoriteDefaultDisabledTitle": {
+    "message": "Сначала переключите эту вкладку на профиль, чтобы сохранить её в избранное."
+  },
+  "saveFavoriteUnavailableTitle": {
+    "message": "Эту страницу нельзя сохранить в избранное."
+  },
+  "launchFavoriteAriaLabel": {
+    "message": "Открыть избранное $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "removeFavoriteTitle": {
+    "message": "Удалить из избранного"
+  },
+  "removeFavoriteAriaLabel": {
+    "message": "Удалить избранное $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMissingProfile": {
+    "message": "Профиль больше не существует"
+  },
+  "favoritesLimitReached": {
+    "message": "Достигнут лимит избранного — удалите одну запись, чтобы сохранить новую."
+  },
+  "tabFavorites": {
+    "message": "Избранное"
+  },
+  "favoritesSectionDesc": {
+    "message": "Сохранённые страницы, которые открываются в выбранном профиле. Сохраните страницу звёздочкой во всплывающем окне; здесь можно переименовать её, изменить адрес или порядок."
+  },
+  "favoriteLabelColumn": {
+    "message": "Название"
+  },
+  "favoriteUrlColumn": {
+    "message": "URL"
+  },
+  "favoriteProfileColumn": {
+    "message": "Профиль"
+  },
+  "favoriteMoveUpAriaLabel": {
+    "message": "Переместить $name$ вверх",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteMoveDownAriaLabel": {
+    "message": "Переместить $name$ вниз",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoriteDeleteAriaLabel": {
+    "message": "Удалить $name$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "favoritesEmptyTitle": {
+    "message": "Избранного пока нет"
+  },
+  "favoritesEmptySub": {
+    "message": "Откройте страницу в профиле и нажмите звёздочку во всплывающем окне Shift, чтобы сохранить её здесь."
+  },
+  "favoriteInvalidUrl": {
+    "message": "Введите корректный адрес http:// или https://."
+  },
+  "favoritesReorderedAnnouncement": {
+    "message": "Порядок избранного изменён."
+  },
+  "favoriteRemovedAnnouncement": {
+    "message": "$name$ удалено.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work inbox"
+      }
+    }
+  },
+  "shortcutsSectionTitle": {
+    "message": "Быстрые клавиши"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Переключение профиля перемещает текущую вкладку в следующий или предыдущий профиль и перезагружает её. По умолчанию оно выключено, чтобы Ctrl/⌘+Shift+стрелка по-прежнему выделяли текст. Назначьте любые клавиши в настройках быстрых клавиш Chrome."
+  },
+  "shortcutOpenPopupLabel": {
+    "message": "Открыть всплывающее окно Shift"
+  },
+  "shortcutNextProfileLabel": {
+    "message": "Переместить вкладку в следующий профиль"
+  },
+  "shortcutPrevProfileLabel": {
+    "message": "Переместить вкладку в предыдущий профиль"
+  },
+  "shortcutNotSet": {
+    "message": "Не задано"
+  },
+  "shortcutsChangeButton": {
+    "message": "Изменить быстрые клавиши"
+  },
+  "tabThisSite": {
+    "message": "This site",
+    "description": "Tab label showing profiles belonging to the current website."
+  },
+  "tabAllSites": {
+    "message": "All sites",
+    "description": "Tab label showing all profiles grouped by website."
+  },
+  "siteGroupOther": {
+    "message": "Other",
+    "description": "Group heading for profiles not associated with a specific website."
+  },
+  "openSiteProfileTitle": {
+    "message": "Open $SITE$ in $NAME$",
+    "description": "Tooltip on a profile card that opens its saved website in a new tab.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Work"
+      }
+    }
+  },
+  "emptyThisSiteTitle": {
+    "message": "No profiles for this site",
+    "description": "Empty state heading when the current website has no profiles yet."
+  },
+  "emptyThisSiteSub": {
+    "message": "Create one above or switch to All sites.",
+    "description": "Empty state subtitle when the current website has no profiles yet."
+  },
+  "profileNoUrlHint": {
+    "message": "No saved website",
+    "description": "Hint on a legacy profile without a saved website when viewed from a non-web page."
+  }
+}

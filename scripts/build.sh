@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SRC="$ROOT/src"
+DIST="$ROOT/dist"
+
+rm -rf "$DIST"
+mkdir -p "$DIST/popup"
+
+npx esbuild \
+  "$SRC"/background/*.ts "$SRC"/lib/*.ts \
+  "$SRC"/content.ts "$SRC"/page-api-proxy.ts \
+  "$SRC"/popup/*.ts \
+  --bundle=false --format=esm --platform=browser \
+  --outbase="$SRC" --outdir="$DIST"
+
+cp "$SRC/manifest.json" "$DIST/"
+cp -r "$SRC/icons" "$DIST/"
+cp -r "$SRC/_locales" "$DIST/"
+cp "$SRC"/popup/popup.html "$SRC"/popup/popup.css "$DIST/popup/"
+cp -r "$SRC/popup/fonts" "$DIST/popup/"
+
+node "$ROOT/scripts/validate-locales.mjs"
+
+echo "Built: $DIST"
