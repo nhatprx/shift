@@ -1,6 +1,7 @@
 // index.ts — Service worker entry point: startup + Chrome API listener registration.
 
 import { restoreTabSessions, tabSessions, persistTabSessions, updateBadge } from './session-manager.js';
+import { restoreTabTimeOverrides, clearTabTimeOverride } from './time-override-manager.js';
 import { registerWebRequestListener } from './dnr-manager.js';
 import { refreshRulesBeforeNavigation } from './left-out-request-recovery.js';
 import { updateDNRRulesForTab } from './dnr-tab-rule-publisher.js';
@@ -29,7 +30,11 @@ export { handleMessage };
 // listener registration and triggers "Service worker registration failed".
 // Kick off restoration eagerly; handlers below await `restored` before
 // touching tabSessions so they see the persisted map.
-const restored: Promise<void> = Promise.all([restoreTabSessions(), restorePromotedSites()]).then(() => {});
+const restored: Promise<void> = Promise.all([
+  restoreTabSessions(),
+  restorePromotedSites(),
+  restoreTabTimeOverrides(),
+]).then(() => {});
 setupContextMenu();
 registerStorageListener();
 registerWebRequestListener();
@@ -107,6 +112,7 @@ chrome.tabs.onRemoved.addListener(async (tabId) => {
   updateDNRRulesForTab(tabId, 'default').catch(() => {});
   forgetHeldRedirectsForTab(tabId);
   forgetPreAssignmentTab(tabId);
+  void clearTabTimeOverride(tabId);
 });
 
 chrome.tabs.onActivated.addListener(async ({ tabId }) => {

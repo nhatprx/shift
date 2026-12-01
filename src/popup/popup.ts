@@ -4,10 +4,13 @@ import { HUE_PALETTE, getSessionHue } from './popup-types.js';
 import type { PopupSession } from './popup-types.js';
 import { applyStoredTheme, cycleTheme } from './popup-theme.js';
 import { initInlineSettings } from './popup-settings.js';
+import { initTimeTravel } from './popup-time.js';
 import { getSavedSessions, setSavedSessions } from './popup-session-storage.js';
 import { updateHero } from './popup-hero-updater.js';
 import { renderSessionList } from './popup-render-profile-list.js';
 import { extractOrigin, getSessionsForOrigin, type ProfileViewMode } from './popup-site-utils.js';
+import { getExtSettings } from '../lib/settings-store.js';
+import { hasTabGroupsPermission } from '../lib/tab-groups-permission.js';
 import { createLocalizer, applyDocumentLocale } from '../lib/localization.js';
 import type { Localizer } from '../lib/localization.js';
 
@@ -42,13 +45,14 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     await applyStoredTheme();
     document.getElementById('themeToggle')?.addEventListener('click', () => cycleTheme());
-    await initInlineSettings();
     const currentTab = await getCurrentTab();
     const currentUrl = currentTab.url ?? '';
-    // Favorites stay reachable on pages that cannot be isolated — launching one
-    // from a new-tab or chrome:// page is the main reason to open the popup
-    // there. Only the profile area is replaced by the "cannot isolate" notice.
     const canIsolate = /^https?:/.test(currentUrl);
+
+    let closeTimePanel = (): void => {};
+    const settingsCtrl = await initInlineSettings(() => closeTimePanel());
+    const timeCtrl = await initTimeTravel(currentTab.id ?? -1, canIsolate, () => settingsCtrl.close());
+    closeTimePanel = () => timeCtrl.close();
 
     const inputEl       = document.getElementById('newSessionName') as HTMLInputElement;
     const createRow     = document.getElementById('createRow')!;
@@ -71,6 +75,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     const currentSessionId = activeSessionResponse?.sessionId || 'default';
 
     let saved = await getSavedSessions();
+    const extSettings = await getExtSettings();
+    let groupTabsEnabled = extSettings.groupTabsByProfile === true && await hasTabGroupsPermission();
 
     let searchQuery = '';
     let searchTimer: ReturnType<typeof setTimeout> | null = null;
@@ -97,9 +103,17 @@ document.addEventListener('DOMContentLoaded', async () => {
         localizer,
         searchQuery,
         viewMode,
-        (fresh) => { saved = fresh; }
+        (fresh) => { saved = fresh; },
+        groupTabsEnabled,
+        currentTab.windowId
       );
     }
+
+    document.addEventListener('groupTabsSettingChanged', (e: Event) => {
+      const enabled = Boolean((e as CustomEvent<{ enabled?: boolean }>).detail?.enabled);
+      groupTabsEnabled = enabled;
+      if (canIsolate || saved.length > 0) renderList();
+    });
 
     if (canIsolate) {
       viewTabs.classList.remove('hidden');

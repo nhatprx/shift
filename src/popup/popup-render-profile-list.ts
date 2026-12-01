@@ -57,6 +57,8 @@ function buildProfileCard(
     query: string;
     viewMode: ProfileViewMode;
     showSiteBadge: boolean;
+    groupTabsEnabled: boolean;
+    windowId?: number;
     onSessionsMutated?: (fresh: PopupSession[]) => void;
   }
 ): HTMLElement {
@@ -69,13 +71,15 @@ function buildProfileCard(
     query,
     viewMode,
     showSiteBadge,
+    groupTabsEnabled,
+    windowId,
     onSessionsMutated,
   } = options;
 
   const isActive = session.id === currentSessionId;
   const hue = getSessionHue(session, paletteIndex);
   const displayName = session.name || session.id;
-  const clickAction = getSessionClickAction(session, currentUrl, currentSessionId);
+  const clickAction = getSessionClickAction(session, currentUrl, currentSessionId, groupTabsEnabled);
   const launchUrl = getSessionLaunchUrl(session);
   const host = extractHostname(session.origin) || extractHostname(session.url);
 
@@ -196,7 +200,7 @@ function buildProfileCard(
         await setSavedSessions(remaining);
         await new Promise<void>(resolve => chrome.storage.local.remove([`cookies_${session.id}`], resolve));
         onSessionsMutated?.(remaining);
-        renderSessionList(container, remaining, currentSessionId, tabId, currentUrl, localizer, query, viewMode, onSessionsMutated);
+        renderSessionList(container, remaining, currentSessionId, tabId, currentUrl, localizer, query, viewMode, onSessionsMutated, groupTabsEnabled, windowId);
       }, localizer);
     });
     actions.appendChild(delBtn);
@@ -216,7 +220,17 @@ function buildProfileCard(
     attachOpenInTabMenu(card, session, openInTabUrl, localizer);
   }
 
-  if (clickAction === 'launch' && launchUrl) {
+  if (clickAction === 'focusOrCreate') {
+    card.addEventListener('click', async () => {
+      if (card.querySelector('.v2-rename-input') || card.querySelector('.v2-card-del-confirm')) return;
+      const targetUrl = launchUrl || (/^https?:/.test(currentUrl) ? currentUrl : undefined);
+      await chrome.runtime.sendMessage({
+        action: 'focusOrCreateSessionTab',
+        payload: { sessionId: session.id, url: targetUrl, currentWindowId: windowId },
+      });
+      window.close();
+    });
+  } else if (clickAction === 'launch' && launchUrl) {
     card.addEventListener('click', async () => {
       if (card.querySelector('.v2-rename-input') || card.querySelector('.v2-card-del-confirm')) return;
       await chrome.runtime.sendMessage({
@@ -317,7 +331,9 @@ export function renderSessionList(
   localizer: Localizer,
   query = '',
   viewMode: ProfileViewMode = 'all',
-  onSessionsMutated?: (fresh: PopupSession[]) => void
+  onSessionsMutated?: (fresh: PopupSession[]) => void,
+  groupTabsEnabled = false,
+  windowId?: number
 ): void {
   cancelActiveConfirm();
 
@@ -396,6 +412,8 @@ export function renderSessionList(
     localizer,
     query,
     viewMode,
+    groupTabsEnabled,
+    windowId,
     onSessionsMutated,
   };
 

@@ -13,6 +13,13 @@ export interface Session {
 
 export type Theme = 'dark' | 'light'
 
+export interface TimeOverride {
+  enabled: boolean
+  offsetMs: number
+  frozen: boolean
+  frozenAtMs: number
+}
+
 export interface ExtSettings {
   theme: Theme
   autoInheritProfileForLinkedTabs?: boolean
@@ -59,9 +66,12 @@ export type BackgroundMessage =
   | { action: 'refreshBadge'; payload: { tabId: number } }
   | { action: 'deleteSession'; payload: { sessionId: string } }
   | { action: 'createSessionTab'; payload: { url: string; sessionId: string } }
+  | { action: 'focusOrCreateSessionTab'; payload: { sessionId: string; url?: string; currentWindowId?: number } }
   | { action: 'duplicateSession'; payload?: { sessionId: string } }
   | { action: 'colorSession'; payload: { sessionId: string; hue: number } }
   | { action: 'renameProfileGroups'; payload: { sessionId: string } }
   | { action: 'resolveHeldRedirect'; payload?: undefined }
+  | { action: 'getTimeOverride'; payload?: { tabId?: number } }
+  | { action: 'setTimeOverride'; payload: { tabId: number; timeOverride: TimeOverride | null } }
 
 export type DNRRule = chrome.declarativeNetRequest.Rule

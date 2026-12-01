@@ -1781,3 +1781,252 @@ html[dir="rtl"] .v2-site-group.collapsed .v2-site-group-chevron {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* ── TIME TRAVEL VIEW & TOOLBAR BUTTON ─────────────── */
+.v2-time-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  background: var(--bg-2);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: color 0.12s ease, background 0.12s ease;
+}
+
+.v2-time-btn:hover:not(:disabled) {
+  background: var(--bg-3);
+  color: var(--text);
+}
+
+.v2-time-btn.active {
+  background: var(--bg-3);
+  color: var(--text);
+}
+
+.v2-time-btn.has-override {
+  background: color-mix(in srgb, var(--accent) 18%, var(--bg-2));
+  color: var(--accent);
+}
+
+.v2-time-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.v2-time-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.v2-time-view.hidden {
+  display: none;
+}
+
+.v2-time-view {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px 16px;
+  gap: 10px;
+  background: var(--bg);
+}
+
+.v2-time-status-pill {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: var(--bg-2);
+  color: var(--text-muted);
+}
+
+.v2-time-status-pill.is-active {
+  background: color-mix(in srgb, var(--accent) 18%, var(--bg-2));
+  color: var(--accent);
+}
+
+.v2-time-status-pill.is-frozen {
+  background: color-mix(in srgb, var(--danger) 16%, var(--bg-2));
+  color: var(--danger);
+}
+
+.v2-time-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.v2-time-clock-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  background: var(--bg-2);
+  border-radius: var(--radius);
+}
+
+.v2-time-clock-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.v2-time-clock-time {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.v2-time-clock-date {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.v2-time-offset {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.v2-time-picker-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+.v2-time-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-dim);
+}
+
+.v2-time-input {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  background: var(--bg);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 12px;
+  transition: border-color 0.12s ease;
+}
+
+.v2-time-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.v2-time-apply-row {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 6px;
+}
+
+.v2-time-btn-secondary,
+.v2-time-btn-primary {
+  height: 32px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 7px;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.v2-time-btn-secondary {
+  background: var(--bg-3);
+  color: var(--text);
+}
+
+.v2-time-btn-secondary:hover {
+  background: var(--border-strong);
+}
+
+.v2-time-btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.v2-time-btn-primary:hover {
+  background: var(--accent-strong);
+}
+
+.v2-time-presets {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+}
+
+.v2-time-chip {
+  height: 30px;
+  border: none;
+  border-radius: 7px;
+  background: var(--bg-2);
+  color: var(--text-dim);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.v2-time-chip:hover {
+  background: var(--bg-3);
+  color: var(--text);
+}
+
+.v2-time-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.v2-time-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: var(--bg-2);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.v2-time-ctrl-btn:hover:not(:disabled) {
+  background: var(--bg-3);
+}
+
+.v2-time-ctrl-btn.is-frozen {
+  background: color-mix(in srgb, var(--danger) 16%, var(--bg-2));
+  color: var(--danger);
+}
+
+.v2-time-reset-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--danger) 14%, var(--bg-2));
+  color: var(--danger);
+}
+
+.v2-time-ctrl-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

@@ -5,18 +5,23 @@ import { getExtSettings, mutateExtSettingsField } from '../lib/settings-store.js
 import { reconcileTabGroupsSetting } from '../lib/tab-groups-permission.js';
 import { setTheme } from './popup-theme.js';
 
-export async function initInlineSettings(): Promise<void> {
+export interface InlineSettingsController {
+  close: () => void;
+}
+
+export async function initInlineSettings(onOpen?: () => void): Promise<InlineSettingsController> {
   const openBtn = document.getElementById('openOptions') as HTMLButtonElement | null;
   const backBtn = document.getElementById('btnSettingsBack') as HTMLButtonElement | null;
   const mainView = document.getElementById('popupMainView');
   const settingsView = document.getElementById('popupSettingsView');
   const heroActive = document.getElementById('heroActiveWrap');
 
-  if (!openBtn || !mainView || !settingsView) return;
+  if (!openBtn || !mainView || !settingsView) return { close: () => {} };
 
   let isSettingsOpen = false;
 
   const setOpen = (open: boolean): void => {
+    if (open) onOpen?.();
     isSettingsOpen = open;
     mainView.classList.toggle('hidden', open);
     settingsView.classList.toggle('hidden', !open);
@@ -60,6 +65,7 @@ export async function initInlineSettings(): Promise<void> {
       groupTabsDeniedNotice?.classList.add('hidden');
       if (!groupTabsToggle.checked) {
         await mutateExtSettingsField('groupTabsByProfile', false);
+        document.dispatchEvent(new CustomEvent('groupTabsSettingChanged', { detail: { enabled: false } }));
         return;
       }
       // Must be the first await to preserve Chrome's user-gesture requirement.
@@ -70,6 +76,13 @@ export async function initInlineSettings(): Promise<void> {
         return;
       }
       await mutateExtSettingsField('groupTabsByProfile', true);
+      document.dispatchEvent(new CustomEvent('groupTabsSettingChanged', { detail: { enabled: true } }));
     });
   }
+
+  return {
+    close: () => {
+      if (isSettingsOpen) setOpen(false);
+    },
+  };
 }

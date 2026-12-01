@@ -4,7 +4,7 @@
 
 import type { PopupSession } from './popup-types.js';
 
-export type ProfileClickAction = 'none' | 'switch' | 'launch';
+export type ProfileClickAction = 'none' | 'switch' | 'launch' | 'focusOrCreate';
 export type ProfileViewMode = 'site' | 'all';
 
 export interface SiteGroup {
@@ -62,11 +62,19 @@ export function getSessionLaunchUrl(session: Pick<PopupSession, 'origin' | 'url'
 export function getSessionClickAction(
   session: Pick<PopupSession, 'id' | 'origin' | 'url'>,
   currentUrl: string,
-  currentSessionId: string
+  currentSessionId: string,
+  groupTabsEnabled = false
 ): ProfileClickAction {
   const currentOrigin = extractOrigin(currentUrl);
   const sessionOrigin = getSessionOrigin(session);
   const launchUrl = getSessionLaunchUrl(session);
+
+  if (groupTabsEnabled) {
+    if (session.id === currentSessionId && currentOrigin && sessionOrigin === currentOrigin) {
+      return 'none';
+    }
+    return 'focusOrCreate';
+  }
 
   if (currentOrigin && sessionOrigin === currentOrigin) {
     return session.id === currentSessionId ? 'none' : 'switch';

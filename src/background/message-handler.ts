@@ -11,6 +11,24 @@ import { getLanguagePreference, createLocalizer } from '../lib/localization.js';
 import { syncTabToGroup, syncProfileGroupAppearance } from './tab-group-sync.js';
 import { documentCookieUrl, serializeDocumentCookie } from './document-cookie-sync.js';
 import { resolveHeldRedirect } from './held-redirects.js';
+import { getTabTimeOverride, setTabTimeOverride } from './time-override-manager.js';
+import { isValidTimeOverride } from '../lib/time-override.js';
+
+async function openNewSessionTab(url: string, sessionId: string): Promise<{ success: true; tabId: number } | { error: string }> {
+  const newTab = await chrome.tabs.create({ url: 'about:blank', active: true });
+  if (newTab.id === undefined) return { error: 'tab creation failed' };
+  const tabId = newTab.id;
+  tabSessions[tabId] = sessionId;
+  await persistTabSessions();
+  // Rules are live while the tab is still on about:blank, so the very first
+  // request already carries only this profile's cookies.
+  await updateDNRRulesForTab(tabId, sessionId, url);
+  updateBadge(tabId, sessionId);
+  if (newTab.windowId !== undefined) void syncTabToGroup(tabId, newTab.windowId, sessionId).catch(() => {});
+  forceFreshLoadOnce(tabId);
+  await chrome.tabs.update(tabId, { url });
+  return { success: true, tabId };
+}
 
 export async function handleMessage(
   request: BackgroundMessage,
@@ -63,12 +81,29 @@ export async function handleMessage(
 
     case 'getSessionForBootstrap': {
       const tabId = request.payload?.tabId ?? sender.tab?.id;
-      if (tabId === undefined) return { sessionId: 'default', cookieStr: '' };
+      if (tabId === undefined) return { sessionId: 'default', cookieStr: '', timeOverride: null };
+      const timeOverride = getTabTimeOverride(tabId);
       const sessionId = tabSessions[tabId] || 'default';
-      if (isInternalSession(sessionId)) return { sessionId: 'default', cookieStr: '' };
+      if (isInternalSession(sessionId)) return { sessionId: 'default', cookieStr: '', timeOverride };
       const store = await getCookieStore(sessionId);
       const cookieStr = serializeDocumentCookie(store, documentCookieUrl(sender));
-      return { sessionId, cookieStr };
+      return { sessionId, cookieStr, timeOverride };
+    }
+
+    case 'getTimeOverride': {
+      const tabId = request.payload?.tabId ?? sender.tab?.id;
+      if (tabId === undefined) return { timeOverride: null };
+      return { timeOverride: getTabTimeOverride(tabId) };
+    }
+
+    case 'setTimeOverride': {
+      const { tabId, timeOverride } = request.payload;
+      if (typeof tabId !== 'number') return { error: 'invalid payload' };
+      if (timeOverride !== null && !isValidTimeOverride(timeOverride)) {
+        return { error: 'invalid time override' };
+      }
+      const next = await setTabTimeOverride(tabId, timeOverride);
+      return { success: true, timeOverride: next };
     }
 
     // Trust model: sessionId is derived from tabSessions[sender.tab.id] (server-side
@@ -209,27 +244,59 @@ export async function handleMessage(
       if (!/^https?:/.test(url)) return { error: 'invalid url scheme' };
       const list = await getProfiles();
       if (!list.find(s => s.id === sessionId)) return { error: 'unknown session' };
-      const newTab = await chrome.tabs.create({ url: 'about:blank', active: true });
-      if (newTab.id === undefined) return { error: 'tab creation failed' };
-      const tabId = newTab.id; // narrowed once — captured by closures below, where `newTab.id` itself would re-widen to `number | undefined`
-      tabSessions[tabId] = sessionId;
-      await persistTabSessions();
-      // Rules are live while the tab is still on about:blank, so the very
-      // first request already carries only this profile's cookies — built for
-      // `url`, whose site must not be among the scopes a full profile leaves out.
-      await updateDNRRulesForTab(tabId, sessionId, url);
-      updateBadge(tabId, sessionId);
-      // Phase 4: no-op when tab grouping is off/unpermitted. `.catch()` here
-      // (not just relying on the outer try/catch) because `void` doesn't
-      // await the call — mirrors setSession's same fire-and-forget pattern.
-      if (newTab.windowId !== undefined) void syncTabToGroup(tabId, newTab.windowId, sessionId).catch(() => {});
-      // Armed before the navigation starts, not after, so the tab can't reach
-      // 'complete' in the gap. Guarantees the page the user ends up looking at
-      // was fetched under this profile's cookies, not read back from a disk
-      // cache entry left over from another profile — see tab-fresh-load.ts.
-      forceFreshLoadOnce(tabId);
-      await chrome.tabs.update(tabId, { url });
-      return { success: true, tabId };
+      return openNewSessionTab(url, sessionId);
+    }
+
+    case 'focusOrCreateSessionTab': {
+      const { sessionId, url, currentWindowId } = request.payload;
+      if (typeof sessionId !== 'string') {
+        return { error: 'invalid payload' };
+      }
+      const list = await getProfiles();
+      const profile = list.find(s => s.id === sessionId);
+      if (!profile) return { error: 'unknown session' };
+
+      // Look for an already-open live tab assigned to this profile, preferring
+      // one in the current window before falling back to another window.
+      const candidateIds = Object.entries(tabSessions)
+        .filter(([, sid]) => sid === sessionId)
+        .map(([tid]) => Number(tid))
+        .filter((tid) => Number.isFinite(tid));
+
+      let fallbackTab: chrome.tabs.Tab | null = null;
+      let currentWindowTab: chrome.tabs.Tab | null = null;
+      for (const tid of candidateIds) {
+        try {
+          const tab = await chrome.tabs.get(tid);
+          if (!tab || tab.id === undefined) continue;
+          if (currentWindowId !== undefined && tab.windowId === currentWindowId) {
+            currentWindowTab = tab;
+            break;
+          }
+          if (!fallbackTab) fallbackTab = tab;
+        } catch {
+          // Stale tabId no longer exists — skip.
+        }
+      }
+
+      const existing = currentWindowTab ?? fallbackTab;
+      if (existing && existing.id !== undefined) {
+        if (existing.windowId !== undefined && typeof chrome.windows?.update === 'function') {
+          await chrome.windows.update(existing.windowId, { focused: true }).catch(() => {});
+        }
+        await chrome.tabs.update(existing.id, { active: true });
+        return { success: true, focused: true, tabId: existing.id };
+      }
+
+      // No tab is currently open for this profile — open a new tab.
+      const fallbackUrl = profile.url || (profile.origin ? `${profile.origin}/` : '');
+      const targetUrl = (typeof url === 'string' && /^https?:/.test(url))
+        ? url
+        : (/^https?:/.test(fallbackUrl) ? fallbackUrl : '');
+      if (!targetUrl) return { error: 'invalid url scheme' };
+      const created = await openNewSessionTab(targetUrl, sessionId);
+      if ('error' in created) return created;
+      return { success: true, focused: false, tabId: created.tabId };
     }
 
     case 'duplicateSession': {

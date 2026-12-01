@@ -59,6 +59,13 @@ describe('popup-site-utils', () => {
       expect(getSessionClickAction(legacy, 'https://b.com/', 's2')).toBe('none');
       expect(getSessionClickAction(legacy, 'chrome://newtab/', 'default')).toBe('none');
     });
+
+    it('uses focusOrCreate when Group tabs by profile is enabled', () => {
+      expect(getSessionClickAction(siteA, 'https://a.com/settings', 'default', true)).toBe('focusOrCreate');
+      expect(getSessionClickAction(siteA, 'https://b.com/', 'default', true)).toBe('focusOrCreate');
+      expect(getSessionClickAction(siteA, 'chrome://newtab/', 'default', true)).toBe('focusOrCreate');
+      expect(getSessionClickAction(siteA, 'https://a.com/settings', 's1', true)).toBe('none');
+    });
   });
 
   describe('filterSessionsByQuery', () => {

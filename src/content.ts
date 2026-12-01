@@ -58,13 +58,26 @@
     postInitNonce(activeSessionId, activeNonce);
   }
 
+  function postTimeOverride(timeOverride: unknown): void {
+    const targetOrigin = window.location.origin;
+    if (targetOrigin === 'null') return;
+    window.postMessage({
+      source: 'ext-content',
+      action: 'setTimeOverride',
+      timeOverride: timeOverride ?? null,
+    }, targetOrigin);
+  }
+
   try {
     const response = await chrome.runtime.sendMessage({
       action: 'getSessionForBootstrap'
-    }) as { sessionId?: string; cookieStr?: string } | null;
+    }) as { sessionId?: string; cookieStr?: string; timeOverride?: unknown } | null;
     if (response) {
       activeSessionId = response.sessionId || 'default';
       activeCookieStr = response.cookieStr || '';
+      if (response.timeOverride) {
+        postTimeOverride(response.timeOverride);
+      }
     }
   } catch (error) {
     console.debug('Failed to get session for bootstrap:', (error as Error).message);
@@ -178,6 +191,11 @@
 
     if (message.action === 'cookiesChanged') {
       void syncDocumentCookies();
+      return;
+    }
+
+    if (message.action === 'timeOverrideChanged') {
+      postTimeOverride(message.timeOverride ?? null);
       return;
     }
 

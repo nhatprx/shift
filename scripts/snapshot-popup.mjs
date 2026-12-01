@@ -19,6 +19,7 @@ const ctx = await chromium.launchPersistentContext(userDataDir, {
   ],
 })
 
+
 let [bg] = ctx.serviceWorkers()
 if (!bg) bg = await ctx.waitForEvent('serviceworker')
 const extensionId = bg.url().split('/')[2]
@@ -46,6 +47,7 @@ await page.addInitScript(({ fakeUrl }) => {
 
 await page.goto(`chrome-extension://${extensionId}/popup/popup.html`)
 await page.waitForSelector('#btnNewSession', { state: 'visible', timeout: 15_000 })
+
 
 for (const name of PROFILES) {
   await page.fill('#newSessionName', name)

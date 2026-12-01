@@ -3,6 +3,98 @@
 // Intercepts web APIs for session isolation.
 
 (function () {
+  // 0. Virtual clock (Time Travel) — works independently of profile isolation
+  // so developers can mock/freeze Date on both default and isolated tabs.
+  const RealDate = window.Date;
+  const realDateNow = RealDate.now.bind(RealDate);
+  let activeTimeOverride: {
+    enabled: boolean;
+    offsetMs: number;
+    frozen: boolean;
+    frozenAtMs: number;
+  } | null = null;
+  let dateProxyInstalled = false;
+
+  function getVirtualNow(): number {
+    if (!activeTimeOverride || !activeTimeOverride.enabled) return realDateNow();
+    if (activeTimeOverride.frozen) return activeTimeOverride.frozenAtMs;
+    return realDateNow() + activeTimeOverride.offsetMs;
+  }
+
+  function installDateProxy(): void {
+    if (dateProxyInstalled) return;
+    dateProxyInstalled = true;
+
+    function ShiftedDate(this: unknown, ...args: unknown[]): Date | string {
+      if (!(this instanceof ShiftedDate)) {
+        return new RealDate(getVirtualNow()).toString();
+      }
+      if (args.length === 0) {
+        return new RealDate(getVirtualNow());
+      }
+      if (args.length === 1) {
+        return new RealDate(args[0] as string | number | Date);
+      }
+      return new RealDate(
+        args[0] as number,
+        args[1] as number,
+        (args[2] as number | undefined) ?? 1,
+        (args[3] as number | undefined) ?? 0,
+        (args[4] as number | undefined) ?? 0,
+        (args[5] as number | undefined) ?? 0,
+        (args[6] as number | undefined) ?? 0
+      );
+    }
+
+    ShiftedDate.prototype = RealDate.prototype;
+    Object.setPrototypeOf(ShiftedDate, RealDate);
+    ShiftedDate.now = () => getVirtualNow();
+    ShiftedDate.UTC = RealDate.UTC.bind(RealDate);
+    ShiftedDate.parse = RealDate.parse.bind(RealDate);
+
+    try {
+      Object.defineProperty(window, 'Date', {
+        configurable: true,
+        writable: true,
+        value: ShiftedDate,
+      });
+    } catch {
+      (window as unknown as { Date: unknown }).Date = ShiftedDate;
+    }
+  }
+
+  window.addEventListener('message', function onTimeOverride(event: MessageEvent) {
+    if (
+      event.source !== window ||
+      !event.data ||
+      event.data.source !== 'ext-content' ||
+      event.data.action !== 'setTimeOverride'
+    ) {
+      return;
+    }
+    const raw = event.data.timeOverride as Record<string, unknown> | null;
+    if (
+      raw &&
+      typeof raw === 'object' &&
+      raw.enabled === true &&
+      typeof raw.offsetMs === 'number' &&
+      Number.isFinite(raw.offsetMs) &&
+      typeof raw.frozen === 'boolean' &&
+      typeof raw.frozenAtMs === 'number' &&
+      Number.isFinite(raw.frozenAtMs)
+    ) {
+      activeTimeOverride = {
+        enabled: true,
+        offsetMs: raw.offsetMs,
+        frozen: raw.frozen,
+        frozenAtMs: raw.frozenAtMs,
+      };
+      installDateProxy();
+    } else {
+      activeTimeOverride = null;
+    }
+  });
+
   // 1. Wait for sessionId and nonce from content.ts (ISOLATED world) via postMessage.
   // Using postMessage instead of DOM attributes avoids the brief window where
   // another MAIN-world extension script could read the nonce before deletion.
