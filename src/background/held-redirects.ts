@@ -18,6 +18,7 @@
 // native redirect). Every hop is therefore sent with the right cookies.
 
 import { whenCapturesSettled } from './redirect-hop-stale-cookie-guard.js';
+import { HELD_REDIRECT_EXCLUDED_DOMAINS } from './dnr-cookie-rule-builder.js';
 
 const RESOLVE_TIMEOUT_MS = 2000;
 
@@ -35,6 +36,14 @@ const frameKey = (tabId: number, frameId: number) => `${tabId}:${frameId}`;
 export function heldRedirectTarget(details: chrome.webRequest.OnHeadersReceivedDetails): string | null {
   if (details.type !== 'main_frame' && details.type !== 'sub_frame') return null;
   if (details.statusCode < 300 || details.statusCode > 399) return null;
+  try {
+    const host = new URL(details.url).hostname.toLowerCase();
+    if (HELD_REDIRECT_EXCLUDED_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`))) {
+      return null;
+    }
+  } catch {
+    return null;
+  }
   const location = details.responseHeaders?.find((h) => h.name.toLowerCase() === 'location')?.value;
   if (!location) return null;
   try {

@@ -71,6 +71,8 @@ describe('buildDnrRulesForCookieStore — held redirects', () => {
     expect(held.condition.tabIds).toEqual([1])
     expect(held.condition.resourceTypes).toEqual(['main_frame', 'sub_frame'])
     expect(held.condition.responseHeaders).toEqual([{ header: 'set-cookie' }])
+    expect(held.condition.excludedRequestDomains).toContain('accounts.google.com')
+    expect(held.condition.excludedRequestDomains).toContain('accounts.youtube.com')
   })
 })
 

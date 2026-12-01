@@ -21,6 +21,13 @@ describe('heldRedirectTarget', () => {
     expect(heldRedirectTarget(response({ type: 'xmlhttprequest' }))).toBeNull()
     expect(heldRedirectTarget(response({ responseHeaders: [] }))).toBeNull()
   })
+
+  it('skips OAuth identity-provider domains like accounts.google.com/CheckCookie', () => {
+    expect(heldRedirectTarget(response({
+      url: 'https://accounts.google.com/CheckCookie?continue=https://accounts.google.com/o/oauth2/v2/auth',
+      responseHeaders: [{ name: 'Location', value: 'https://accounts.google.com/o/oauth2/v2/auth' }, { name: 'Set-Cookie', value: 'GAPS=1' }],
+    }))).toBeNull()
+  })
 })
 
 describe('resolveHeldRedirect', () => {

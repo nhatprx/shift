@@ -10,6 +10,20 @@ import { buildCookieRuleScopes, UNRANKED, type CookieRuleScope } from './dnr-coo
  */
 export const HELD_REDIRECT_MARKER = 'sessionshift-held';
 
+/**
+ * Identity-provider domains whose strict 3xx cookie-check redirects (e.g.
+ * `accounts.google.com/CheckCookie`) fail in Chrome with `ERR_INVALID_RESPONSE`
+ * if DNR strips their `Location` header. Chrome follows these redirects natively
+ * while Shift still isolates and captures their cookies via DNR + webRequest.
+ */
+export const HELD_REDIRECT_EXCLUDED_DOMAINS: readonly string[] = [
+  'accounts.google.com',
+  'accounts.youtube.com',
+  'oauth2.googleapis.com',
+  'login.microsoftonline.com',
+  'appleid.apple.com',
+];
+
 type BuildRuleOptions = {
   tabId: number
   ruleIds: number[]
@@ -195,6 +209,7 @@ export function buildDnrRulesForCookieStore(options: BuildRuleOptions): CookieRu
       tabIds: [options.tabId],
       resourceTypes: ['main_frame', 'sub_frame'],
       responseHeaders: [{ header: 'set-cookie' }],
+      excludedRequestDomains: [...HELD_REDIRECT_EXCLUDED_DOMAINS],
     },
   });
 
